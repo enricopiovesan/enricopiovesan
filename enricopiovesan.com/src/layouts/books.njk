@@ -112,6 +112,7 @@ layout: base.njk
             <p class="book-entry-audience">For: {{ book.audience }}</p>
             {% endif %}
             <div class="book-entry-links">
+              {% if book.page %}<a href="{{ book.page }}">Book page →</a>{% endif %}
               {% for link in book.buy %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} →</a>{% endfor %}
               {% if book.website %}<a href="{{ book.website }}" target="_blank" rel="noopener">Website →</a>{% endif %}
               {% if book.companion_live %}<a href="{{ book.companion_live }}" target="_blank" rel="noopener">Reference app →</a>{% endif %}
