@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Universal Microservices Architecture (Apress) | Piovesan</title>
+  <meta name="description" content="Universal Microservices Architecture by Enrico Piovesan (Apress, Aug 2026). Portable business logic with WebAssembly and contracts. Buy links, code, FAQ." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Universal Microservices Architecture (Apress, 2026)" />
+  <meta property="og:description" content="Device-Independent Modeling for Distributed Systems Using WebAssembly. Write a business capability once, with a contract, and run it where it makes sense." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-books.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/books/universal-microservices-architecture/" />
+  <meta property="og:type" content="website" />
+  
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Universal Microservices Architecture (Apress, 2026)" />
+  <meta name="twitter:description" content="Device-Independent Modeling for Distributed Systems Using WebAssembly. Write a business capability once, with a contract, and run it where it makes sense." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-books.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/books/universal-microservices-architecture/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="universal-microservices-architecture" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Book",
+      "@id": "https://enricopiovesan.com/books/universal-microservices-architecture/#book",
+      "name": "Universal Microservices Architecture",
+      "alternativeHeadline": "Device-Independent Modeling for Distributed Systems Using WebAssembly",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@type": "Organization", "name": "Apress" },
+      "datePublished": "2026-08-14",
+      "inLanguage": "en",
+      "isbn": "9798868827945",
+      "image": "https://enricopiovesan.com/src/assets/img/cover.png",
+      "url": "https://enricopiovesan.com/books/universal-microservices-architecture/",
+      "sameAs": [
+        "https://link.springer.com/book/10.1007/979-8-8688-2794-5",
+        "https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/",
+        "https://www.amazon.com/dp/B0GTTTTQH4"
+      ],
+      "workExample": [
+        { "@type": "Book", "bookFormat": "https://schema.org/EBook", "isbn": "9798868827945", "datePublished": "2026-08-14" },
+        { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9798868827938", "datePublished": "2026-08-15" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://enricopiovesan.com/books/universal-microservices-architecture/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is this only a WebAssembly book?", "acceptedAnswer": { "@type": "Answer", "text": "WebAssembly is the tool. The subject is how to keep behavior coherent when the same logic has to run in several places." } },
+        { "@type": "Question", "name": "Do I need to know Rust?", "acceptedAnswer": { "@type": "Answer", "text": "No. The examples are written in Rust, and the ideas apply to any language and stack." } },
+        { "@type": "Question", "name": "Does it say when not to use UMA?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It covers cases where a simpler service boundary or a shared library is the better choice." } },
+        { "@type": "Question", "name": "How is UMA different from standard microservices?", "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices reduce coupling between services. They leave the coupling between a service and its runtime in place. UMA makes the capability itself independent of the runtime." } }
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Work navigation">
+    
+    <a class="section-nav-label" href="/work/">Work</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/books/">Books</a></li>
+      
+      <li><a href="/whitepapers/">White Papers</a></li>
+      
+      <li><a href="/projects/">Projects</a></li>
+      
+      <li><a href="/skills/">Skills</a></li>
+      
+      <li><a href="/teaching/">Teaching</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/work/">Work</a></li>
+            
+          
+            
+            <li><a href="/books/">Books</a></li>
+            
+          
+            
+            <li><span aria-current="page">Universal Microservices Architecture</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Universal Microservices Architecture</h1>
+      
+      <picture>
+  <source srcset="/src/assets/img/cover.webp" type="image/webp">
+  <img src="/src/assets/img/cover.png" alt="Universal Microservices Architecture book cover" width="160" loading="eager" style="float:right;margin:0 0 1rem 1.5rem;max-width:40%;height:auto;">
+</picture>
+<p><strong>Device-Independent Modeling for Distributed Systems Using WebAssembly</strong></p>
+<p>By Enrico Piovesan. Apress, August 2026.</p>
+<p><a href="https://link.springer.com/book/10.1007/979-8-8688-2794-5">Buy from Apress</a> · <a href="https://www.amazon.com/dp/B0GTTTTQH4">Amazon</a> · <a href="https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/">O'Reilly</a></p>
+<h2 id="what-the-book-is-about">What the book is about</h2>
+<p>Every team I have worked with pays the same hidden tax. The payment logic lives in the backend. A version of it lives in the browser. Another runs at the edge, and a fourth gets rewritten when the AI pipeline needs it. The copies drift. A bug gets fixed in one and not the others.</p>
+<p>This book describes Universal Microservices Architecture (<abbr title="Universal Microservices Architecture">UMA</abbr>), a way to package each business capability as a self-describing unit with a contract, so it runs the same way in the browser, at the edge, in the cloud, and inside an AI pipeline. WebAssembly is the boundary that makes the execution portable. The contract makes it trustworthy.</p>
+<h2 id="who-it-is-for">Who it is for</h2>
+<p>Software architects, senior engineers, and technical leads who design distributed systems and are tired of duplicated logic.</p>
+<h2 id="code-that-goes-with-it">Code that goes with it</h2>
+<p>The companion repository, <a href="https://github.com/enricopiovesan/UMA-code-examples">UMA-code-examples</a>, has the runnable Rust and WebAssembly code for the book, dual licensed MIT and Apache 2.0. Business logic coverage is enforced in CI. The <a href="https://www.universalmicroservices.com">reference application</a> runs the same code the book describes.</p>
+<h2 id="questions">Questions</h2>
+<p><strong>Is this only a WebAssembly book?</strong>
+WebAssembly is the tool. The subject is how to keep behavior coherent when the same logic has to run in several places.</p>
+<p><strong>Do I need to know Rust?</strong>
+No. The examples are written in Rust, and the ideas apply to any language and stack.</p>
+<p><strong>Does it say when not to use UMA?</strong>
+Yes. It covers cases where a simpler service boundary or a shared library is the better choice.</p>
+<p><strong>How is UMA different from standard microservices?</strong>
+Standard microservices reduce coupling between services. They leave the coupling between a service and its runtime in place. UMA makes the capability itself independent of the runtime. <a href="/uma/">How the two differ</a></p>
+<p><strong>Where is the white paper?</strong>
+<a href="/whitepapers/uma/">The 2024 UMA white paper</a> is free, and the book builds on it.</p>
+<p><strong>Who is the author?</strong>
+I am a Platform Software Architect at Autodesk and the originator of UMA. <a href="/about/">More about me</a></p>
+
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-the-book-is-about">What the book is about</a></li>
+      
+      <li><a href="#who-it-is-for">Who it is for</a></li>
+      
+      <li><a href="#code-that-goes-with-it">Code that goes with it</a></li>
+      
+      <li><a href="#questions">Questions</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>
