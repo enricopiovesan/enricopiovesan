@@ -67,6 +67,46 @@ layout: base.njk
   ]
 }
 </script>
+{% elif concept == "uma-book" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Book",
+      "@id": "https://enricopiovesan.com/books/universal-microservices-architecture/#book",
+      "name": "Universal Microservices Architecture",
+      "alternativeHeadline": "Device-Independent Modeling for Distributed Systems Using WebAssembly",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@type": "Organization", "name": "Apress" },
+      "datePublished": "2026-08-14",
+      "inLanguage": "en",
+      "isbn": "9798868827945",
+      "image": "https://enricopiovesan.com/src/assets/img/cover.png",
+      "url": "https://enricopiovesan.com/books/universal-microservices-architecture/",
+      "sameAs": [
+        "https://link.springer.com/book/10.1007/979-8-8688-2794-5",
+        "https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/",
+        "https://www.amazon.com/dp/B0GTTTTQH4"
+      ],
+      "workExample": [
+        { "@type": "Book", "bookFormat": "https://schema.org/EBook", "isbn": "9798868827945", "datePublished": "2026-08-14" },
+        { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9798868827938", "datePublished": "2026-08-15" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://enricopiovesan.com/books/universal-microservices-architecture/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is this only a WebAssembly book?", "acceptedAnswer": { "@type": "Answer", "text": "WebAssembly is the tool. The subject is how to keep behavior coherent when the same logic has to run in several places." } },
+        { "@type": "Question", "name": "Do I need to know Rust?", "acceptedAnswer": { "@type": "Answer", "text": "No. The examples are written in Rust, and the ideas apply to any language and stack." } },
+        { "@type": "Question", "name": "Does it say when not to use UMA?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It covers cases where a simpler service boundary or a shared library is the better choice." } },
+        { "@type": "Question", "name": "How is UMA different from standard microservices?", "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices reduce coupling between services. They leave the coupling between a service and its runtime in place. UMA makes the capability itself independent of the runtime." } }
+      ]
+    }
+  ]
+}
+</script>
 {% elif concept == "agents" %}
 <script type="application/ld+json">
 {

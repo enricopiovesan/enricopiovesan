@@ -48,7 +48,7 @@ Both frameworks came from real problems I could not stop thinking about. They ar
 ## Published work
 
 **Books**
-- *[Universal Microservices Architecture](/books/)*, Apress, August 2026. A [companion repository](https://github.com/enricopiovesan/UMA-code-examples) has the runnable Rust and WebAssembly code, with business logic coverage enforced in CI.
+- *[Universal Microservices Architecture](/books/universal-microservices-architecture/)*, Apress, August 2026. A [companion repository](https://github.com/enricopiovesan/UMA-code-examples) has the runnable Rust and WebAssembly code, with business logic coverage enforced in CI.
 - *The Day After AI: Making Software Companies Legible to AI Agents*, Apress, listed for March 2027. The book site is [thedayafteraibook.com](https://thedayafteraibook.com).
 
 **White papers.** Four papers published from 2023 to 2025: [<abbr title="Client-Side Microservices Architecture">CSMA</abbr>](/whitepapers/csma/), [<abbr title="Universal Microservices Architecture">UMA</abbr>](/whitepapers/uma/), [<abbr title="Event Contract Catalog Architecture">ECCA</abbr>](/whitepapers/ecca/), [<abbr title="Contract-Driven AI Development">C-DAD</abbr>](/whitepapers/c-dad/).

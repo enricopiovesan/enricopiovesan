@@ -54,7 +54,7 @@ Once a capability has a contract, it can run where it makes sense. [Universal Mi
 - [Traverse](https://traverse-framework.com) checks each capability call against its contract and records a trace. Agents reach it over MCP. The latest release is v{{ traverse.version }}.
 - [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit) audits a codebase for agent readiness and scaffolds the contracts it finds missing.
 - The [Software Architecture Radar](/radar/) tracks what is changing, monthly.
-- Two books go deeper: [Universal Microservices Architecture](/books/) and [The Day After AI](/books/).
+- Two books go deeper: [Universal Microservices Architecture](/books/universal-microservices-architecture/) and [The Day After AI](/books/).
 
 ## Questions
 

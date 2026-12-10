@@ -18,7 +18,7 @@ datePublished: "2026-12-10"
 lastUpdated: "December 2026"
 ---
 
-*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/) (Apress)*
+*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/universal-microservices-architecture/) (Apress)*
 
 Writing code used to be the slow part. A feature took days because someone had to type it, test it, and argue about it in review. That cost is falling fast. An AI agent can produce a working function in seconds, and a team with good tooling can produce a lot of them in a week.
 
@@ -57,4 +57,4 @@ Yes. I learned it by watching the same failure show up in different companies, o
 
 ## Where this shows up in my work
 
-[Architecture for AI agents](/architecture-for-ai-agents/) applies this to companies that are adding agents to their teams. My two books cover two parts of it: [Universal Microservices Architecture](/books/) on where logic runs, and [The Day After AI](/books/) on making a company legible to agents. [Traverse](/projects/#traverse) is the runtime where I test the ideas in code, and the monthly [Software Architecture Radar](/radar/) tracks what is changing.
+[Architecture for AI agents](/architecture-for-ai-agents/) applies this to companies that are adding agents to their teams. My two books cover two parts of it: [Universal Microservices Architecture](/books/universal-microservices-architecture/) on where logic runs, and [The Day After AI](/books/) on making a company legible to agents. [Traverse](/projects/#traverse) is the runtime where I test the ideas in code, and the monthly [Software Architecture Radar](/radar/) tracks what is changing.
