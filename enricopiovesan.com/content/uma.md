@@ -43,7 +43,7 @@ It started with Client-Side Microservices Architecture, a 2023 paper that asked 
 
 [Traverse](/projects/#traverse) is the open source runtime built on UMA ideas. Every capability call is checked against a contract and leaves a trace. The latest release is v{{ traverse.version }}.
 
-- [Universal Microservices Architecture](/books/), the Apress book (August 2026)
+- [Universal Microservices Architecture](/books/universal-microservices-architecture/), the Apress book (August 2026)
 - [UMA white paper](/whitepapers/uma/), August 2024
 - [CSMA white paper](/whitepapers/csma/), where the thinking started in June 2023
 - [UMA-code-examples](https://github.com/enricopiovesan/UMA-code-examples), the runnable Rust and WebAssembly code for the book

@@ -26,7 +26,7 @@ A framework for building AI-native systems where contracts, not code, define col
 A portable, contract-driven execution model for distributed systems. Each business capability runs identically across browser, edge, cloud, and AI pipeline without duplicating logic.
 
 - [UMA framework](https://enricopiovesan.com/uma/): full framework page
-- [UMA book](https://enricopiovesan.com/books/): published by Apress, August 2026
+- [UMA book](https://enricopiovesan.com/books/universal-microservices-architecture/): published by Apress, August 2026
 - [UMA reference implementation](https://www.universalmicroservices.com): live application
 
 ## Books

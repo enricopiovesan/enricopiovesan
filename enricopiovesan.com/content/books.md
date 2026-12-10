@@ -23,6 +23,7 @@ books:
   - title: "Universal Microservices Architecture: Device-Independent Modeling for Distributed Systems Using WebAssembly"
     status: published
     published: Apress, August 2026
+    page: /books/universal-microservices-architecture/
     cover: /src/assets/img/cover.png
     url: https://link.springer.com/book/10.1007/979-8-8688-2794-5
     buy:
