@@ -1,10 +1,11 @@
 ---
 title: Perspectives on AI Engineering & Software Architecture
-description: "Takes on context engineering, AI-native architecture, and software design for agentic systems. Where each idea leads, what it misses, and what fills the gap."
+seoTitle: "Essays on AI Engineering and Architecture"
+description: "Essays on context engineering, AI-native architecture, and software design for agentic systems. Where each idea leads and what it leaves open."
 layout: section.njk
 sectionGroup: perspectives
 breadcrumb:
-  - href: /thinking/
+  - href: /architecture-for-ai-agents/
     label: Thinking
   - label: Perspectives
 canonical: https://enricopiovesan.com/perspectives/
@@ -19,6 +20,14 @@ The goal is not to dismiss what the industry is building toward. Context enginee
 Each perspective is written by [Enrico Piovesan](https://enricopiovesan.com/about/), author of [Universal Microservices Architecture](https://www.amazon.com/dp/B0GTTTTQH4) (Apress). Not analyst commentary on what others are building, but direct observations from designing and building systems where these ideas are the actual constraints. The primary analytical lens is always the same: what does the architectural structure need to provide, and what does the current conversation leave structurally unresolved?
 
 The two frameworks developed here, [Universal Microservices Architecture](/uma/) and [Contract-Driven AI Development](/c-dad/), exist because existing approaches left specific structural problems unsolved. Each perspective traces how that gap shows up in practice and what fills it.
+
+Start with the hub, [Architecture for AI agents](/architecture-for-ai-agents/), for how these ideas fit together.
+
+## [Systems Thinking Is the Most Important Skill in the AI Era](/perspectives/systems-thinking/)
+
+*Published December 2026*
+
+When AI writes the code, the scarce skill is seeing the whole system: where the boundaries sit, what each part promises the others, and what breaks when one of them changes. This essay explains why agents raise the value of that skill, and the habits that build it.
 
 ## [Beyond Context Engineering](/perspectives/context-engineering/)
 

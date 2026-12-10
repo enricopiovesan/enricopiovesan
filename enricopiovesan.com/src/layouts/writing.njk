@@ -59,6 +59,17 @@ layout: base.njk
         {% endfor %}
       {% endif %}
 
+      {% if start_here %}
+      <div class="writing-entry" id="start-here">
+        <h2 class="writing-entry-title">Start here</h2>
+        <ul>
+          {% for post in start_here %}
+          <li><a href="{{ post.url }}" target="_blank" rel="noopener">{{ post.title }}</a> <span class="writing-entry-cadence">{{ post.topic }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
       {% for pub in series %}
       <div class="writing-entry" id="{{ toc[loop.index0].id if toc[loop.index0] else '' }}">
         <span class="writing-entry-cadence">{{ pub.cadence }}</span>
@@ -76,7 +87,7 @@ layout: base.njk
 
       <div class="writing-entry">
         <h2 id="software-architecture-radar">Software Architecture Radar</h2>
-        <p>A monthly publication of 10 architecture signals worth paying attention to. Curated from the knowledge graph behind the published work and reviewed each month. Each issue includes a short editorial note on what the signals point to collectively, followed by the ten items.</p>
+        <p>Each month I pick ten architecture signals from GitHub, arXiv, Hacker News, release notes, and practitioner blogs, then write a short editor's note on what they point to together.</p>
         <div class="writing-entry-links"><a href="/radar/">Browse all issues</a></div>
       </div>
 

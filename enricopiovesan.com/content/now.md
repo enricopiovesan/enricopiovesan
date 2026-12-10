@@ -1,6 +1,6 @@
 ---
 title: Now
-description: "What Enrico Piovesan is working on right now. Current projects, writing, speaking submissions, and what has his focus as of June 2026."
+description: "What I am working on in December 2026: the Apress books, the Traverse runtime, the Software Architecture Radar, and weekly writing."
 layout: section.njk
 sectionGroup: about
 breadcrumb:
@@ -9,22 +9,26 @@ breadcrumb:
   - label: Now
 noindex: true
 canonical: https://enricopiovesan.com/now/
-ogTitle: "Now, Enrico Piovesan"
-ogDescription: "Current focus: C-DAD tooling, The Day After AI book, and conference submissions on portable systems and AI-native software architecture."
+ogTitle: "Now | Enrico Piovesan"
+ogDescription: "What I am working on in December 2026: the Apress books, the Traverse runtime, the Software Architecture Radar, and weekly writing."
 ---
 
-This page is updated regularly and reflects what actually has my attention. Not what I plan to do, not what I have done. What I am working on right now.
+Updated December 10, 2026, in Golden, BC.
 
 ## What I am working on
 
-**Universal Microservices Architecture.** The Apress book publishes August 26, 2026. Thirteen runnable chapters in Rust and WebAssembly. 100% business logic coverage enforced in CI. Available on [Amazon](https://www.amazon.com/dp/B0GTTTTQH4).
+**Universal Microservices Architecture.** The Apress book came out in August 2026. I am still answering questions about it and adding to the [companion repository](https://github.com/enricopiovesan/UMA-code-examples). More on the [book page](/books/).
 
-**The Day After AI.** Contract signed with Apress, manuscript complete, forthcoming. The companion CLI tool (cdad) is built and in progress. Full book site live at [thedayafteraibook.com](https://thedayafteraibook.com).
+**The Day After AI.** My second Apress book is listed for March 12, 2027. The book site is [thedayafteraibook.com](https://thedayafteraibook.com), and the companion CLI, [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit), is built and still in progress.
 
-**youaskm3.** A WASM-native, MCP-powered personal knowledge layer. Runs entirely on GitHub Pages. No server, no database, no cost. Working through the milestone roadmap. M1 is next.
+**Traverse.** Version {{ traverse.version }} shipped on {{ traverse.dateLabel }}. The open source runtime is at [traverse-framework.com](https://traverse-framework.com).
 
-**Traverse.** A contract-driven Rust and WASM runtime for portable business capabilities. Live at v0.8.1, open source, at [traverse-framework.com](https://traverse-framework.com).
+**youaskm3.** A personal knowledge layer in Rust and WebAssembly. The repository is still being built milestone by milestone.
 
-**Writing.** Publishing every Wednesday and Friday on Medium. Two active series on software architecture and AI-native systems.
+**Writing.** Two weekly series on [Medium](/writing/), on Wednesdays and Fridays, and a monthly [Software Architecture Radar](/radar/).
 
-**Speaking.** Actively submitting CFPs for architecture, WASM, and AI engineering tracks. [Speaker profile on Sessionize](https://sessionize.com/enricopiovesan).
+**Speaking.** I am sending proposals for architecture, WebAssembly, and AI engineering tracks. My [Sessionize profile](https://sessionize.com/enricopiovesan) has the details.
+
+**Work.** I am a Platform Software Architect at Autodesk.
+
+Inspired by the [/now movement](https://nownownow.com/about).

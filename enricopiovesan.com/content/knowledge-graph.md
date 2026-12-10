@@ -1,10 +1,11 @@
 ---
 title: "Knowledge Graph — Enrico Piovesan"
-description: Interactive knowledge graph mapping the relationships between UMA, C-DAD, ECCA, CSMA, and the broader architecture and AI-native software concepts developed by Enrico Piovesan.
+seoTitle: "Knowledge Graph | Enrico Piovesan"
+description: "An interactive map of how UMA, C-DAD, ECCA, CSMA, and the ideas in the books, papers, and articles connect to each other."
 layout: section.njk
 sectionGroup: thinking
 breadcrumb:
-  - href: /thinking/
+  - href: /architecture-for-ai-agents/
     label: Thinking
   - label: Knowledge Graph
 permalink: /knowledge-graph/

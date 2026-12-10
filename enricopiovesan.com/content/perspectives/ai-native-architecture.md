@@ -1,10 +1,11 @@
 ---
 title: What Makes Software AI-Native?
-description: '"AI-native" is used to mean many things. This piece defines it precisely: what structural properties software must have to work with AI agents rather than alongside them.'
+seoTitle: "What Makes Software AI-Native? | Enrico Piovesan"
+description: "AI-native gets used to mean many things. This piece defines the structural properties software needs so AI agents can work inside it."
 layout: section.njk
 sectionGroup: perspectives
 breadcrumb:
-  - href: /thinking/
+  - href: /architecture-for-ai-agents/
     label: Thinking
   - href: /perspectives/
     label: Perspectives
@@ -68,4 +69,4 @@ That is the structural difference. It is not about which AI provider you use or 
 - [Universal Microservices Architecture, the framework](/uma/)
 - [C-DAD White Paper](/whitepapers/c-dad/)
 - [Beyond Context Engineering](/perspectives/context-engineering/), why context management alone is not enough
-- [What is Contract-Driven AI Development?](/concepts/contract-driven-ai-development/)
+- [What is Contract-Driven AI Development?](/c-dad/)

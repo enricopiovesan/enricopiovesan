@@ -1,6 +1,7 @@
 ---
 title: Client-Side Microservices Architecture (CSMA)
-description: CSMA packages frontend business logic as modular, portable units that run in the browser without server calls. It is the precursor to Universal Microservices Architecture.
+seoTitle: "CSMA White Paper: Client-Side Microservices Architecture"
+description: "The 2023 paper on packaging frontend business logic as portable units that run in the browser. The idea that grew into UMA."
 layout: section.njk
 sectionGroup: whitepapers
 breadcrumb:
@@ -57,6 +58,11 @@ Performance and modularity were not in tension. A well-architected frontend coul
 ## Who it is for
 
 Frontend architects and senior engineers building complex client applications who are hitting the limits of component-based thinking and want a more disciplined model for managing logic at the client layer. Also relevant to anyone building at organisations with multiple teams contributing to the same frontend codebase, where the current architecture makes it hard to share business logic without duplicating it or creating tight coupling between teams.
+
+
+## How to cite
+
+Piovesan, E. (2023). Client-Side Microservices Architecture (CSMA). White paper. https://enricopiovesan.com/whitepapers/csma/
 
 ---
 

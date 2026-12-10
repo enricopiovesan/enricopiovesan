@@ -10,8 +10,8 @@ layout: base.njk
       "@type": "ProfilePage",
       "@id": "https://enricopiovesan.com/#homepage",
       "url": "https://enricopiovesan.com/",
-      "name": "Enrico Piovesan — Platform Architect & Author",
-      "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+      "name": "Enrico Piovesan | Platform Architect and Author",
+      "description": "Systems thinking is the most important skill in the AI era. Enrico Piovesan designs the platforms and contracts that let people and AI agents build in the same codebase.",
       "isPartOf": { "@id": "https://enricopiovesan.com/#website" },
       "about": { "@id": "https://enricopiovesan.com/#person" }
     },
@@ -21,7 +21,7 @@ layout: base.njk
       "@id": "https://enricopiovesan.com/#website",
       "url": "https://enricopiovesan.com/",
       "name": "Enrico Piovesan",
-      "description": "Platform architect and author. Software that runs anywhere.",
+      "description": "Platform architect and author. Systems thinking for the AI era.",
       "publisher": { "@id": "https://enricopiovesan.com/#person" },
       "inLanguage": "en"
     },
@@ -31,8 +31,9 @@ layout: base.njk
       "name": "Universal Microservices Architecture",
       "author": { "@id": "https://enricopiovesan.com/#person" },
       "publisher": { "@type": "Organization", "name": "Apress" },
-      "datePublished": "2026",
-      "url": "https://www.amazon.com/dp/B0GTTTTQH4",
+      "datePublished": "2026-08-14",
+      "isbn": "9798868827945",
+      "url": "https://enricopiovesan.com/books/",
       "description": "The complete guide to portable, runtime-agnostic service design with working examples and architecture diagrams.",
       "inLanguage": "en",
       "genre": "Technology"
@@ -48,7 +49,7 @@ layout: base.njk
   <header class="home-hero">
     <canvas id="hero-topo" aria-hidden="true"></canvas>
     <div class="home-hero-content">
-      <h1 class="home-tagline">Software should work for <em>users</em>, not for the runtime it happens to run on.</h1>
+      <h1 class="home-tagline"><em>Systems thinking</em> is the most important skill in the AI era.</h1>
 
       <p class="home-intro">{{ intro }}</p>
     </div>
@@ -95,7 +96,7 @@ layout: base.njk
           <a class="home-framework-card" href="{{ proj.href }}" target="_blank" rel="noopener">
             <span class="home-framework-abbr">{{ proj.stack }}</span>
             <span class="home-framework-name">{{ proj.name }}</span>
-            <span class="home-framework-desc">{{ proj.desc }}</span>
+            <span class="home-framework-desc">{{ proj.desc }}{% if proj.name == "Traverse" %} Latest release v{{ traverse.version }}.{% endif %}</span>
           </a>
           {% endfor %}
         </div>
@@ -113,11 +114,12 @@ layout: base.njk
       </picture>
     </div>
     <div class="home-book-content">
-      <p class="home-book-eyebrow">The Book &mdash; Apress, 2026</p>
+      <p class="home-book-eyebrow">The book &middot; Apress, August 2026</p>
       <h2 class="home-book-title">Universal Microservices Architecture</h2>
-      <p class="home-book-desc">The complete guide to portable, runtime-agnostic service design, with working examples and architecture diagrams. Published by Apress.</p>
+      <p class="home-book-desc">Device-Independent Modeling for Distributed Systems Using WebAssembly. How to write a business capability once, with a contract, and run it where it makes sense. Runnable Rust and WebAssembly code in a companion repository.</p>
       <div class="home-book-actions">
-        <a class="home-book-cta-primary" href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">Buy on Amazon</a>
+        <a class="home-book-cta-primary" href="https://link.springer.com/book/10.1007/979-8-8688-2794-5" target="_blank" rel="noopener">Buy from Apress</a>
+        <a class="home-book-cta-secondary" href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">Amazon →</a>
         <a class="home-book-cta-secondary" href="/whitepapers/uma/">Read the white paper →</a>
       </div>
     </div>

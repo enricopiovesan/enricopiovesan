@@ -1,13 +1,14 @@
 ---
 title: Software Architecture Radar — Monthly Architecture Signals for 2026
-description: Ten software architecture signals worth paying attention to each month. Covering agentic AI, governance, multi-agent coordination, and architecture documentation — curated for architects and engineering leaders.
+seoTitle: "Software Architecture Radar | Monthly Signals"
+description: "Ten software architecture signals each month on agentic AI, governance, and multi-agent coordination, with an editor's note for architects and leaders."
 layout: section.njk
 sectionGroup: radar
 breadcrumb:
   - label: Radar
 permalink: /radar/
 canonical: https://enricopiovesan.com/radar/
-ogTitle: Software Architecture Radar — Monthly Architecture Signals for 2026
+ogTitle: "Software Architecture Radar | Monthly Signals"
 ogDescription: Ten software architecture signals per month, curated from GitHub, arXiv, Hacker News, release notes, and practitioner blogs. Architecture intelligence for engineers building serious systems.
 ---
 

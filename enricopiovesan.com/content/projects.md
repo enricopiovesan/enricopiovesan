@@ -1,6 +1,7 @@
 ---
 title: Open Source Projects
-description: Open source projects by Enrico Piovesan. Architecture projects and community tools.
+seoTitle: "Open Source Projects | Traverse, youaskm3, Toolkit"
+description: "Open source by Enrico Piovesan: Traverse (Rust and WASM contract runtime), the-day-after-toolkit, UMA-code-examples, youaskm3. Status and links for each."
 layout: projects.njk
 sectionGroup: work
 breadcrumb:
@@ -16,54 +17,54 @@ toc:
     label: Architecture projects
   - id: traverse
     label: Traverse
-  - id: youaskm3
-    label: youaskm3
   - id: the-day-after-toolkit
     label: the-day-after-toolkit
   - id: uma-code-examples
     label: UMA-code-examples
+  - id: youaskm3
+    label: youaskm3
   - id: community-projects
     label: Community projects
   - id: patrol-toolkit
     label: Patrol Toolkit
-intro: I do not believe in separating thinking from building. The frameworks and papers mean nothing if I cannot show them working in real code. Seniority used to be a reason to step back from the hands-on work. With AI in the picture that era is over.
+intro: I build what I write about. A framework that does not run in real code is only an opinion. The thinking is in the books and white papers, and the code is here for anyone to check.
 projects:
   - title: Traverse
     id: traverse
     type: Runtime, open source
-    stack: Rust, WASM
-    status: v0.8.1
-    description: "Traverse makes business logic portable and composable by treating business capabilities, not code modules, as the primary unit of software, governed through contracts and executable across browser, edge, cloud, and device environments. Rust-first and WASM-first from the ground up. Specs are versioned and merge-gating, so pull requests fail if the implementation drifts from the approved spec. Now at v0.8.1, Apache 2.0, and open source. 9 crates, 73 governing specs, a registry, MCP integration so AI agents can call capabilities directly, a quickstart, 6 runnable examples, a blog, and a changelog. Not affiliated with Autodesk."
+    stack: Rust, WebAssembly
+    license: Apache 2.0
+    description: "A runtime for business capabilities. Every call is checked against a JSON Schema contract before it runs, executes inside a Wasmtime sandbox, and produces a trace of the input, output, and contract version. Agents can find and call capabilities through MCP. Shipped hosts are native on Linux, macOS, and Windows, and the browser. Edge is planned. Not affiliated with Autodesk."
     url: https://traverse-framework.com
     github: https://github.com/traverse-framework/traverse
-  - title: youaskm3
-    id: youaskm3
-    type: Personal knowledge layer
-    stack: Rust, WASM, Web Components, PWA
-    status: in progress
-    description: "A personal knowledge layer that makes everything you have read, written, and built queryable as a connected graph — running entirely on infrastructure you own. WASM-native, MCP-powered, designed to work with agentic systems. Runs entirely on GitHub Pages with no server, no database, and no ongoing cost. The federation model means anyone can fork it, run their own instance, and register in a shared registry without depending on a central authority."
-    github: https://github.com/youaskm3/youaskm3
   - title: the-day-after-toolkit
     id: the-day-after-toolkit
-    type: CLI / developer tooling
+    type: CLI, developer tooling
     stack: TypeScript
     status: in progress
-    description: "Audits a codebase for AI agent readiness and scaffolds the contracts needed to make it navigable, turning the ideas in The Day After AI into something a team can run against their own code today. Six commands covering audit and scaffolding. OpenSpec-governed. Ships with configuration for Claude, Cursor, and Codex so it fits directly into the agent workflows teams are already using. Built and functional, not yet published to npm. Full documentation lives at thedayafteraibook.com/toolkit/."
+    description: "A command-line tool that audits a codebase for AI agent readiness and scaffolds the contracts it finds missing. Six commands. Ships with configuration for Claude, Cursor, and Codex. It works, and it is not published on npm yet."
     github: https://github.com/enricopiovesan/the-day-after-toolkit
     url: https://thedayafteraibook.com/toolkit/
   - title: UMA-code-examples
     id: uma-code-examples
     type: Reference implementation
-    stack: Rust, WASM
+    stack: Rust, WebAssembly
     status: active
-    description: "The working reference implementation for the UMA book. 13 chapters of runnable Rust and WASM code with 100% business logic test coverage enforced in CI. Every concept in the book has corresponding runnable code — the live reference application at universalmicroservices.com is the same code described in the book, not a simplified demo. Dual MIT and Apache 2.0 licensed."
+    description: "The runnable code for the UMA book, dual licensed MIT and Apache 2.0, with business logic coverage enforced in CI. The reference application at universalmicroservices.com runs the same code."
     github: https://github.com/enricopiovesan/UMA-code-examples
+  - title: youaskm3
+    id: youaskm3
+    type: Personal knowledge layer
+    stack: Rust, WebAssembly, Web Components
+    status: in progress
+    description: "A personal knowledge layer that makes what you have read, written, and built queryable as a graph. It runs on GitHub Pages with no server and no database. The repository is still being built milestone by milestone."
+    github: https://github.com/youaskm3/youaskm3
 community:
   - title: Patrol Toolkit
     id: patrol-toolkit
     type: Community tool
     stack: ""
     status: in progress
-    description: A side project for the ski patrol community. Not architecture-driven. Just something useful built for the people who do the work on the mountain.
+    description: A side project for the ski patrol community. It is not about architecture. It is something useful for the people who do the work on the mountain.
     github: https://github.com/enricopiovesan/Patrol-Toolkit
 ---

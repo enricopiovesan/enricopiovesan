@@ -1,5 +1,6 @@
 ---
 title: "White Paper: Contract-Driven AI Development (C-DAD)"
+seoTitle: "C-DAD White Paper: Contract-Driven AI Development"
 description: White paper introducing C-DAD, a framework where contracts, not code, define AI-native system collaboration. By Enrico Piovesan. November 2025.
 layout: section.njk
 sectionGroup: whitepapers
@@ -43,6 +44,11 @@ C-DAD introduces a foundation for building AI-native systems where contracts, no
 ## Who it is for
 
 Engineering leaders, staff architects, and senior developers who are watching AI agents become part of their teams and want a structural answer to the question of what the codebase needs to provide.
+
+
+## How to cite
+
+Piovesan, E. (2025). Contract-Driven AI Development (C-DAD). White paper. https://enricopiovesan.com/whitepapers/c-dad/
 
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "White Paper: Universal Microservices Architecture (UMA)"
-description: The foundational paper introducing UMA as a portable, contract-based execution model for distributed systems that separates business logic from runtime environment.
+seoTitle: "UMA White Paper: Universal Microservices Architecture"
+description: "The 2024 paper that introduced UMA, a portable, contract-based execution model that separates business logic from the runtime it runs on."
 layout: section.njk
 sectionGroup: whitepapers
 breadcrumb:
@@ -44,6 +45,11 @@ This paper introduces Universal Microservices Architecture as a response to that
 
 Software architects, senior engineers, and technical leads designing modern distributed systems who are paying the hidden tax of duplicated logic across runtimes and want a structural answer.
 
+
+## How to cite
+
+Piovesan, E. (2024). Universal Microservices Architecture (UMA). White paper. https://enricopiovesan.com/whitepapers/uma/
+
 ---
 
-[Read the full framework](/uma/) · [UMA Book](https://www.amazon.com/dp/B0GTTTTQH4) · [Reference implementation](https://www.universalmicroservices.com) · [CSMA White Paper](/whitepapers/csma/)
+[Read the full framework](/uma/) · [UMA book](/books/) · [Reference implementation](https://www.universalmicroservices.com) · [CSMA White Paper](/whitepapers/csma/)

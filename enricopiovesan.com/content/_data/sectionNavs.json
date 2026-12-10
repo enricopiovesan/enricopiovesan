@@ -1,9 +1,11 @@
 {
   "thinking": {
     "label": "Thinking",
-    "url": "/thinking/",
+    "url": "/architecture-for-ai-agents/",
     "links": [
-      { "href": "/concepts/", "label": "Concepts" },
+      { "href": "/perspectives/systems-thinking/", "label": "Systems thinking" },
+      { "href": "/uma/", "label": "Universal Microservices Architecture" },
+      { "href": "/c-dad/", "label": "Contract-Driven AI Development" },
       { "href": "/perspectives/", "label": "Perspectives" },
       { "href": "/knowledge-graph/", "label": "Knowledge Graph" }
     ]
@@ -33,8 +35,8 @@
     "label": "Concepts",
     "url": "/concepts/",
     "links": [
-      { "href": "/concepts/universal-microservices/", "label": "Universal Microservices Architecture" },
-      { "href": "/concepts/contract-driven-ai-development/", "label": "Contract-Driven AI Development" },
+      { "href": "/uma/", "label": "Universal Microservices Architecture" },
+      { "href": "/c-dad/", "label": "Contract-Driven AI Development" },
       { "href": "/concepts/agentic-systems/", "label": "Agentic Systems Architecture" }
     ]
   },
@@ -42,6 +44,7 @@
     "label": "Perspectives",
     "url": "/perspectives/",
     "links": [
+      { "href": "/perspectives/systems-thinking/", "label": "Systems Thinking in the AI Era" },
       { "href": "/perspectives/context-engineering/", "label": "Beyond Context Engineering" },
       { "href": "/perspectives/ai-native-architecture/", "label": "What Makes Software AI-Native?" }
     ]

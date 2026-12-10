@@ -1,6 +1,7 @@
 ---
 title: Topic Signal Report — Agent Skill
-description: An agent skill for Claude Code, Codex, and Cursor that researches any topic across GitHub, YouTube, Hacker News, arXiv, release notes, and practitioner blogs and produces a structured signal report.
+seoTitle: "Topic Signal Report | Agent Skill"
+description: "An agent skill that researches a topic across GitHub, YouTube, Hacker News, arXiv, release notes, and practitioner blogs, then writes a signal report."
 layout: section.njk
 sectionGroup: skills
 breadcrumb:
@@ -9,7 +10,7 @@ breadcrumb:
   - label: Topic Signal Report
 permalink: /skills/topic-signal-report/
 canonical: https://enricopiovesan.com/skills/topic-signal-report/
-ogTitle: Topic Signal Report — Agent Skill
+ogTitle: "Topic Signal Report | Agent Skill"
 ogDescription: An agent skill that researches any technology topic across six source types and produces a structured signal report. Compatible with Claude Code, Codex, and Cursor.
 ---
 
