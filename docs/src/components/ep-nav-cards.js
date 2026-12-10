@@ -7,10 +7,10 @@ class EpNavCards extends HTMLElement {
     const base = (this.getAttribute('base') || '/').replace(/\/$/, '');
     const cards = [
       { href: `${base}/books/`, label: 'Books', desc: 'Two books on software architecture and AI-native systems' },
-      { href: `${base}/whitepapers/`, label: 'White Papers', desc: 'Five research papers published between 2023 and 2025' },
+      { href: `${base}/whitepapers/`, label: 'White Papers', desc: 'Four white papers published between 2023 and 2025' },
       { href: `${base}/projects/`, label: 'Projects', desc: 'Open source tools and runtimes built from the frameworks' },
       { href: `${base}/writing/`, label: 'Writing', desc: 'Weekly publishing on Medium since May 2025' },
-      { href: `${base}/speaking/`, label: 'Speaking', desc: 'Conference talks on architecture, WASM, and AI-native systems' },
+      { href: `${base}/speaking/`, label: 'Speaking', desc: 'Talk topics on architecture, WASM, and AI agents' },
     ];
 
     this.innerHTML = `

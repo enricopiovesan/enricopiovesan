@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Systems Thinking in the AI Era | Enrico Piovesan</title>
+  <meta name="description" content="When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Systems thinking is the most important skill in the AI era" />
+  <meta property="og:description" content="When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/perspectives/systems-thinking/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-10" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Systems thinking is the most important skill in the AI era" />
+  <meta name="twitter:description" content="When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/perspectives/systems-thinking/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="systems-thinking" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/",
+      "headline": "Systems Thinking Is the Most Important Skill in the AI Era",
+      "description": "When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes.",
+      "url": "https://enricopiovesan.com/perspectives/systems-thinking/",
+      "datePublished": "2026-12-10",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://enricopiovesan.com/architecture-for-ai-agents/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "Perspectives", "item": "https://enricopiovesan.com/perspectives/" }
+          
+        ,{ "@type": "ListItem", "position": 4, "name": "Systems thinking", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Thinking navigation">
+    
+    <a class="section-nav-label" href="/architecture-for-ai-agents/">Thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/" class="active" aria-current="page">Systems thinking</a></li>
+      
+      <li><a href="/uma/">Universal Microservices Architecture</a></li>
+      
+      <li><a href="/c-dad/">Contract-Driven AI Development</a></li>
+      
+      <li><a href="/perspectives/">Perspectives</a></li>
+      
+      <li><a href="/knowledge-graph/">Knowledge Graph</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
+            
+          
+            
+            <li><a href="/perspectives/">Perspectives</a></li>
+            
+          
+            
+            <li><span aria-current="page">Systems thinking</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Systems Thinking Is the Most Important Skill in the AI Era</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p><em>By <a href="/about/">Enrico Piovesan</a>, author of <a href="/books/">Universal Microservices Architecture</a> (Apress)</em></p>
+<p>Writing code used to be the slow part. A feature took days because someone had to type it, test it, and argue about it in review. That cost is falling fast. An AI agent can produce a working function in seconds, and a team with good tooling can produce a lot of them in a week.</p>
+<p>So the question I keep coming back to is what gets scarce when code gets cheap. My answer is the ability to see the whole system: how the parts connect, what each one promises, and what happens downstream when one of them moves. That is systems thinking, and I think it is now the most important skill an engineer can build.</p>
+<h2 id="what-is-systems-thinking-in-software">What is systems thinking in software?</h2>
+<p>It is the habit of looking at relationships before looking at parts. A systems thinker asks where a rule lives, who depends on it, what it assumes about its environment, and what signal will say it broke. The code is one layer. The boundaries, contracts, data flows, and feedback loops around it make up the system.</p>
+<p>Most of the hard bugs I have seen sat between things: two functions, two services, two teams. Each side was correct on its own terms, and the failure was in the connection.</p>
+<h2 id="why-does-ai-make-it-more-important">Why does AI make it more important?</h2>
+<p>An agent works locally. It reads the files in front of it and produces a change that satisfies the request and the tests. It has no memory of the incident that shaped a constraint, and no view of the team three services away that depends on the current behavior. It optimizes the part it can see.</p>
+<p>For one change, that is fine. Across hundreds of changes a week, local optimizations add up. Logic gets copied into a second runtime. A boundary gets crossed because crossing it was the shortest path. An invariant nobody wrote down stops holding. Every change looks right in review, and the system drifts anyway.</p>
+<p>Someone has to hold the whole picture and decide where the boundaries go. The more output agents produce, the more that judgment is worth.</p>
+<h2 id="what-does-it-look-like-in-practice">What does it look like in practice?</h2>
+<p><strong>Draw the boundaries on purpose.</strong> Decide what a capability is, what it owns, and what it must never do. Write that down before anyone, person or agent, starts building.</p>
+<p><strong>Make the relationships explicit.</strong> A contract that says what goes in, what must come out, and what has to stay true is a piece of the system model that a pipeline can check and an agent can read. This is the idea behind <a href="/c-dad/">Contract-Driven AI Development</a>.</p>
+<p><strong>Treat where code runs as a system decision.</strong> The same rule often has to run in the browser, the backend, the edge, and an AI pipeline. Modeling it as one capability with several hosts keeps the copies from drifting apart. That is the point of <a href="/uma/">Universal Microservices Architecture</a>.</p>
+<h2 id="can-it-be-learned">Can it be learned?</h2>
+<p>Yes. I learned it by watching the same failure show up in different companies, on different stacks, with different teams. A few habits helped me more than anything I read:</p>
+<ul>
+<li>Trace one business rule end to end and count how many places it lives.</li>
+<li>Before approving a change, ask what else depends on the thing it touches.</li>
+<li>Write down the reason behind a constraint on the day you add it.</li>
+<li>When you read an incident report, look for the connection that failed.</li>
+</ul>
+<h2 id="where-this-shows-up-in-my-work">Where this shows up in my work</h2>
+<p><a href="/architecture-for-ai-agents/">Architecture for AI agents</a> applies this to companies that are adding agents to their teams. My two books cover two parts of it: <a href="/books/">Universal Microservices Architecture</a> on where logic runs, and <a href="/books/">The Day After AI</a> on making a company legible to agents. <a href="/projects/#traverse">Traverse</a> is the runtime where I test the ideas in code, and the monthly <a href="/radar/">Software Architecture Radar</a> tracks what is changing.</p>
+
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-is-systems-thinking-in-software">What is systems thinking in software?</a></li>
+      
+      <li><a href="#why-does-ai-make-it-more-important">Why does AI make it more important?</a></li>
+      
+      <li><a href="#what-does-it-look-like-in-practice">What does it look like in practice?</a></li>
+      
+      <li><a href="#can-it-be-learned">Can it be learned?</a></li>
+      
+      <li><a href="#where-this-shows-up-in-my-work">Where this shows up in my work</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>

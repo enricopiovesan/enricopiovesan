@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Software Architecture Books, Papers &amp; Projects - Enrico Piovesan</title>
-  <meta name="description" content="Published books, research white papers, and open source tools from Enrico Piovesan, covering UMA, C-DAD, portable systems, and AI-native software architecture." />
+  <title>Work | Books, Papers, and Projects</title>
+  <meta name="description" content="Books, white papers, open source projects, and agent skills by Enrico Piovesan, on portable systems and making software legible to AI agents." />
   
 
   <!-- Open Graph -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="work" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -191,39 +198,21 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     </nav>
 
     <div class="section-body">
-      <h1 class="section-h1">Software Architecture Books, Papers &amp; Projects</h1>
+      <h1 class="section-h1">Work</h1>
       
-      <p>Everything here came from the same starting point: a problem that kept showing up in different companies, different stacks, and different teams, and a decision that the answer had to be architectural rather than incidental. The books, papers, and tools are all attempts to make that answer concrete and usable.</p>
-<h2 id="booksbooks"><a href="/books/">Books</a></h2>
-<p>Two books on software architecture and AI-native systems. The first, <em><a href="https://www.amazon.com/dp/B0GTTTTQH4">Universal Microservices Architecture</a></em>, is published and available on Amazon. It covers the full <abbr title="Universal Microservices Architecture">UMA</abbr> model across 13 runnable chapters in Rust and WebAssembly, with 100% business logic coverage enforced in CI and a live reference application at universalmicroservices.com. It is the only book that treats runtime portability as an architectural primitive rather than a deployment convenience. The second, <em>The Day After AI: Making Software Companies Legible to AI Agents</em>, is forthcoming from Apress with contract signed and manuscript complete. It builds the organizational model for restructuring software teams for the age of AI agents, role by role, using <abbr title="Contract-Driven AI Development">C-DAD</abbr> as its structural foundation. Both books are grounded in the same conviction: that the problems most teams attribute to people or process are actually architectural.</p>
-<h2 id="white-paperswhitepapers"><a href="/whitepapers/">White Papers</a></h2>
-<p>Four research papers published between 2023 and 2025, each addressing a specific structural problem that the industry was either ignoring or solving incompletely. <a href="/whitepapers/csma/"><abbr title="Client-Side Microservices Architecture">CSMA</abbr> (2023)</a> applied service-oriented thinking to the browser and asked why frontend logic kept getting duplicated instead of packaged. <a href="/whitepapers/uma/"><abbr title="Universal Microservices Architecture">UMA</abbr> (2024)</a> extended that question to every runtime in the stack and introduced the portable execution model. <a href="/whitepapers/ecca/"><abbr title="Event Contract Catalog Architecture">ECCA</abbr> (2025)</a> addressed event governance, closing the gap between schema registries and actual contract-level accountability for event-driven systems. <a href="/whitepapers/c-dad/"><abbr title="Contract-Driven AI Development">C-DAD</abbr> (2025)</a> defined how AI agents can navigate software through machine-enforceable contracts rather than code. Each paper is freely available. Each one is also the foundation of shipped tooling or a published book.</p>
-<h2 id="radarradar"><a href="/radar/">Radar</a></h2>
-<p>The Software Architecture Radar is a monthly publication of 10 curated signals from the architecture and AI-native systems space. Generated from the knowledge graph built across the published books, white papers, and articles, reviewed and edited each month.</p>
-<h2 id="projectsprojects"><a href="/projects/">Projects</a></h2>
-<p>Four open source projects, each built to prove that the frameworks work in running code. <a href="https://github.com/enricopiovesan/UMA-code-examples">UMA-code-examples</a> provides 13 chapters of runnable Rust and WASM implementations from the book, with every claim tested in CI. <a href="https://github.com/enricopiovesan/the-day-after-toolkit">the-day-after-toolkit</a> is a CLI that audits codebases for AI agent readiness and scaffolds the contracts needed to fix what it finds, configured out of the box for Claude, Cursor, and Codex. <a href="https://traverse-framework.com">Traverse</a> is a contract-driven Rust and WASM runtime for multi-agent orchestration scenarios, built spec-first and now live at v0.8.1, open source. <a href="https://github.com/youaskm3/youaskm3">youaskm3</a> is a personal knowledge layer that runs entirely on GitHub Pages with no server and no ongoing cost. All four are governed by OpenSpec contracts and CI-enforced quality gates.</p>
-<h2 id="skillsskills"><a href="/skills/">Skills</a></h2>
-<p>A public collection of agent skills for Claude Code, Codex, and Cursor, built around the same contract-first principles as the published frameworks. Skills encode how to approach a specific class of problem, what to verify before proceeding, and what constraints to respect. Browse the collection on GitHub or read about the philosophy behind it.</p>
+      <p>Everything here started from the same place: a problem that kept showing up in different companies, on different stacks, with different teams.</p>
+<ul>
+<li><strong><a href="/books/">Books</a>.</strong> Universal Microservices Architecture (Apress, August 2026) and The Day After AI (Apress, listed for March 2027).</li>
+<li><strong><a href="/whitepapers/">White papers</a>.</strong> Four papers from 2023 to 2025: CSMA, UMA, ECCA, and C-DAD. Free to read.</li>
+<li><strong><a href="/projects/">Projects</a>.</strong> Open source code for the frameworks, including the Traverse runtime (v0.17.1).</li>
+<li><strong><a href="/skills/">Skills</a>.</strong> Agent skills for Claude Code, Codex, and Cursor.</li>
+<li><strong><a href="/radar/">Radar</a>.</strong> Ten architecture signals each month, with an editor's note.</li>
+</ul>
 
     </div>
   </main>
 
   <aside class="section-toc-aside" aria-label="On this page">
-    
-    <span class="section-toc-label">On this page</span>
-    <ul class="section-toc-links">
-      
-      <li><a href="#books">Books</a></li>
-      
-      <li><a href="#white-papers">White Papers</a></li>
-      
-      <li><a href="#radar">Radar</a></li>
-      
-      <li><a href="#projects">Projects</a></li>
-      
-      <li><a href="#skills">Skills</a></li>
-      
-    </ul>
     
   </aside>
 
@@ -234,7 +223,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

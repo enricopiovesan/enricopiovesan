@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>White Papers - Enrico Piovesan</title>
-  <meta name="description" content="Four research papers on software architecture, AI-native systems, and contract-driven development published between 2023 and 2025." />
+  <title>White Papers | CSMA, UMA, ECCA, C-DAD</title>
+  <meta name="description" content="Four architecture white papers by Enrico Piovesan, 2023 to 2025: CSMA, UMA, ECCA, and C-DAD. Free PDFs and a short note on what each one argues." />
   
 
   <!-- Open Graph -->
   <meta property="og:title" content="White Papers" />
-  <meta property="og:description" content="Four research papers on software architecture, AI-native systems, and contract-driven development published between 2023 and 2025." />
+  <meta property="og:description" content="Four architecture white papers, 2023 to 2025: CSMA, UMA, ECCA, and C-DAD. Free to read." />
   <meta property="og:image" content="https://enricopiovesan.com/public/og-whitepapers.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@enricopiovesan" />
   <meta name="twitter:creator" content="@enricopiovesan" />
   <meta name="twitter:title" content="White Papers" />
-  <meta name="twitter:description" content="Four research papers on software architecture, AI-native systems, and contract-driven development published between 2023 and 2025." />
+  <meta name="twitter:description" content="Four architecture white papers, 2023 to 2025: CSMA, UMA, ECCA, and C-DAD. Free to read." />
   <meta name="twitter:image" content="https://enricopiovesan.com/public/og-whitepapers.png" />
 
   <!-- Favicons -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="whitepapers" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -203,7 +210,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
     <div class="section-body">
       <h1 class="section-h1">White Papers</h1>
-      <p>I am not an academic. These papers did not come from a research agenda. They came from problems I could not stop thinking about. After enough years in this industry you start recognizing patterns, the same structural failure showing up in different companies with different stacks and different teams. When a pattern bothers me enough and I cannot find a satisfying answer anywhere, I eventually write one down. That is where all of these came from.</p>
+      <p>These papers came from problems I could not stop thinking about, with no research agenda behind them. After enough years in this industry you start to see the same structural failure in different companies, on different stacks, with different teams. When a pattern bothers me enough and I cannot find a good answer, I eventually write one down. Each paper page has a suggested citation.</p>
 
       
       <div class="paper-entry" id="c-dad">
@@ -218,7 +225,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           </a>
           
           <div class="paper-entry-text">
-            <p>Most of the conversation about AI in software development focuses on what the models can do. This paper focuses on what the codebase needs to provide. AI agents and agentic systems can navigate software that declares its intent through contracts. They struggle with software that only has code. C-DAD introduces a foundation for building AI-native systems where contracts, not code, define collaboration between humans, machines, and runtimes. It covers verifiable contracts, automated reasoning, and hybrid governance as a coherent approach to making codebases that AI agents can actually work with.</p>
+            <p>What a codebase has to provide so AI agents can work in it. Contracts carry the intent, automated reasoning checks it, and hybrid governance splits the work between people and machines.</p>
             <div class="paper-entry-links">
               <a href="/whitepapers/c-dad/">Read →</a>
               <a href="/whitepapers/Contract-Driven%20AI%20Development%20%28C-DAD%29%20-%20White%20Paper.pdf" target="_blank" rel="noopener">Download PDF →</a>
@@ -239,7 +246,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           </a>
           
           <div class="paper-entry-text">
-            <p>Event-driven architectures have a governance problem that schema registries and API management platforms were not designed to solve. Events cross team boundaries, service boundaries, and time boundaries. Without a way to make them discoverable, governable, and consistent at scale, they become a source of invisible coupling that compounds over years. ECCA is a blueprint for an event contract catalog that treats events as first-class architectural artifacts with declared contracts, ownership, and lifecycle.</p>
+            <p>Schema registries and API gateways were not built to govern events that cross teams and years. ECCA treats events as architectural artifacts with a declared contract, an owner, and a lifecycle.</p>
             <div class="paper-entry-links">
               <a href="/whitepapers/ecca/">Read →</a>
               <a href="/whitepapers/Event%20Contract%20Catalog%20Architecture%20%28ECCA%29%20-%20White%20Paper.pdf" target="_blank" rel="noopener">Download PDF →</a>
@@ -260,7 +267,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           </a>
           
           <div class="paper-entry-text">
-            <p>The foundational paper introducing UMA as a portable, contract-based execution model for distributed systems at scale. The central argument is that separating business logic from runtime environment is not just a performance optimization or a deployment convenience. It is an architectural decision that changes what a system can do, where it can run, and how long it can stay coherent as requirements change. This paper establishes the vocabulary and the model that the book later expanded into 13 runnable chapters.</p>
+            <p>Separating business logic from its runtime changes what a system can do, where it can run, and how long it stays coherent. This paper introduced the model that the 2026 book develops.</p>
             <div class="paper-entry-links">
               <a href="/whitepapers/uma/">Read →</a>
               <a href="/whitepapers/Universal%20Microservices%20Architecture%20%28UMA%29%20-%20White%20Paper.pdf" target="_blank" rel="noopener">Download PDF →</a>
@@ -281,7 +288,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           </a>
           
           <div class="paper-entry-text">
-            <p>This is where the thinking started. The browser kept getting treated as a consumer of server logic rather than a legitimate execution environment in its own right. CSMA was an attempt to apply service-oriented thinking to the frontend, packaging business logic as modular, portable units that could run in the browser without depending on a server call for every decision. It was the first time I wrote down a pattern I had been circling around for years, and it became the foundation that UMA built on.</p>
+            <p>Why the browser should be able to run packaged service logic instead of only consuming it from a server. The idea that grew into UMA.</p>
             <div class="paper-entry-links">
               <a href="/whitepapers/csma/">Read →</a>
               <a href="/whitepapers/Client-side%20Microservices%20Architecture%20%28CSMA%29%20-%20White%20Paper.pdf" target="_blank" rel="noopener">Download PDF →</a>
@@ -309,7 +316,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Conference Speaking on Software Architecture &amp; AI - Enrico Piovesan</title>
-  <meta name="description" content="Conference talks on portable systems, contract-driven AI development, and restructuring software for the age of AI agents." />
+  <title>Speaking | Enrico Piovesan</title>
+  <meta name="description" content="Talk topics on systems thinking in the AI era, portable systems, and contract-driven AI development. Speaker bios and how to invite me." />
   
 
   <!-- Open Graph -->
   <meta property="og:title" content="Speaking" />
-  <meta property="og:description" content="Conference talks on architecture, WASM, and AI-native systems drawn from published books and shipped tooling." />
+  <meta property="og:description" content="Talk topics on architecture, WebAssembly, and AI agents, drawn from published books and shipped tooling." />
   <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@enricopiovesan" />
   <meta name="twitter:creator" content="@enricopiovesan" />
   <meta name="twitter:title" content="Speaking" />
-  <meta name="twitter:description" content="Conference talks on architecture, WASM, and AI-native systems drawn from published books and shipped tooling." />
+  <meta name="twitter:description" content="Talk topics on architecture, WebAssembly, and AI agents, drawn from published books and shipped tooling." />
   <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
 
   <!-- Favicons -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="speaking" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -192,23 +199,36 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
     <div class="section-body">
       <h1 class="section-h1">Speaking</h1>
-      <p>I talk about portable systems, contract-driven AI development, and what it actually takes to restructure software for the age of AI agents. Every talk is drawn directly from published books, white papers, and shipped tooling. These are not ideas I am exploring. They are problems I spent years running into and frameworks I built to fix them.</p>
+      <p>I talk about systems thinking in the AI era, portable systems, contract-driven AI development, and what it takes to restructure software for AI agents. Each talk comes from a book, a white paper, or code I have shipped. These are talk topics. Accepted talks will be listed on the CFP log as they happen.</p>
 
+      
+      <div class="talk-entry" id="systems-thinking">
+        <span class="talk-entry-track">Keynote, engineering leadership, and architecture tracks</span>
+        <h2 class="talk-entry-title">Systems Thinking Is the Most Important Skill in the AI Era</h2>
+        
+          
+          <p>AI agents can write code faster than any team. They optimize the part of the system they can see, and across hundreds of changes a week those local wins add up to drift. A boundary gets crossed because it was the shortest path. An invariant nobody wrote down stops holding.</p>
+          
+          <p>This talk argues that seeing the whole system is now the scarce skill. It covers what systems thinking looks like in a codebase, how contracts and deliberate boundaries make the system visible to people and agents, and the habits that build the skill on a team.</p>
+          
+        
+        
+        <p class="talk-entry-source">Based on: <a href="/perspectives/systems-thinking/">The systems thinking essay, the UMA book, and the C-DAD white paper</a></p>
+        
+      </div>
       
       <div class="talk-entry" id="write-once-run-where-it-makes-sense">
         <span class="talk-entry-track">Architecture and platform engineering tracks</span>
         <h2 class="talk-entry-title">Write Once, Run Where It Makes Sense</h2>
         
           
-          <p>Every team I have worked with has the same invisible tax. The payment logic lives in the backend. A version of it lives in the browser. Another version runs at the edge. A fourth gets rewritten when the AI pipeline needs it. Nobody planned this. It just happened because the architecture made assumptions about the environment before it made decisions about the problem.</p>
+          <p>The same business rule ends up in the backend, the browser, the edge, and the AI pipeline. Nobody planned it. The architecture made assumptions about the environment before it made decisions about the problem, and the copies drift.</p>
           
-          <p>This talk is about what it looks like to design the other way around. To separate business logic from execution context so it can run where it makes sense, not where the architecture happens to put it. The framework is Universal Microservices Architecture. The runtime is WebAssembly. The result is a codebase where the same logic runs across browser, backend, edge, and AI pipeline without being rewritten for each one.</p>
-          
-          <p>The talk is grounded in a published book, a 13-chapter runnable companion repo with 100% business logic coverage enforced in CI, and a live reference application.</p>
+          <p>This talk shows how to separate the logic from where it runs, using Universal Microservices Architecture and WebAssembly, so one implementation can run in each place it is needed. It also covers when UMA is too much, and a shared library is the better answer.</p>
           
         
         
-        <p class="talk-entry-source">Based on: <a href="https://www.amazon.com/dp/B0GTTTTQH4">Universal Microservices Architecture (Amazon) and the UMA reference implementation</a></p>
+        <p class="talk-entry-source">Based on: <a href="/books/">The UMA book (Apress, 2026) and the reference implementation</a></p>
         
       </div>
       
@@ -217,15 +237,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         <h2 class="talk-entry-title">Contract-Driven AI Development</h2>
         
           
-          <p>AI coding tools are good at describing what software does. They are not good at knowing why it does it. The constraint that exists because of a regulatory audit three years ago. The non-goal that was obvious in the room and invisible in the repo. The exception path that one engineer carries in their head and nowhere else.</p>
+          <p>AI coding tools describe what software does. They cannot tell why it does it. The constraint from a regulatory audit three years ago, the non-goal that was obvious in the room, the exception path one engineer carries in their head. When an agent meets that code, it guesses.</p>
           
-          <p>When an AI agent encounters that code, it guesses. Sometimes it guesses correctly. Often it does not. The problem is not the model. The problem is that the codebase has no contracts, only code.</p>
-          
-          <p>This talk introduces Contract-Driven AI Development. The core idea is that a specification describes what a system does, but a contract describes why it can be trusted. Verifiable contracts, automated reasoning, and hybrid governance change what agentic systems can do with a codebase and what teams can safely delegate to them.</p>
+          <p>I introduce C-DAD, where a specification describes what a system does and a contract describes why it can be trusted. Verifiable contracts, automated reasoning, and hybrid governance change what a team can safely hand to an agent.</p>
           
         
         
-        <p class="talk-entry-source">Based on: <a href="/whitepapers/">C-DAD White Paper and the-day-after-toolkit</a></p>
+        <p class="talk-entry-source">Based on: <a href="/whitepapers/c-dad/">The C-DAD white paper and the-day-after-toolkit</a></p>
         
       </div>
       
@@ -234,50 +252,50 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         <h2 class="talk-entry-title">The Day After AI: Making Software Companies Legible to AI Agents</h2>
         
           
-          <p>Most software organizations are not ready for AI agents. Not because the technology is immature, but because the codebases were never built to be navigable by anything other than the people who wrote them. Tribal knowledge is the real bottleneck. The intent is locked in people&#39;s heads. The constraints live in Slack threads from two years ago. The capability boundaries exist in someone&#39;s memory, not in a capabilities graph the system can read.</p>
+          <p>Tribal knowledge is what stops agents from working safely in a real codebase. The intent lives in people&#39;s heads. The constraints live in Slack threads from two years ago. When an agent works in that environment it fails quietly, with plausible output that is wrong in ways that take weeks to find.</p>
           
-          <p>When an AI agent tries to work in that environment, it does not fail loudly. It fails quietly. It produces plausible output that is wrong in ways that take weeks to find.</p>
-          
-          <p>This talk is about what it actually takes to fix that. Not a rewrite. It pulls tribal knowledge out into contracts role by role, capability by capability, instead of throwing everything away. What the architect needs to declare. What the developer needs to own. What the PM needs to ask in discovery that a story format was never designed to hold.</p>
+          <p>This talk covers how to move that knowledge into contracts, role by role and capability by capability, without a rewrite. What the architect declares, what the developer owns, and what the PM asks in discovery that a story format was never designed to hold.</p>
           
         
         
-        <p class="talk-entry-source">Based on: <a href="https://thedayafteraibook.com">The Day After AI (forthcoming from Apress) and C-DAD White Paper</a></p>
+        <p class="talk-entry-source">Based on: <a href="https://thedayafteraibook.com">The Day After AI (Apress, listed for March 2027) and the C-DAD white paper</a></p>
         
       </div>
       
       <div class="talk-entry" id="lessons-from-traverse">
-        <span class="talk-entry-track">WASM and Rust engineering tracks</span>
+        <span class="talk-entry-track">WebAssembly and runtime tracks</span>
         <h2 class="talk-entry-title">Building a Contract-Driven WASM Runtime: Lessons from Traverse</h2>
         
           
-          <p>Most WASM projects use WebAssembly for portability. Traverse uses it as an enforcement layer. Every capability call validates inputs against a JSON Schema contract before execution, runs inside a Wasmtime sandbox, and produces a structured trace artifact. The contract is not documentation. It is the runtime boundary.</p>
+          <p>Every Traverse call is validated against a JSON Schema contract, runs in a Wasmtime sandbox, and leaves a trace. The contract is the runtime boundary.</p>
           
-          <p>This talk covers what it actually took to build a contract-driven capability runtime from scratch. The spec-first workflow where 73 governing specs gate every merge. The registry design that makes capabilities discoverable by AI agents via MCP. The decision to treat business capabilities rather than code modules as the primary architectural unit. And where the approach breaks down.</p>
+          <p>I cover what building that took, how the registry lets agents find capabilities over MCP, why business capabilities are the unit instead of code modules, and where the approach breaks down.</p>
           
         
         
-        <p class="talk-entry-source">Based on: <a href="https://traverse-framework.com">Traverse v0.8.1 and the UMA White Paper</a></p>
+        <p class="talk-entry-source">Based on: <a href="/projects/#traverse">Traverse, the open source runtime</a></p>
         
       </div>
       
 
       <div class="talk-entry" id="bio">
-        <h2 class="talk-entry-title">Speaker bio</h2>
+        <h2 class="talk-entry-title">Speaker bios</h2>
+        
+        <p><strong>Short bio.</strong> Enrico Piovesan is a Platform Software Architect at Autodesk. He wrote Universal Microservices Architecture (Apress, 2026) and The Day After AI (Apress, forthcoming 2027), and he maintains the open source runtime Traverse. He lives in Golden, British Columbia.</p>
+        <p><strong>Long bio.</strong></p>
+        
         
           
-          <p>Enrico Piovesan is a platform architect and author who spent years building products across startups in travel, education, and payments before deciding that the problems he kept running into were architectural, not incidental.</p>
+          <p>Enrico Piovesan is a Platform Software Architect at Autodesk. He developed Universal Microservices Architecture, for portable business logic, and Contract-Driven AI Development, for making software legible to AI agents.</p>
           
-          <p>He developed Universal Microservices Architecture as an answer to the portability problem and Contract-Driven AI Development as an answer to the navigability problem. His first book on UMA is available on Amazon. His second book, The Day After AI, is forthcoming from Apress with contract signed and manuscript complete. He has published five research papers since 2023 and maintains four open source projects built from the same frameworks.</p>
-          
-          <p>He is a Platform Software Architect at Autodesk and publishes on architecture and AI-native systems every week on Medium. He is based in Golden, BC, Purcell Mountains, Canada.</p>
+          <p>He wrote Universal Microservices Architecture (Apress, 2026) and The Day After AI (Apress, listed for 2027), and he maintains the open source runtime Traverse. He has published four white papers since 2023, writes on architecture and AI agents every week on Medium, and puts out a monthly Software Architecture Radar. He lives in Golden, British Columbia.</p>
           
         
       </div>
 
       <div class="talk-entry" id="contact">
         <h2 class="talk-entry-title">Book a talk</h2>
-        <p>Currently accepting CFP invitations for architecture, WASM, and AI engineering tracks. All talks are drawn from published work and shipped tooling.</p>
+        <p>I am sending proposals for architecture, WebAssembly, and AI engineering tracks. My Sessionize profile lists the talks and the formats I can give.</p>
         <p><a href="https://sessionize.com/enricopiovesan" target="_blank" rel="noopener">Speaker profile on Sessionize</a> · <a href="https://linkedin.com/in/enricopiovesan" target="_blank" rel="noopener">Connect on LinkedIn →</a></p>
       </div>
     </div>
@@ -287,7 +305,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     
     <span class="section-toc-label">On this page</span>
     <ul class="section-toc-links">
-      <li><a href="#write-once-run-where-it-makes-sense">Write Once, Run Where It Makes Sense</a></li><li><a href="#contract-driven-ai-development">Contract-Driven AI Development</a></li><li><a href="#the-day-after">The Day After AI</a></li><li><a href="#lessons-from-traverse">Lessons from Traverse</a></li><li><a href="#bio">Speaker bio</a></li><li><a href="#contact">Book a talk</a></li>
+      <li><a href="#systems-thinking">Systems Thinking in the AI Era</a></li><li><a href="#write-once-run-where-it-makes-sense">Write Once, Run Where It Makes Sense</a></li><li><a href="#contract-driven-ai-development">Contract-Driven AI Development</a></li><li><a href="#the-day-after">The Day After AI</a></li><li><a href="#lessons-from-traverse">Lessons from Traverse</a></li><li><a href="#bio">Speaker bios</a></li><li><a href="#contact">Book a talk</a></li>
     </ul>
     
   </aside>
@@ -299,7 +317,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

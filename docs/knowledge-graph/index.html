@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Knowledge Graph — Enrico Piovesan - Enrico Piovesan</title>
-  <meta name="description" content="Interactive knowledge graph mapping the relationships between UMA, C-DAD, ECCA, CSMA, and the broader architecture and AI-native software concepts developed by Enrico Piovesan." />
+  <title>Knowledge Graph | Enrico Piovesan</title>
+  <meta name="description" content="An interactive map of how UMA, C-DAD, ECCA, CSMA, and the ideas in the books, papers, and articles connect to each other." />
   
 
   <!-- Open Graph -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="knowledge-graph" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -157,12 +164,16 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
   <aside class="section-nav-aside" aria-label="Thinking navigation">
     
-    <a class="section-nav-label" href="/thinking/">Thinking</a>
+    <a class="section-nav-label" href="/architecture-for-ai-agents/">Thinking</a>
     
     
     <ul class="section-nav-links">
       
-      <li><a href="/concepts/">Concepts</a></li>
+      <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+      
+      <li><a href="/uma/">Universal Microservices Architecture</a></li>
+      
+      <li><a href="/c-dad/">Contract-Driven AI Development</a></li>
       
       <li><a href="/perspectives/">Perspectives</a></li>
       
@@ -179,7 +190,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         
           
             
-            <li><a href="/thinking/">Thinking</a></li>
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
             
           
             
@@ -332,7 +343,7 @@ document.addEventListener('keydown', function(e) {
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

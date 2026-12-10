@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Open Source Projects - Enrico Piovesan</title>
-  <meta name="description" content="Open source projects by Enrico Piovesan. Architecture projects and community tools." />
+  <title>Open Source Projects | Traverse, youaskm3, Toolkit</title>
+  <meta name="description" content="Open source by Enrico Piovesan: Traverse (Rust and WASM contract runtime), the-day-after-toolkit, UMA-code-examples, youaskm3. Status and links for each." />
   
 
   <!-- Open Graph -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="projects" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -204,8 +211,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     </nav>
 
     <div class="section-body">
-      <h1 class="section-h1">Projects</h1>
-      <p>I do not believe in separating thinking from building. The frameworks and papers mean nothing if I cannot show them working in real code. Seniority used to be a reason to step back from the hands-on work. With AI in the picture that era is over.</p>
+      <h1 class="section-h1">Open source projects</h1>
+      <p>I build what I write about. A framework that does not run in real code is only an opinion. The thinking is in the books and white papers, and the code is here for anyone to check.</p>
 
       <h2 class="section-body-section-label" id="architecture-projects">Architecture projects</h2>
       
@@ -213,44 +220,30 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         <div class="project-entry-header">
           <span class="project-entry-meta">
             Runtime, open source
-             · Rust, WASM
+             · Rust, WebAssembly
           </span>
-          <span class="project-entry-status">v0.8.1</span>
+          <span class="project-entry-status">v0.17.1</span>
         </div>
         <h2 class="project-entry-title">Traverse</h2>
-        <p>Traverse makes business logic portable and composable by treating business capabilities, not code modules, as the primary unit of software, governed through contracts and executable across browser, edge, cloud, and device environments. Rust-first and WASM-first from the ground up. Specs are versioned and merge-gating, so pull requests fail if the implementation drifts from the approved spec. Now at v0.8.1, Apache 2.0, and open source. 9 crates, 73 governing specs, a registry, MCP integration so AI agents can call capabilities directly, a quickstart, 6 runnable examples, a blog, and a changelog. Not affiliated with Autodesk.</p>
+        <p>Latest release v0.17.1 (November 16, 2026). Apache 2.0.</p>
+        <p>A runtime for business capabilities. Every call is checked against a JSON Schema contract before it runs, executes inside a Wasmtime sandbox, and produces a trace of the input, output, and contract version. Agents can find and call capabilities through MCP. Shipped hosts are native on Linux, macOS, and Windows, and the browser. Edge is planned. Not affiliated with Autodesk.</p>
         <div class="project-entry-links">
           <a href="https://github.com/traverse-framework/traverse" target="_blank" rel="noopener">GitHub →</a>
           <a href="https://traverse-framework.com" target="_blank" rel="noopener">Site →</a>
         </div>
       </div>
       
-      <div class="project-entry" id="youaskm3">
-        <div class="project-entry-header">
-          <span class="project-entry-meta">
-            Personal knowledge layer
-             · Rust, WASM, Web Components, PWA
-          </span>
-          <span class="project-entry-status">in progress</span>
-        </div>
-        <h2 class="project-entry-title">youaskm3</h2>
-        <p>A personal knowledge layer that makes everything you have read, written, and built queryable as a connected graph — running entirely on infrastructure you own. WASM-native, MCP-powered, designed to work with agentic systems. Runs entirely on GitHub Pages with no server, no database, and no ongoing cost. The federation model means anyone can fork it, run their own instance, and register in a shared registry without depending on a central authority.</p>
-        <div class="project-entry-links">
-          <a href="https://github.com/youaskm3/youaskm3" target="_blank" rel="noopener">GitHub →</a>
-          
-        </div>
-      </div>
-      
       <div class="project-entry" id="the-day-after-toolkit">
         <div class="project-entry-header">
           <span class="project-entry-meta">
-            CLI / developer tooling
+            CLI, developer tooling
              · TypeScript
           </span>
           <span class="project-entry-status">in progress</span>
         </div>
         <h2 class="project-entry-title">the-day-after-toolkit</h2>
-        <p>Audits a codebase for AI agent readiness and scaffolds the contracts needed to make it navigable, turning the ideas in The Day After AI into something a team can run against their own code today. Six commands covering audit and scaffolding. OpenSpec-governed. Ships with configuration for Claude, Cursor, and Codex so it fits directly into the agent workflows teams are already using. Built and functional, not yet published to npm. Full documentation lives at thedayafteraibook.com/toolkit/.</p>
+        
+        <p>A command-line tool that audits a codebase for AI agent readiness and scaffolds the contracts it finds missing. Six commands. Ships with configuration for Claude, Cursor, and Codex. It works, and it is not published on npm yet.</p>
         <div class="project-entry-links">
           <a href="https://github.com/enricopiovesan/the-day-after-toolkit" target="_blank" rel="noopener">GitHub →</a>
           <a href="https://thedayafteraibook.com/toolkit/" target="_blank" rel="noopener">Site →</a>
@@ -261,14 +254,32 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         <div class="project-entry-header">
           <span class="project-entry-meta">
             Reference implementation
-             · Rust, WASM
+             · Rust, WebAssembly
           </span>
           <span class="project-entry-status">active</span>
         </div>
         <h2 class="project-entry-title">UMA-code-examples</h2>
-        <p>The working reference implementation for the UMA book. 13 chapters of runnable Rust and WASM code with 100% business logic test coverage enforced in CI. Every concept in the book has corresponding runnable code — the live reference application at universalmicroservices.com is the same code described in the book, not a simplified demo. Dual MIT and Apache 2.0 licensed.</p>
+        
+        <p>The runnable code for the UMA book, dual licensed MIT and Apache 2.0, with business logic coverage enforced in CI. The reference application at universalmicroservices.com runs the same code.</p>
         <div class="project-entry-links">
           <a href="https://github.com/enricopiovesan/UMA-code-examples" target="_blank" rel="noopener">GitHub →</a>
+          
+        </div>
+      </div>
+      
+      <div class="project-entry" id="youaskm3">
+        <div class="project-entry-header">
+          <span class="project-entry-meta">
+            Personal knowledge layer
+             · Rust, WebAssembly, Web Components
+          </span>
+          <span class="project-entry-status">in progress</span>
+        </div>
+        <h2 class="project-entry-title">youaskm3</h2>
+        
+        <p>A personal knowledge layer that makes what you have read, written, and built queryable as a graph. It runs on GitHub Pages with no server and no database. The repository is still being built milestone by milestone.</p>
+        <div class="project-entry-links">
+          <a href="https://github.com/youaskm3/youaskm3" target="_blank" rel="noopener">GitHub →</a>
           
         </div>
       </div>
@@ -283,7 +294,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           <span class="project-entry-status">in progress</span>
         </div>
         <h2 class="project-entry-title">Patrol Toolkit</h2>
-        <p>A side project for the ski patrol community. Not architecture-driven. Just something useful built for the people who do the work on the mountain.</p>
+        <p>A side project for the ski patrol community. It is not about architecture. It is something useful for the people who do the work on the mountain.</p>
         <div class="project-entry-links">
           <a href="https://github.com/enricopiovesan/Patrol-Toolkit" target="_blank" rel="noopener">GitHub →</a>
           
@@ -298,7 +309,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     
     <span class="section-toc-label">On this page</span>
     <ul class="section-toc-links">
-      <li><a href="#architecture-projects">Architecture projects</a></li><li><a href="#traverse">Traverse</a></li><li><a href="#youaskm3">youaskm3</a></li><li><a href="#the-day-after-toolkit">the-day-after-toolkit</a></li><li><a href="#uma-code-examples">UMA-code-examples</a></li><li><a href="#community-projects">Community projects</a></li><li><a href="#patrol-toolkit">Patrol Toolkit</a></li>
+      <li><a href="#architecture-projects">Architecture projects</a></li><li><a href="#traverse">Traverse</a></li><li><a href="#the-day-after-toolkit">the-day-after-toolkit</a></li><li><a href="#uma-code-examples">UMA-code-examples</a></li><li><a href="#youaskm3">youaskm3</a></li><li><a href="#community-projects">Community projects</a></li><li><a href="#patrol-toolkit">Patrol Toolkit</a></li>
     </ul>
     
   </aside>
@@ -310,7 +321,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

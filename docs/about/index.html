@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>About — Platform Architect &amp; Author - Enrico Piovesan</title>
-  <meta name="description" content="Platform Software Architect at Autodesk, author of Universal Microservices Architecture (Apress), and originator of the C-DAD framework. Based in Golden, BC, Canada." />
+  <title>About Enrico Piovesan | Platform Architect, Autodesk</title>
+  <meta name="description" content="Platform Software Architect at Autodesk. Author of Universal Microservices Architecture (Apress, 2026). Based in Golden, British Columbia." />
   
 
   <!-- Open Graph -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="about" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -160,14 +167,6 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" },
         { "@type": "ListItem", "position": 2, "name": "About", "item": "https://enricopiovesan.com/about/" }
       ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://enricopiovesan.com/#person",
-      "alumniOf": {
-        "@type": "Organization",
-        "name": "Ford Motor Company"
-      }
     }
   ]
 }
@@ -214,23 +213,25 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         <h1 class="section-h1">Enrico Piovesan</h1>
       </div>
       <p>Software should work for users, not for the runtime it happens to run on.</p>
-<p>I spent years building products across startups in travel, education, and payments. Good teams, real users, hard deadlines. And the same problems kept showing up regardless of the company or the stack. Business logic rewritten for every new runtime. Systems that worked in isolation and fell apart at the boundaries. Codebases that only made sense to the people who built them, and only for as long as those people stayed.</p>
+<p>I spent years building products for real users on hard deadlines, with good teams. The same problems kept showing up regardless of the company or the stack. Business logic rewritten for every new runtime. Systems that worked in isolation and fell apart at the boundaries. Codebases that only made sense to the people who built them, and only for as long as those people stayed.</p>
 <p>At some point I stopped treating those as facts of life and started asking why they kept happening. The answer, most of the time, was that the architecture had been designed for the environment instead of the problem.</p>
 <h2 id="what-i-work-on">What I work on</h2>
 <p>The frameworks I have developed address two structural problems that keep showing up in different forms.</p>
-<p><a href="/uma/">Universal Microservices Architecture (<abbr title="Universal Microservices Architecture">UMA</abbr>)</a> is the answer to the portability problem. Why should the same business logic exist in five different forms across browser, backend, edge, and AI pipeline? <abbr title="Universal Microservices Architecture">UMA</abbr> separates what a capability does from where it runs. The same capability executes across any runtime (browser, edge, cloud, AI agent), packaged as a portable, contract-bound unit compiled to WebAssembly. It is the architectural model behind <a href="https://www.amazon.com/dp/B0GTTTTQH4">the book published by Apress</a> and the live reference application at <a href="https://www.universalmicroservices.com">universalmicroservices.com</a>.</p>
+<p><a href="/uma/">Universal Microservices Architecture (<abbr title="Universal Microservices Architecture">UMA</abbr>)</a> is the answer to the portability problem. Why should the same business logic exist in five different forms across browser, backend, edge, and AI pipeline? <abbr title="Universal Microservices Architecture">UMA</abbr> separates what a capability does from where it runs. The same capability executes across any runtime (browser, edge, cloud, AI agent), packaged as a portable, contract-bound unit compiled to WebAssembly. It is the architectural model behind <a href="/books/">the book published by Apress</a> and the live reference application at <a href="https://www.universalmicroservices.com">universalmicroservices.com</a>.</p>
 <p><a href="/c-dad/">Contract-Driven AI Development (<abbr title="Contract-Driven AI Development">C-DAD</abbr>)</a> is the answer to the navigability problem. Why can AI agents describe what software does but not why it does it? That gap is what produces bugs nobody planned for. <abbr title="Contract-Driven AI Development">C-DAD</abbr> makes software legible to AI agents by declaring intent through machine-enforceable contracts rather than leaving it implicit in code. It is the model behind the forthcoming book <a href="/books/">The Day After AI</a> and the <a href="https://github.com/enricopiovesan/the-day-after-toolkit">the-day-after-toolkit</a> CLI.</p>
-<p>Both frameworks came from real problems I could not stop thinking about. They are documented in white papers, implemented in open source tools, and tested in production.</p>
+<p>Both frameworks came from real problems I could not stop thinking about. They are documented in white papers and implemented in open source code anyone can run.</p>
 <h2 id="published-work">Published work</h2>
 <p><strong>Books</strong></p>
 <ul>
-<li><em><a href="https://www.amazon.com/dp/B0GTTTTQH4">Universal Microservices Architecture</a></em>, Apress, 2024. 13 runnable chapters in Rust and WebAssembly. 100% business logic coverage enforced in CI.</li>
-<li><em>The Day After AI: Making Software Companies Legible to AI Agents</em>, Apress, forthcoming. Contract signed, manuscript complete. Full site at <a href="https://thedayafteraibook.com">thedayafteraibook.com</a>.</li>
+<li><em><a href="/books/">Universal Microservices Architecture</a></em>, Apress, August 2026. A <a href="https://github.com/enricopiovesan/UMA-code-examples">companion repository</a> has the runnable Rust and WebAssembly code, with business logic coverage enforced in CI.</li>
+<li><em>The Day After AI: Making Software Companies Legible to AI Agents</em>, Apress, listed for March 2027. The book site is <a href="https://thedayafteraibook.com">thedayafteraibook.com</a>.</li>
 </ul>
-<p><strong>White papers.</strong> Four research papers published 2023–2025: <a href="/whitepapers/csma/"><abbr title="Client-Side Microservices Architecture">CSMA</abbr></a>, <a href="/whitepapers/uma/"><abbr title="Universal Microservices Architecture">UMA</abbr></a>, <a href="/whitepapers/ecca/"><abbr title="Event Contract Catalog Architecture">ECCA</abbr></a>, <a href="/whitepapers/c-dad/"><abbr title="Contract-Driven AI Development">C-DAD</abbr></a>.</p>
+<p><strong>White papers.</strong> Four papers published from 2023 to 2025: <a href="/whitepapers/csma/"><abbr title="Client-Side Microservices Architecture">CSMA</abbr></a>, <a href="/whitepapers/uma/"><abbr title="Universal Microservices Architecture">UMA</abbr></a>, <a href="/whitepapers/ecca/"><abbr title="Event Contract Catalog Architecture">ECCA</abbr></a>, <a href="/whitepapers/c-dad/"><abbr title="Contract-Driven AI Development">C-DAD</abbr></a>.</p>
+<p><strong>Writing.</strong> Weekly on <a href="/writing/">Medium</a> since May 2025, plus the monthly <a href="/radar/">Software Architecture Radar</a>.</p>
 <p><strong>Open source.</strong> <a href="https://github.com/enricopiovesan/UMA-code-examples">UMA-code-examples</a>, <a href="https://github.com/enricopiovesan/the-day-after-toolkit">the-day-after-toolkit</a>, <a href="https://traverse-framework.com">Traverse</a>, <a href="https://github.com/youaskm3/youaskm3">youaskm3</a>.</p>
-<h2 id="background">Background</h2>
-<p>I am a Platform Software Architect at Autodesk. Before that I spent four years as a Domain Software Architect at Ford, and before that I co-founded companies in travel, education, and payments. I moved from Italy to Canada about ten years ago and ended up in Golden, BC, which is a small town in the Purcell Mountains with exceptional snow. I am a certified ski instructor and a ski patroller. I have two daughters who think the word monolith is scary, and I have not corrected them. I still make real carbonara. No cream, no shortcuts.</p>
+<h2 id="outside-work">Outside work</h2>
+<p>I am a Platform Software Architect at Autodesk. <a href="https://www.linkedin.com/in/enricopiovesan/">Full experience on LinkedIn</a>.</p>
+<p>I moved from Italy to Canada about ten years ago and ended up in Golden, BC, which is a small town in the Purcell Mountains with exceptional snow. I am a certified CSIA ski instructor and a ski patroller. I have two daughters who think the word monolith is scary, and I have not corrected them. I still make real carbonara. No cream.</p>
 <p>I do not believe in work life balance. I believe in seasons. This is mine to give everything.</p>
 
     </div>
@@ -245,7 +246,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       
       <li><a href="#published-work">Published work</a></li>
       
-      <li><a href="#background">Background</a></li>
+      <li><a href="#outside-work">Outside work</a></li>
       
     </ul>
     
@@ -258,7 +259,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Software Architecture Writing on Medium - Enrico Piovesan</title>
-  <meta name="description" content="Two weekly Medium series on software architecture and AI-native systems. One covering C-DAD and agentic patterns, one covering UMA, WebAssembly, and portable systems." />
+  <title>Writing | Software Architecture on Medium</title>
+  <meta name="description" content="Two weekly Medium series on software architecture and AI agents, plus a monthly Radar. Start here for the best posts, then follow the series." />
   
 
   <!-- Open Graph -->
   <meta property="og:title" content="Writing" />
-  <meta property="og:description" content="Weekly writing on software architecture, WASM, and AI-native systems. Two Medium publication series." />
+  <meta property="og:description" content="Two weekly Medium series on software architecture and AI agents, plus a monthly Software Architecture Radar." />
   <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@enricopiovesan" />
   <meta name="twitter:creator" content="@enricopiovesan" />
   <meta name="twitter:title" content="Writing" />
-  <meta name="twitter:description" content="Weekly writing on software architecture, WASM, and AI-native systems. Two Medium publication series." />
+  <meta name="twitter:description" content="Two weekly Medium series on software architecture and AI agents, plus a monthly Software Architecture Radar." />
   <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
 
   <!-- Favicons -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="writing" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -194,14 +201,33 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       <h1 class="section-h1">Writing</h1>
       
         
-        <p>I started writing to think, not to publish. A post is usually me trying to work out whether an idea holds up when I write it down. Sometimes it does not and I learn something. Sometimes it does and it becomes the seed of a white paper. Some of the white papers eventually became a book. I am not sure that is a writing strategy. It is just what happened.</p>
+        <p>I started writing to think. A post is usually me working out whether an idea holds up on the page. Some do not, and I learn that. Some do, and they become a white paper. Some of the white papers became books.</p>
         
-        <p>I have been at this for a short time and I am still figuring it out. What I do know is that if you want to understand something deeply you have to force yourself to write about it and build it. The writing makes the thinking visible. The building makes the thinking honest. The published artifact is almost a bonus. The real value is in what you learned getting there.</p>
+        <p>I have written weekly on Medium since May 2025. Writing makes the thinking visible, and building it keeps the thinking honest.</p>
         
       
 
       
-      <div class="writing-entry" id="mastering-software-architecture">
+      <div class="writing-entry" id="start-here">
+        <h2 class="writing-entry-title">Start here</h2>
+        <ul>
+          
+          <li><a href="https://medium.com/software-architecture-in-the-age-of-ai/why-this-code-looks-wrong-is-the-most-dangerous-sentence-in-software-988f700bed10" target="_blank" rel="noopener">Why &quot;this code looks wrong&quot; is the most dangerous sentence in software</a> <span class="writing-entry-cadence">System legibility, AI agents</span></li>
+          
+          <li><a href="https://medium.com/the-rise-of-device-independent-architecture/your-health-check-is-lying-to-you-8367821e6c87" target="_blank" rel="noopener">Your health check is lying to you</a> <span class="writing-entry-cadence">Runtime contracts</span></li>
+          
+          <li><a href="https://medium.com/the-rise-of-device-independent-architecture/your-events-arrived-but-in-what-order-f5d1c6ff489a" target="_blank" rel="noopener">Your events arrived. But in what order?</a> <span class="writing-entry-cadence">Runtime determinism</span></li>
+          
+          <li><a href="https://medium.com/software-architecture-in-the-age-of-ai/the-architecture-review-that-actually-works-happens-before-the-sprint-starts-11e0ecaae4b9" target="_blank" rel="noopener">The architecture review that actually works happens before the sprint starts</a> <span class="writing-entry-cadence">Architecture review</span></li>
+          
+          <li><a href="https://medium.com/the-rise-of-device-independent-architecture/the-book-is-out-whats-inside-and-why-it-exists-3ecdcc813291" target="_blank" rel="noopener">The Book Is Out: What&#39;s Inside and Why It Exists</a> <span class="writing-entry-cadence">UMA</span></li>
+          
+        </ul>
+      </div>
+      
+
+      
+      <div class="writing-entry" id="start-here">
         <span class="writing-entry-cadence">Wednesdays</span>
         <h2 class="writing-entry-title"><a href="https://medium.com/software-architecture-in-the-age-of-ai" target="_blank" rel="noopener">Mastering Software Architecture for the AI Era</a></h2>
         <p>This is where the C-DAD thinking lives. Posts about contract-driven development, AI-native architecture, what it actually takes to make software organizations ready for agentic systems, and the patterns that keep showing up when that goes wrong. The writing here tends to be more conceptual. It is me trying to figure out what the next version of software architecture looks like when AI agents are a real part of the system.</p>
@@ -216,7 +242,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
         
       </div>
       
-      <div class="writing-entry" id="device-independent-architecture">
+      <div class="writing-entry" id="mastering-software-architecture">
         <span class="writing-entry-cadence">Fridays</span>
         <h2 class="writing-entry-title"><a href="https://medium.com/the-rise-of-device-independent-architecture" target="_blank" rel="noopener">The Rise of Device-Independent Architecture</a></h2>
         <p>This is where the UMA thinking lives. Posts about WebAssembly, portable systems, device-independent architecture, and what it means to design software that runs where it makes sense instead of where the stack happens to put it. The writing here tends to be more technical. It is me working through the ideas that ended up in the book and the companion repository.</p>
@@ -236,13 +262,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
       <div class="writing-entry">
         <h2 id="software-architecture-radar">Software Architecture Radar</h2>
-        <p>A monthly publication of 10 architecture signals worth paying attention to. Curated from the knowledge graph behind the published work and reviewed each month. Each issue includes a short editorial note on what the signals point to collectively, followed by the ten items.</p>
+        <p>Each month I pick ten architecture signals from GitHub, arXiv, Hacker News, release notes, and practitioner blogs, then write a short editor's note on what they point to together.</p>
         <div class="writing-entry-links"><a href="/radar/">Browse all issues</a></div>
       </div>
 
       
       <div class="writing-entry">
-        <p><a href="https://blog.enricopiovesan.com" target="_blank" rel="noopener">Personal profile on Medium →</a></p>
+        <p><a href="https://medium.com/@enricopiovesan" target="_blank" rel="noopener">Personal profile on Medium →</a></p>
       </div>
       
     </div>
@@ -252,7 +278,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     
     <span class="section-toc-label">On this page</span>
     <ul class="section-toc-links">
-      <li><a href="#mastering-software-architecture">Software Architecture for AI Era</a></li><li><a href="#device-independent-architecture">Device-Independent Architecture</a></li>
+      <li><a href="#start-here">Start here</a></li><li><a href="#mastering-software-architecture">Software Architecture for AI Era</a></li><li><a href="#device-independent-architecture">Device-Independent Architecture</a></li>
     </ul>
     
   </aside>
@@ -264,7 +290,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

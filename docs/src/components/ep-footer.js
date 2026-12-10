@@ -173,11 +173,11 @@ class EpFooter extends HTMLElement {
           <p class="footer-col-label">Thinking</p>
           <ul>
             <li>
-              <a href="${b}/concepts/">Concepts</a>
+              <a href="${b}/architecture-for-ai-agents/">Architecture for AI agents</a>
               <ul class="footer-sub">
-                <li><a href="${b}/concepts/universal-microservices/">Universal Microservices</a></li>
-                <li><a href="${b}/concepts/contract-driven-ai-development/">Contract-Driven AI Dev</a></li>
-                <li><a href="${b}/concepts/agentic-systems/">Agentic Systems</a></li>
+                <li><a href="${b}/perspectives/systems-thinking/">Systems Thinking</a></li>
+                <li><a href="${b}/uma/">Universal Microservices</a></li>
+                <li><a href="${b}/c-dad/">Contract-Driven AI Dev</a></li>
               </ul>
             </li>
             <li>

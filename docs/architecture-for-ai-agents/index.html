@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Architecture for AI Agents: Paved Paths and Contracts</title>
+  <meta name="description" content="How to make a company legible to AI agents: replace tribal knowledge with declared contracts and build paved paths with guardrails." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Architecture for AI agents" />
+  <meta property="og:description" content="How to make a company legible to AI agents: replace tribal knowledge with declared contracts and build paved paths with guardrails." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/architecture-for-ai-agents/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-10" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Architecture for AI agents" />
+  <meta name="twitter:description" content="How to make a company legible to AI agents: replace tribal knowledge with declared contracts and build paved paths with guardrails." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/architecture-for-ai-agents/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="architecture-for-ai-agents" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/architecture-for-ai-agents/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "What does legible to AI agents mean?", "acceptedAnswer": { "@type": "Answer", "text": "The system declares what it does, why, and under what limits, in a form an agent can read without asking a person." } },
+    { "@type": "Question", "name": "What is a paved path?", "acceptedAnswer": { "@type": "Answer", "text": "A default route through the platform that has the safe choices already made, so teams do not rebuild them." } },
+    { "@type": "Question", "name": "Is this the same as better documentation?", "acceptedAnswer": { "@type": "Answer", "text": "Documentation describes a system. A contract is checked by the pipeline, so it stays true as the code changes." } },
+    { "@type": "Question", "name": "Where do I start?", "acceptedAnswer": { "@type": "Answer", "text": "With the capability that breaks most often when someone new touches it." } }
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/architecture-for-ai-agents/",
+      "headline": "Architecture for AI agents",
+      "description": "How to make a company legible to AI agents: replace tribal knowledge with declared contracts and build paved paths with guardrails.",
+      "url": "https://enricopiovesan.com/architecture-for-ai-agents/",
+      "datePublished": "2026-12-10",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/architecture-for-ai-agents/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Architecture for AI agents", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Thinking navigation">
+    
+    <a class="section-nav-label active" href="/architecture-for-ai-agents/">Thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+      
+      <li><a href="/uma/">Universal Microservices Architecture</a></li>
+      
+      <li><a href="/c-dad/">Contract-Driven AI Development</a></li>
+      
+      <li><a href="/perspectives/">Perspectives</a></li>
+      
+      <li><a href="/knowledge-graph/">Knowledge Graph</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><span aria-current="page">Architecture for AI agents</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Architecture for AI agents</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p>An AI agent can read your whole repository in seconds. It cannot ask the engineer who wrote the payment rule what the rule is for. That gap is an architecture problem, and it is the one I work on. It is also why I think <a href="/perspectives/systems-thinking/">systems thinking is the most important skill in the AI era</a>: someone has to see the whole system and write it down in a form an agent can use.</p>
+<h2 id="what-agents-cannot-see">What agents cannot see</h2>
+<p>Most companies keep their most important knowledge in places an agent never looks. A constraint lives in a Slack thread from two years ago. An exception path lives in one engineer's head. The boundary between two services lives in a diagram that stopped matching the code a long time ago.</p>
+<p>People worked around this by asking each other. Agents proceed without asking, and the output looks right. It fails later, in a way that takes weeks to trace back.</p>
+<h2 id="why-this-lands-on-the-platform-team">Why this lands on the platform team</h2>
+<p>A product team can solve this locally, and local fixes do not add up. Agents work across many systems. They need one place that says what is true, and a safe default path to follow.</p>
+<p>That is platform work. A paved path makes the safe way the easy way. A guardrail is a rule the pipeline enforces, so it does not depend on someone remembering it. A source of truth is a contract that says what a capability does, what it needs, and what must hold afterwards.</p>
+<h2 id="replace-tribal-knowledge-with-contracts">Replace tribal knowledge with contracts</h2>
+<p>A contract is a machine-readable declaration of a capability: its preconditions, its postconditions, its invariants, and its exception flows. A pipeline can check it, an agent can read it, and a new hire can learn from it. A wiki page can do only the last of those.</p>
+<p>The method I use is called <a href="/c-dad/">Contract-Driven AI Development</a>. People write the intent and machines validate the implementation. Both stay in the loop.</p>
+<h2 id="when-several-agents-share-a-system">When several agents share a system</h2>
+<p>The hardest version of this problem shows up when several agents work on the same codebase, pipeline, or capability graph at once. One agent changes a behavior that another is reasoning about. A third writes code that passes the tests and breaks an invariant nobody declared. Each change looks correct on its own, and the system breaks at the boundary.</p>
+<p>Contracts give each agent a declared boundary to work inside. An orchestration layer can then check that agents compose capabilities correctly before anything runs, and report a conflict as a contract violation instead of a production incident.</p>
+<h2 id="start-with-one-capability">Start with one capability</h2>
+<p>You do not need a rewrite. Pick one capability, write its contract, and put a check in CI. Then pick the next one. Each extraction leaves the rest of the codebase alone until its turn, and the value shows up after the first slice.</p>
+<h2 id="make-it-portable">Make it portable</h2>
+<p>Once a capability has a contract, it can run where it makes sense. <a href="/uma/">Universal Microservices Architecture</a> describes how to package it as a WebAssembly unit that behaves the same in the browser, on a server, and inside an agent.</p>
+<h2 id="what-i-have-built-on-this">What I have built on this</h2>
+<ul>
+<li><a href="https://traverse-framework.com">Traverse</a> checks each capability call against its contract and records a trace. Agents reach it over MCP. The latest release is v0.17.1.</li>
+<li><a href="https://github.com/enricopiovesan/the-day-after-toolkit">the-day-after-toolkit</a> audits a codebase for agent readiness and scaffolds the contracts it finds missing.</li>
+<li>The <a href="/radar/">Software Architecture Radar</a> tracks what is changing, monthly.</li>
+<li>Two books go deeper: <a href="/books/">Universal Microservices Architecture</a> and <a href="/books/">The Day After AI</a>.</li>
+</ul>
+<h2 id="questions">Questions</h2>
+<p><strong>What does &quot;legible to AI agents&quot; mean?</strong>
+The system declares what it does, why, and under what limits, in a form an agent can read without asking a person.</p>
+<p><strong>What is a paved path?</strong>
+A default route through the platform that has the safe choices already made, so teams do not rebuild them.</p>
+<p><strong>Is this the same as better documentation?</strong>
+Documentation describes a system. A contract is checked by the pipeline, so it stays true as the code changes.</p>
+<p><strong>Where do I start?</strong>
+With the capability that breaks most often when someone new touches it.</p>
+<h2 id="read-next">Read next</h2>
+<ul>
+<li><a href="/perspectives/systems-thinking/">Systems thinking is the most important skill in the AI era</a></li>
+<li><a href="/perspectives/ai-native-architecture/">What makes software AI-native?</a></li>
+<li><a href="/perspectives/context-engineering/">Beyond context engineering</a></li>
+<li><a href="/whitepapers/c-dad/">The C-DAD white paper</a></li>
+</ul>
+
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-agents-cannot-see">What agents cannot see</a></li>
+      
+      <li><a href="#why-this-lands-on-the-platform-team">Why this lands on the platform team</a></li>
+      
+      <li><a href="#replace-tribal-knowledge-with-contracts">Replace tribal knowledge with contracts</a></li>
+      
+      <li><a href="#when-several-agents-share-a-system">When several agents share a system</a></li>
+      
+      <li><a href="#start-with-one-capability">Start with one capability</a></li>
+      
+      <li><a href="#make-it-portable">Make it portable</a></li>
+      
+      <li><a href="#what-i-have-built-on-this">What I have built on this</a></li>
+      
+      <li><a href="#questions">Questions</a></li>
+      
+      <li><a href="#read-next">Read next</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>

@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Universal Microservices Architecture (UMA) - Enrico Piovesan</title>
-  <meta name="description" content="Universal Microservices Architecture is a portable, contract-driven execution model for distributed systems that separates business logic from runtime environment." />
+  <title>Universal Microservices Architecture (UMA) Explained</title>
+  <meta name="description" content="UMA separates what a service does from where it runs. Logic is written once as a WebAssembly capability with a contract. Origin, model, and trade-offs." />
   
 
   <!-- Open Graph -->
   <meta property="og:title" content="Universal Microservices Architecture (UMA)" />
-  <meta property="og:description" content="A portable, contract-driven execution model for distributed systems. Write once, run where it makes sense." />
+  <meta property="og:description" content="UMA separates what a service does from where it runs. Logic is written once as a WebAssembly capability with a contract." />
   <meta property="og:image" content="https://enricopiovesan.com/public/og-uma.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@enricopiovesan" />
   <meta name="twitter:creator" content="@enricopiovesan" />
   <meta name="twitter:title" content="Universal Microservices Architecture (UMA)" />
-  <meta name="twitter:description" content="A portable, contract-driven execution model for distributed systems. Write once, run where it makes sense." />
+  <meta name="twitter:description" content="UMA separates what a service does from where it runs. Logic is written once as a WebAssembly capability with a contract." />
   <meta name="twitter:image" content="https://enricopiovesan.com/public/og-uma.png" />
 
   <!-- Favicons -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="uma" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -162,18 +169,23 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
     },
     {
       "@type": "Question",
-      "name": "Why do environment assumptions compound over time?",
+      "name": "Why do environment assumptions pile up?",
       "acceptedAnswer": { "@type": "Answer", "text": "Most distributed architectures make environment assumptions too early. The database layer assumes a server. The UI layer assumes a browser. Each assumption creates a coupling that limits where logic can run and multiplies the cost of every change. Teams that built their architecture with runtime assumptions baked in are now paying for those assumptions with every new environment they need to support." }
     },
     {
       "@type": "Question",
-      "name": "How does UMA differ from standard microservices?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. UMA takes portability further: the capability itself is runtime-agnostic. Standard microservices solve the deployment problem. UMA solves the portability problem — one implementation, any deployment environment." }
+      "name": "How is UMA different from standard microservices?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. UMA takes portability further: the capability itself is runtime-agnostic. Standard microservices solve the deployment problem. UMA solves the portability problem: one implementation, any deployment environment." }
+    },
+    {
+      "@type": "Question",
+      "name": "When is UMA too much?",
+      "acceptedAnswer": { "@type": "Answer", "text": "If the logic runs in one place and will stay there, a normal service or a shared library is simpler. UMA pays off when the same rule has to run in several environments and the copies have started to drift." }
     },
     {
       "@type": "Question",
       "name": "Where did UMA come from?",
-      "acceptedAnswer": { "@type": "Answer", "text": "UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024, followed by a book with 13 chapters of runnable Rust and WASM code and a live reference application at universalmicroservices.com." }
+      "acceptedAnswer": { "@type": "Answer", "text": "UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024. The Apress book followed in August 2026, with a companion repository of runnable Rust and WASM code and a live reference application at universalmicroservices.com." }
     }
   ]
 }
@@ -212,25 +224,27 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
     <div class="section-body">
       <h1 class="section-h1">Universal Microservices Architecture (UMA)</h1>
-      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: July 2026</p>
-      <p>Every team I have worked with has the same invisible tax. The payment logic lives in the backend. A version of it lives in the browser. Another version runs at the edge. A fourth gets rewritten when the AI pipeline needs it. Nobody planned this. It just happened because the architecture made assumptions about the environment before it made decisions about the problem. Over time the copies drift. A bug gets fixed in one place and not the others. A business rule changes and three of the four versions get updated. The system becomes harder to reason about, harder to change, and harder to trust. The tax compounds. Universal Microservices Architecture is a response to that problem.</p>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p>Every team I have worked with pays the same hidden tax. The payment logic lives in the backend. A version of it lives in the browser. Another runs at the edge, and a fourth gets rewritten when the AI pipeline needs it. Nobody planned it. The architecture made assumptions about the environment before it made decisions about the problem. The copies drift, a bug gets fixed in one place and left in the others, and the system gets harder to reason about. Universal Microservices Architecture is my answer to that.</p>
 <h2 id="what-is-universal-microservices-architecture">What is Universal Microservices Architecture?</h2>
-<p>A portable, contract-driven execution model for distributed systems. Each business capability is packaged as a self-describing service that declares its contracts, metadata, and execution requirements independently of any runtime. The same capability runs identically across browser, edge, cloud, and AI pipeline without duplicating the logic or losing behavioral coherence. The shortest summary is not &quot;write once, run everywhere.&quot; It is: write once, run where it makes sense. The capability is defined once, tested once, versioned once. The runtime is a deployment decision, not an architectural one. WebAssembly makes this possible at the execution level. Contracts make it trustworthy at the system level.</p>
-<h2 id="why-do-environment-assumptions-compound-over-time">Why do environment assumptions compound over time?</h2>
-<p>Most distributed architectures make environment assumptions too early. The database layer assumes a server. The UI layer assumes a browser. The edge layer gets its own rewrite. Each assumption creates a coupling that limits where logic can run and multiplies the cost of every change. When AI pipelines arrive, they need to invoke the same business logic that the browser and backend use. Edge computing needs the same validation rules that the server enforces. The cost of environment-specific rewrites has gone up, not down. Teams that built their architecture with runtime assumptions baked in are now paying for those assumptions with every new environment they need to support.</p>
-<h2 id="how-does-uma-differ-from-standard-microservices">How does UMA differ from standard microservices?</h2>
-<p>Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. A microservice running in a container is still tied to a server environment. <abbr title="Universal Microservices Architecture">UMA</abbr> takes the portability further: the capability itself is runtime-agnostic. This is a different class of problem. Standard microservices solve the deployment problem (one service, one deployment unit). UMA solves the portability problem (one implementation, any deployment environment). Both matter. They are not the same thing, and solving one does not solve the other.</p>
+<p><abbr title="Universal Microservices Architecture">UMA</abbr> is a portable, contract-driven execution model for distributed systems. Each business capability is packaged as a self-describing service that declares its contract, its metadata, and its execution needs independently of any runtime. The same capability runs in the browser, at the edge, in the cloud, and in an AI pipeline, without a second copy of the logic.</p>
+<p>My summary is &quot;write once, run where it makes sense.&quot; Some logic belongs on the server, and UMA leaves that choice open. The capability is defined once, tested once, and versioned once. WebAssembly makes the execution portable. The contract makes the result something you can trust.</p>
+<h2 id="why-do-environment-assumptions-pile-up">Why do environment assumptions pile up?</h2>
+<p>Most architectures make environment assumptions early. The database layer assumes a server, the UI layer assumes a browser, and the edge gets its own rewrite. Every assumption limits where the logic can run and raises the cost of each change. AI pipelines now need the same pricing, validation, and eligibility rules that the backend already has. Teams that baked runtime assumptions in are paying for them with every new environment.</p>
+<h2 id="how-is-uma-different-from-standard-microservices">How is UMA different from standard microservices?</h2>
+<p>Standard microservices reduce coupling between services. A service in a container is still tied to a server environment. UMA goes further and makes the capability itself runtime-agnostic. Microservices handle deployment, with one service per deployable unit. UMA handles portability, with one implementation for any environment. Both are useful, and they answer separate questions.</p>
+<h2 id="when-is-uma-too-much">When is UMA too much?</h2>
+<p>If the logic runs in one place and will stay there, a normal service or a shared library is simpler. UMA pays off when the same rule has to run in several environments and the copies have started to drift.</p>
 <h2 id="where-did-uma-come-from">Where did UMA come from?</h2>
-<p>UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. The question was simple: why should the browser always be a consumer of server logic rather than a legitimate execution environment in its own right? That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024. The book followed with 13 chapters of runnable Rust and WASM code, 100% business logic coverage enforced in CI, and a live reference application. The full model, concepts, and reference implementation live at universalmicroservices.com.</p>
-<p><a href="https://traverse-framework.com">Traverse</a> is the contract-driven WASM runtime built on UMA principles. It takes portability further, governing every capability call with a machine-readable contract and tracing every execution.</p>
-<h2 id="the-work">The work</h2>
+<p>It started with Client-Side Microservices Architecture, a 2023 paper that asked why the browser should only consume server logic when it can run logic too. The UMA white paper followed in August 2024 and asked the same question of every runtime. The Apress book came out in August 2026.</p>
+<h2 id="build-with-it">Build with it</h2>
+<p><a href="/projects/#traverse">Traverse</a> is the open source runtime built on UMA ideas. Every capability call is checked against a contract and leaves a trace. The latest release is v0.17.1.</p>
 <ul>
-<li><a href="https://www.universalmicroservices.com">universalmicroservices.com</a>, the full model, reference app, and documentation</li>
-<li><a href="https://www.amazon.com/dp/B0GTTTTQH4">Universal Microservices Architecture Book</a>, the full implementation guide. Published on Amazon.</li>
-<li><a href="https://github.com/enricopiovesan/UMA-code-examples">UMA-code-examples</a>, 13 chapters of runnable Rust and WASM code</li>
-<li><a href="/whitepapers/">UMA White Paper</a>, the foundational paper. August 2024.</li>
-<li><a href="/whitepapers/"><abbr title="Client-Side Microservices Architecture">CSMA</abbr> White Paper</a>, where the thinking started. June 2023.</li>
-<li><a href="https://traverse-framework.com">Traverse</a>, the contract-driven WASM runtime built on UMA principles</li>
+<li><a href="/books/">Universal Microservices Architecture</a>, the Apress book (August 2026)</li>
+<li><a href="/whitepapers/uma/">UMA white paper</a>, August 2024</li>
+<li><a href="/whitepapers/csma/">CSMA white paper</a>, where the thinking started in June 2023</li>
+<li><a href="https://github.com/enricopiovesan/UMA-code-examples">UMA-code-examples</a>, the runnable Rust and WebAssembly code for the book</li>
+<li><a href="https://www.universalmicroservices.com">universalmicroservices.com</a>, the model and a live reference application</li>
 </ul>
 
     </div>
@@ -243,13 +257,15 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       
       <li><a href="#what-is-universal-microservices-architecture">What is Universal Microservices Architecture?</a></li>
       
-      <li><a href="#why-do-environment-assumptions-compound-over-time">Why do environment assumptions compound over time?</a></li>
+      <li><a href="#why-do-environment-assumptions-pile-up">Why do environment assumptions pile up?</a></li>
       
-      <li><a href="#how-does-uma-differ-from-standard-microservices">How does UMA differ from standard microservices?</a></li>
+      <li><a href="#how-is-uma-different-from-standard-microservices">How is UMA different from standard microservices?</a></li>
+      
+      <li><a href="#when-is-uma-too-much">When is UMA too much?</a></li>
       
       <li><a href="#where-did-uma-come-from">Where did UMA come from?</a></li>
       
-      <li><a href="#the-work">The work</a></li>
+      <li><a href="#build-with-it">Build with it</a></li>
       
     </ul>
     
@@ -262,7 +278,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

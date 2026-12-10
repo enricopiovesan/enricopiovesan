@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Software Architecture Books by Enrico Piovesan - Enrico Piovesan</title>
-  <meta name="description" content="Two books by Enrico Piovesan on software architecture and AI-native systems. Universal Microservices Architecture published by Apress. The Day After AI forthcoming from Apress, making software companies legible to AI agents." />
+  <title>Books by Enrico Piovesan | UMA and The Day After AI</title>
+  <meta name="description" content="Two Apress books: Universal Microservices Architecture (2026) and The Day After AI, on making software companies legible to AI agents. Details and links." />
   
 
   <!-- Open Graph -->
@@ -105,7 +105,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -113,12 +119,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -137,10 +144,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="books" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -166,11 +173,18 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "name": "Universal Microservices Architecture",
       "author": { "@id": "https://enricopiovesan.com/#person" },
       "publisher": { "@type": "Organization", "name": "Apress" },
-      "datePublished": "2026",
-      "description": "The complete guide to portable, runtime-agnostic service design with working examples and architecture diagrams.",
+      "alternativeHeadline": "Device-Independent Modeling for Distributed Systems Using WebAssembly",
+      "datePublished": "2026-08-14",
+      "isbn": "9798868827945",
+      "description": "A portable, contract-driven way to build services. Each business capability is packaged as a self-describing WebAssembly unit that runs the same way in every environment.",
       "inLanguage": "en",
       "genre": "Technology",
-      "url": "https://www.amazon.com/dp/B0GTTTTQH4"
+      "url": "https://enricopiovesan.com/books/",
+      "sameAs": [
+        "https://link.springer.com/book/10.1007/979-8-8688-2794-5",
+        "https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/",
+        "https://www.amazon.com/dp/B0GTTTTQH4"
+      ]
     },
     {
       "@type": "Book",
@@ -178,7 +192,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "name": "The Day After AI: Making Software Companies Legible to AI Agents",
       "author": { "@id": "https://enricopiovesan.com/#person" },
       "publisher": { "@type": "Organization", "name": "Apress" },
-      "description": "Forthcoming from Apress, contract signed and manuscript complete. Covers tribal knowledge as the bottleneck, contracts as the fix, the capabilities graph, and extraction over refactoring.",
+      "description": "Apress, listed for March 12, 2027. A guide to moving tribal knowledge into contracts, one capability at a time, so AI agents can work safely in a codebase.",
       "inLanguage": "en",
       "genre": "Technology",
       "url": "https://thedayafteraibook.com"
@@ -228,39 +242,38 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 
     <div class="section-body">
       <h1 class="section-h1">Books</h1>
-      <p>Two books on software architecture. One published, one forthcoming. Both came from the same place: years of watching the same problems show up in different companies, different stacks, and different teams, and deciding that the answer was architectural, not incidental.</p>
+      <p>Two books from the same observation: the same problem keeps showing up in different companies, on different stacks, with different teams.</p>
 
       
       <div class="book-entry" id="universal-microservices-architecture">
         <div class="book-entry-header">
           <span class="book-entry-status">published</span>
           
-          <a class="book-entry-title" href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">Universal Microservices Architecture: Device-Independent Modelling for Modern Software Design with WASM</a>
+          <a class="book-entry-title" href="https://link.springer.com/book/10.1007/979-8-8688-2794-5" target="_blank" rel="noopener">Universal Microservices Architecture: Device-Independent Modeling for Distributed Systems Using WebAssembly</a>
           
         </div>
         <div class="book-entry-body">
           
-          <a class="book-entry-cover-link" href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">
-            <img src="/src/assets/img/cover.png" alt="Universal Microservices Architecture: Device-Independent Modelling for Modern Software Design with WASM cover" class="book-entry-cover" width="120" loading="lazy" />
+          <a class="book-entry-cover-link" href="https://link.springer.com/book/10.1007/979-8-8688-2794-5" target="_blank" rel="noopener">
+            <img src="/src/assets/img/cover.png" alt="Universal Microservices Architecture: Device-Independent Modeling for Distributed Systems Using WebAssembly cover" class="book-entry-cover" width="120" loading="lazy" />
           </a>
           
           <div class="book-entry-text">
+            <p class="book-entry-audience">Apress, August 2026</p>
             
               
-              <p>Most distributed systems have a logic problem that nobody talks about. The same business rule (a pricing formula, an eligibility check, a validation step) gets implemented separately for the browser, the backend, the edge, and now the AI pipeline. Nobody planned it that way. It happened because the architecture made assumptions about the environment before it made decisions about the behavior. Over time the copies drift. The system becomes harder to reason about, harder to change, and harder to trust.</p>
+              <p>The same business rule, such as a pricing formula or an eligibility check, ends up implemented separately for the browser, the backend, the edge, and the AI pipeline. Nobody plans it. The architecture made assumptions about the environment before it made decisions about the behavior, and over time the copies drift.</p>
               
-              <p>Universal Microservices Architecture is a response to that problem. It is a portable, contract-driven execution model where each business capability is packaged as a self-describing service that runs identically across browser, edge, cloud, and AI-assisted environments without duplicating the logic or losing behavioral coherence. The full model, the core concepts, and the reference application are documented at universalmicroservices.com.</p>
+              <p>The book describes a portable, contract-driven way to build services. Each business capability is packaged as a self-describing unit that runs the same way in every environment, with WebAssembly as the execution boundary. The book also says when UMA is too much, and when a shared library is the better answer.</p>
               
-              <p>The book covers the principles and building blocks of UMA, how it differs from older architectural models, and how to design distributed systems at scale that are portable, modular, and runtime-agnostic using WebAssembly. It is backed by a maintained companion repository with 13 chapters of runnable Rust code, 100% business logic coverage enforced in CI, and a live reference application.</p>
-              
-              <p>The shortest summary of what UMA makes possible is not write once, run everywhere. It is: write once, run where it makes sense.</p>
+              <p>A companion repository has the runnable Rust and WebAssembly code, with business logic coverage enforced in CI. A live reference application is at universalmicroservices.com.</p>
               
             
             
-            <p class="book-entry-audience">For: Software architects, senior engineers, and technical leads designing modern distributed systems who are tired of paying the hidden tax of duplicated logic across runtimes.</p>
+            <p class="book-entry-audience">For: Software architects, senior engineers, and technical leads who design distributed systems.</p>
             
             <div class="book-entry-links">
-              <a href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">Amazon →</a>
+              <a href="https://link.springer.com/book/10.1007/979-8-8688-2794-5" target="_blank" rel="noopener">Apress →</a><a href="https://www.amazon.com/dp/B0GTTTTQH4" target="_blank" rel="noopener">Amazon →</a><a href="https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/" target="_blank" rel="noopener">O&#39;Reilly →</a>
               <a href="https://www.universalmicroservices.com/" target="_blank" rel="noopener">Website →</a>
               <a href="https://www.universalmicroservices.com/reference-application/" target="_blank" rel="noopener">Reference app →</a>
               <a href="https://github.com/enricopiovesan/UMA-code-examples" target="_blank" rel="noopener">Companion repo →</a>
@@ -284,26 +297,23 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
           </a>
           
           <div class="book-entry-text">
+            <p class="book-entry-audience">Apress, listed for March 12, 2027</p>
             
               
-              <p>Forthcoming from Apress. Contract signed, manuscript complete. Most software organizations are not ready for AI agents. Not because the models are immature. Because the codebases were never built to be navigable by anything other than the people who wrote them. Tribal knowledge is the bottleneck, not model capability.</p>
+              <p>Most software organizations are adding AI agents to codebases that were written for the people who wrote them. The constraints live in Slack threads from two years ago. The intent lives in the memory of engineers who may leave. The agent cannot ask them. It produces output that looks right and is wrong in ways that take weeks to find.</p>
               
-              <p>The constraints live in Slack threads from two years ago. The intent is locked in the memory of engineers who may or may not still be at the company. The capability boundaries exist in someone&#39;s head, not in a capabilities graph the system can read. When an AI agent tries to work in that environment it does not fail loudly. It produces plausible output that is wrong in ways that take weeks to find.</p>
-              
-              <p>The fix is not a rewrite. It extracts tribal knowledge into contracts role by role, capability by capability, instead of tearing the system down to rebuild it. The architect declares the reasoning space before the sprint begins. The developer owns a contract, not just a ticket. The PM asks in discovery what a story format was never designed to hold.</p>
-              
-              <p>The Day After AI is a practical guide to that process, built from the same framework that produced the C-DAD white paper and the companion CLI tool, both developed since 2023. Full details and sample chapters are at thedayafteraibook.com.</p>
+              <p>The book is a guide to moving that knowledge into contracts, one capability at a time, without a rewrite.</p>
               
             
             
-            <p class="book-entry-audience">For: Engineering leaders, CTOs, staff architects, and senior developers who are watching AI agents become part of their teams and want a structured answer to the question of what needs to change and in what order.</p>
+            <p class="book-entry-audience">For: Engineering leaders, CTOs, staff architects, and senior developers who are adding AI agents to their teams and want to know what to change first.</p>
             
             <div class="book-entry-links">
               
               <a href="https://thedayafteraibook.com" target="_blank" rel="noopener">Website →</a>
               
               <a href="https://github.com/enricopiovesan/the-day-after-toolkit" target="_blank" rel="noopener">Companion repo →</a>
-              <a href="/whitepapers/">C-DAD white paper →</a>
+              <a href="/whitepapers/c-dad/">C-DAD white paper →</a>
             </div>
           </div>
         </div>
@@ -328,7 +338,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

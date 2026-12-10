@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Event Contract Catalog Architecture (ECCA) - Enrico Piovesan</title>
-  <meta name="description" content="ECCA is a blueprint for an event contract catalog that treats events as first-class architectural artifacts with declared contracts, ownership, and lifecycle." />
+  <title>ECCA White Paper: Event Contract Catalog Architecture</title>
+  <meta name="description" content="A blueprint for an event contract catalog that treats events as architectural artifacts with a declared contract, an owner, and a lifecycle." />
   
 
   <!-- Open Graph -->
@@ -106,7 +106,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -114,12 +120,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -138,10 +145,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="ecca" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -159,7 +166,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "TechArticle",
       "@id": "https://enricopiovesan.com/whitepapers/ecca/",
       "headline": "Event Contract Catalog Architecture (ECCA)",
-      "description": "ECCA is a blueprint for an event contract catalog that treats events as first-class architectural artifacts with declared contracts, ownership, and lifecycle.",
+      "description": "A blueprint for an event contract catalog that treats events as architectural artifacts with a declared contract, an owner, and a lifecycle.",
       "url": "https://enricopiovesan.com/whitepapers/ecca/",
       "datePublished": "2025-08-01",
       "author": { "@id": "https://enricopiovesan.com/#person" },
@@ -259,6 +266,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 <p>An event contract catalog makes event-driven systems navigable by AI agents in the same way that C-DAD contracts make service logic navigable. Both papers are built on the same premise: that implicit knowledge locked in people's heads is an architectural liability. ECCA applies that premise to events specifically, making the two frameworks composable for organisations that use both.</p>
 <h2 id="who-it-is-for">Who it is for</h2>
 <p>Architects and engineering leads building event-driven systems at scale who are hitting the governance ceiling: systems that work but that nobody can fully reason about anymore. If your organisation has ever had an incident caused by an event change that nobody flagged in advance, this paper is describing your problem.</p>
+<h2 id="how-to-cite">How to cite</h2>
+<p>Piovesan, E. (2025). Event Contract Catalog Architecture (ECCA). White paper. https://enricopiovesan.com/whitepapers/ecca/</p>
 <hr>
 <p><a href="/whitepapers/">White Papers</a> · <a href="/whitepapers/c-dad/">C-DAD White Paper</a> · <a href="/whitepapers/uma/">UMA White Paper</a></p>
 
@@ -280,6 +289,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       
       <li><a href="#who-it-is-for">Who it is for</a></li>
       
+      <li><a href="#how-to-cite">How to cite</a></li>
+      
     </ul>
     
   </aside>
@@ -291,7 +302,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

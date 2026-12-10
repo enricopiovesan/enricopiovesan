@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Client-Side Microservices Architecture (CSMA) - Enrico Piovesan</title>
-  <meta name="description" content="CSMA packages frontend business logic as modular, portable units that run in the browser without server calls. It is the precursor to Universal Microservices Architecture." />
+  <title>CSMA White Paper: Client-Side Microservices Architecture</title>
+  <meta name="description" content="The 2023 paper on packaging frontend business logic as portable units that run in the browser. The idea that grew into UMA." />
   
 
   <!-- Open Graph -->
@@ -106,7 +106,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -114,12 +120,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -138,10 +145,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="csma" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -159,7 +166,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "TechArticle",
       "@id": "https://enricopiovesan.com/whitepapers/csma/",
       "headline": "Client-Side Microservices Architecture (CSMA)",
-      "description": "CSMA packages frontend business logic as modular, portable units that run in the browser without server calls. It is the precursor to Universal Microservices Architecture.",
+      "description": "The 2023 paper on packaging frontend business logic as portable units that run in the browser. The idea that grew into UMA.",
       "url": "https://enricopiovesan.com/whitepapers/csma/",
       "datePublished": "2023-06-01",
       "author": { "@id": "https://enricopiovesan.com/#person" },
@@ -258,6 +265,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 <p>Performance and modularity were not in tension. A well-architected frontend could be both fast and composable. That observation became the foundation of everything that followed.</p>
 <h2 id="who-it-is-for">Who it is for</h2>
 <p>Frontend architects and senior engineers building complex client applications who are hitting the limits of component-based thinking and want a more disciplined model for managing logic at the client layer. Also relevant to anyone building at organisations with multiple teams contributing to the same frontend codebase, where the current architecture makes it hard to share business logic without duplicating it or creating tight coupling between teams.</p>
+<h2 id="how-to-cite">How to cite</h2>
+<p>Piovesan, E. (2023). Client-Side Microservices Architecture (CSMA). White paper. https://enricopiovesan.com/whitepapers/csma/</p>
 <hr>
 <p><a href="/whitepapers/">White Papers</a> · <a href="/whitepapers/uma/">UMA White Paper</a> · <a href="/uma/">Universal Microservices Architecture</a></p>
 
@@ -277,6 +286,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       
       <li><a href="#who-it-is-for">Who it is for</a></li>
       
+      <li><a href="#how-to-cite">How to cite</a></li>
+      
     </ul>
     
   </aside>
@@ -288,7 +299,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->

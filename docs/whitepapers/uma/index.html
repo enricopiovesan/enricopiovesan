@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>White Paper: Universal Microservices Architecture (UMA) - Enrico Piovesan</title>
-  <meta name="description" content="The foundational paper introducing UMA as a portable, contract-based execution model for distributed systems that separates business logic from runtime environment." />
+  <title>UMA White Paper: Universal Microservices Architecture</title>
+  <meta name="description" content="The 2024 paper that introduced UMA, a portable, contract-based execution model that separates business logic from the runtime it runs on." />
   
 
   <!-- Open Graph -->
@@ -106,7 +106,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "Organization",
       "name": "Autodesk"
     },
-    "description": "Platform architect and author building frameworks for software that runs anywhere and codebases that AI agents can actually navigate.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
     "sameAs": [
       "https://github.com/enricopiovesan",
       "https://linkedin.com/in/enricopiovesan",
@@ -114,12 +120,13 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "https://blog.enricopiovesan.com",
       "https://x.com/enricopiovesan",
       "https://www.universalmicroservices.com",
-      "https://www.amazon.com/dp/B0GTTTTQH4",
       "https://traverse-framework.com",
       "https://thedayafteraibook.com"
     ],
     "knowsAbout": [
+      "Systems Thinking",
       "Software Architecture",
+      "AI Agents",
       "WebAssembly",
       "Contract-Driven AI Development",
       "Universal Microservices Architecture",
@@ -138,10 +145,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-nav active="uma" base="/"></ep-nav>
   <noscript>
     <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
-      <a href="/">Enrico Piovesan</a> —
+      <a href="/">Enrico Piovesan</a> ·
       <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
       <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
-      <a href="/thinking/">Thinking</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
       <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
       <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a>
     </nav>
@@ -159,7 +166,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       "@type": "TechArticle",
       "@id": "https://enricopiovesan.com/whitepapers/uma/",
       "headline": "White Paper: Universal Microservices Architecture (UMA)",
-      "description": "The foundational paper introducing UMA as a portable, contract-based execution model for distributed systems that separates business logic from runtime environment.",
+      "description": "The 2024 paper that introduced UMA, a portable, contract-based execution model that separates business logic from the runtime it runs on.",
       "url": "https://enricopiovesan.com/whitepapers/uma/",
       "datePublished": "2024-08-01",
       "author": { "@id": "https://enricopiovesan.com/#person" },
@@ -251,8 +258,10 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
 <p><strong>Design sequence.</strong> How to design a <abbr title="Universal Microservices Architecture">UMA</abbr> system from scratch: capability identification, contract definition, runtime mapping, and versioning strategy. The vocabulary the paper establishes is what the book later expanded into 13 runnable chapters.</p>
 <h2 id="who-it-is-for">Who it is for</h2>
 <p>Software architects, senior engineers, and technical leads designing modern distributed systems who are paying the hidden tax of duplicated logic across runtimes and want a structural answer.</p>
+<h2 id="how-to-cite">How to cite</h2>
+<p>Piovesan, E. (2024). Universal Microservices Architecture (UMA). White paper. https://enricopiovesan.com/whitepapers/uma/</p>
 <hr>
-<p><a href="/uma/">Read the full framework</a> · <a href="https://www.amazon.com/dp/B0GTTTTQH4">UMA Book</a> · <a href="https://www.universalmicroservices.com">Reference implementation</a> · <a href="/whitepapers/csma/">CSMA White Paper</a></p>
+<p><a href="/uma/">Read the full framework</a> · <a href="/books/">UMA book</a> · <a href="https://www.universalmicroservices.com">Reference implementation</a> · <a href="/whitepapers/csma/">CSMA White Paper</a></p>
 
     </div>
   </main>
@@ -266,6 +275,8 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
       
       <li><a href="#who-it-is-for">Who it is for</a></li>
       
+      <li><a href="#how-to-cite">How to cite</a></li>
+      
     </ul>
     
   </aside>
@@ -277,7 +288,7 @@ ep-nav{display:block;min-height:64px}ep-footer{display:block}
   <ep-footer base="/"></ep-footer>
   <noscript>
     <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
-      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/concepts/">Concepts</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
     </footer>
   </noscript>
   <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
