@@ -4,9 +4,21 @@ on:
   push:
     branches:
       - main
+  # Rebuild daily so new Medium posts (and the latest Traverse release)
+  # show up without a code push. The commit step only pushes when the
+  # built site actually changed.
+  schedule:
+    - cron: '0 14 * * *'
+  # Manual "Run workflow" button for an immediate refresh.
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+# A scheduled run and a push run must not race each other to push docs/.
+concurrency:
+  group: deploy-main
+  cancel-in-progress: false
 
 jobs:
   deploy:
