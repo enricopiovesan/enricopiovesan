@@ -197,6 +197,7 @@ class EpFooter extends HTMLElement {
             <li><a href="${b}/about/">About</a></li>
             <li><a href="${b}/uses/">Uses</a></li>
             <li><a href="${b}/now/">Now</a></li>
+            <li><a href="${b}/contact/">Contact</a></li>
           </ul>
         </div>
 
