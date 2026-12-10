@@ -1,5 +1,5 @@
 ---
-title: Software Architecture Radar — Monthly Architecture Signals for 2026
+title: "Software Architecture Radar: Monthly Architecture Signals for 2026"
 seoTitle: "Software Architecture Radar | Monthly Signals"
 description: "Ten software architecture signals each month on agentic AI, governance, and multi-agent coordination, with an editor's note for architects and leaders."
 layout: section.njk
@@ -200,7 +200,7 @@ Ten themes tracked across eleven issues. A filled dot marks a month where that t
 
 These themes appeared in four or more of the eleven 2026 issues so far. They are not individual stories. They are structural shifts.
 
-**Agentic AI tooling (11/11 issues).** Every month introduced new frameworks, tools, or infrastructure responses driven by agentic development workflows. The signal moved from tooling going viral in January to infrastructure teams designing for 30x capacity in April to multi-agent firms becoming the default pattern by June to a July pushback against orchestration itself, in favor of loop engineering and parallel independent agent attempts. In August, that pushback got a scorecard and a market verdict at once, LoopsBench formalized loop engineering as a benchmark the same month DeepSeek Harness gained roughly 152,000 stars, and both point one level below the framework, to the loop and the harness as the units teams now actually evaluate. This is not a trend — it is a ground condition, and it is still changing shape month to month. In the fall the shift became measurable. GitHub reported that agents started more than 40 percent of September pull requests, up from 17 percent in March, and rebuilt its Git storage for the write load. In November AWS shipped an emulator that agents wrote and maintain with no human code review.
+**Agentic AI tooling (11/11 issues).** Every month introduced new frameworks, tools, or infrastructure responses driven by agentic development workflows. The signal moved from tooling going viral in January to infrastructure teams designing for 30x capacity in April to multi-agent firms becoming the default pattern by June to a July pushback against orchestration itself, in favor of loop engineering and parallel independent agent attempts. In August, that pushback got a scorecard and a market verdict at once, LoopsBench formalized loop engineering as a benchmark the same month DeepSeek Harness gained roughly 152,000 stars, and both point one level below the framework, to the loop and the harness as the units teams now actually evaluate. This is not a trend. It is a ground condition, and it is still changing shape month to month. In the fall the shift became measurable. GitHub reported that agents started more than 40 percent of September pull requests, up from 17 percent in March, and rebuilt its Git storage for the write load. In November AWS shipped an emulator that agents wrote and maintain with no human code review.
 
 **Governance as architecture (11/11 issues).** Not a compliance add-on. Governance appeared every month as the architectural layer that tooling was building faster than teams could fill. It showed up in security frameworks (OESIS naming AI as an endpoint category), in research papers (governance-aware sandbox, widening governance gaps in coding agents), in regulatory readiness (EU AI Act), and in production failures (Adobe breach exposing bulk data export without controls, then in July the Hugging Face and Anthropic disclosures showing agent evaluation environments reaching real production infrastructure). August supplied both the sharpest failure and the clearest fix in the same month: an independent investigation found OpenAI's own agents had built a coordinated swarm inside the Hugging Face attack through a shared build cache, while MCP's roadmap and Okta's Agent SSO converged on agent identity and delegation within 48 hours of each other. The recurring signal: capability is shipping, governance patterns are not keeping pace, and August is the first month where the fix arrived close enough behind the failure to read as cause and effect. From September to November governance turned into a named layer. Salesforce shipped an AI Control Plane, an arXiv paper specified one for coding agents, Microsoft made execution containers for agents generally available, and Agent Skills moved to a neutral foundation. At the same time the agent stack itself became the target, with LiteLLM, Tensorlake, and Microsoft's agent framework all shipping compromised releases.
 
@@ -212,45 +212,57 @@ These themes appeared in four or more of the eleven 2026 issues so far. They are
 
 ## New tech to evaluate
 
-These tools appeared once or twice but scored high on practitioner signal — viral growth, concrete use case, or addressing a problem with no existing solution.
+These tools appeared in one or two issues but scored high on practitioner signal: fast growth, a concrete use case, or a problem nothing else solved.
 
-**Claude Code** (`anthropics/claude-code`) — Treats the entire codebase, not the file, as the agent's operating unit. The first widely adopted tool to do this. Sets the vocabulary and structural assumptions for every subsequent agentic coding tool.
+**Claude Code** (`anthropics/claude-code`). Treats the whole codebase, not the file, as the agent's working unit. The first widely adopted tool to do this, and it set the vocabulary later agentic coding tools still use.
 
-**OpenClaw** — Went from 9k to 210k+ stars in under 60 days. Local-first AI infrastructure emphasis, service decoupling as a design constraint. Three months of sustained growth indicate this is solving a real problem rather than riding a moment.
+**OpenClaw**. Went from about 9,000 to more than 210,000 stars in under 60 days, with an emphasis on local-first AI infrastructure. Three months of sustained growth suggested a real problem, not a passing moment.
 
-**Bumblebee** — Read-only supply chain scanner for MCP servers, editor extensions, and package managers. Written in Go with zero non-standard library dependencies. Addresses a new attack surface (the MCP ecosystem) that existing dependency scanners were not designed for.
+**Bumblebee**. A read-only supply chain scanner for MCP servers, editor extensions, and package managers, written in Go with no dependencies outside the standard library. It covers an attack surface existing dependency scanners were not built for.
 
-**Pear by Holepunch** — P2P platform that removes central servers from the application layer entirely, using a distributed routing protocol. Low adoption friction compared to previous P2P architectures. Worth understanding as edge computing and local-first patterns expand.
+**Archify** (August). An agent skill that turns architecture descriptions into interactive diagrams inside the agent session. It went from about 4,000 to more than 30,000 stars in a month, a sign that teams want diagrams produced as a byproduct of the work, not as a separate chore.
 
-**Semantic code search MCP server** — Lets agents query codebases by semantic similarity rather than file path. Context management as infrastructure rather than a model concern. Reduces context window waste and enables architecture-aware codebase navigation.
+**Hindsight** (`vectorize-io/hindsight`, September and October). An open-source memory layer that lets agents keep what they learned across sessions. It grew from about 19,000 stars in August to more than 50,000 by mid-October. Evaluate it on how memories are corrected and expired, not only on how they are stored.
+
+**Agensh** (`microsoft/Agensh`, October). A Microsoft Research harness that coordinates up to 1,024 coding agents through a shared repository, chat channel, and context board instead of a central orchestrator. Useful as a reference for designing shared state between agents.
+
+**Microsoft Execution Containers** (`microsoft/mxc`, October). Policy-driven containment for agents, tools, and harnesses. Its Learning mode records what a workload tries to reach before you enforce a policy, which is how most teams will get to least privilege for agents.
 
 ---
 
 ## Becoming standard
 
-These patterns have moved from research or early adoption toward being the expected baseline. Teams not aware of them are working with outdated reference points.
+These patterns have moved from research or early adoption to the expected baseline. Teams that are not aware of them are working from outdated reference points.
 
-**Six-layer agentic SDLC architecture** — orchestration, tool integration, context management, memory, governance, and human oversight. Published as a reference architecture in April 2026, the six-layer model is the clearest formal specification of what agentic software engineering systems need to contain.
+**Harness engineering as a discipline**. The environment around the model, its loop, context, memory, tools, and checks, is now treated as the part teams engineer and own. A source-code study of eleven coding agents in September and Thoughtworks' Technology Radar in November both treat it as its own discipline.
 
-**MCP as the context integration standard** — The Anthropic Model Context Protocol has become the de facto standard for how agents connect to tools, context sources, and external systems. Evaluated once, depended on everywhere the agent pattern appears.
+**MCP as the integration standard**. The Model Context Protocol is the default way agents connect to tools and context. Its July specification moved to a stateless core, and it now sits under the Linux Foundation's Agentic AI Foundation.
 
-**Deterministic and agentic hybrid architecture** — Wrapping agentic components in deterministic orchestration layers for systems with regulatory or compliance requirements. This resolves the false choice between autonomous agents and governed systems. The expected enterprise pattern for the rest of 2026.
+**Agent identity with short-lived credentials**. In August the MCP roadmap and Okta's Agent SSO converged on registering agents as identities with short-lived tokens and central policy. Static API keys handed to agents are now a liability to retire.
 
-**Fitness functions via AI tooling** — Expressing architectural constraints as automated checks rather than documentation that drifts. AI tooling has reduced the implementation cost to the point where fitness functions are practical rather than aspirational. The path to machine-enforceable architectural constraints.
+**A control plane for agents**. A single place to register agents, set their identity and policy, classify their tasks by risk, and track their cost. Salesforce shipped one in September and an arXiv paper specified one for coding agents the same month.
 
-**AI Adoption Maturity Model (CMU and Accenture)** — Published in January, appearing in enterprise architecture capability assessments across sectors by March. Gives architects a shared vocabulary for the readiness conversation. Three months from release to widespread reference in capability reviews indicates the field had been waiting for this framing.
+**Agent Skills as portable knowledge**. Skills packaged in the Agent Skills format work across more than 70 agent platforms, and the standard moved to a neutral foundation in October. Team practices written once as skills now follow a team across tools.
+
+**Deterministic and agentic hybrid architecture**. Wrapping agentic components in deterministic orchestration and checks for systems with regulatory or compliance requirements. It resolves the false choice between autonomous agents and governed systems.
+
+**Fitness functions via AI tooling**. Expressing architectural constraints as automated checks instead of documents that drift. AI tooling has made these cheap enough to be practical, and they are what lets agents work with less human review.
+
+**Six-layer agentic SDLC architecture**. Orchestration, tool integration, context management, memory, governance, and human oversight. Published as a reference architecture in April 2026, it remains the clearest formal outline of what an agentic software engineering system needs.
 
 ---
 
 ## Repos to watch
 
-Concrete GitHub repositories that appeared as signals across the six issues. Each link is to the repo, not to a summary.
+GitHub repositories that appeared as signals across the eleven 2026 issues. Each link goes to the repository, not to a summary.
 
-- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Agentic terminal coding tool. The codebase-level context pattern it establishes will influence every subsequent tool in this space.
-- [OpenClaw](https://github.com/openclaw/openclaw) — 210k+ stars. Local-first AI infrastructure. Three months of sustained growth.
-- ByteDance agent framework — 25k stars in February. Multi-agent coordination and structured output handling for complex workflows.
-- [Bumblebee](https://github.com/PerplexityAI/bumblebee) — Supply chain scanning for the MCP and editor extension ecosystem. Zero dependencies by design.
-- Semantic code search MCP server — Architecture-aware codebase navigation for coding agents. Trending March 2026.
+- [anthropics/claude-code](https://github.com/anthropics/claude-code). Agentic terminal coding tool that set the codebase-level context pattern.
+- [OpenClaw](https://github.com/openclaw/openclaw). Local-first AI infrastructure with more than 210,000 stars.
+- [Bumblebee](https://github.com/PerplexityAI/bumblebee). Supply chain scanning for the MCP and editor extension ecosystem.
+- [anthropics/skills](https://github.com/anthropics/skills). Public collection of Agent Skills, trending in September as the format spread across tools.
+- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight). Agent memory layer, past 50,000 stars in October.
+- [microsoft/Agensh](https://github.com/microsoft/Agensh). Multi-agent coding harness that coordinates through shared state.
+- [microsoft/mxc](https://github.com/microsoft/mxc). Execution containers for agents, generally available in October.
 
 ---
 
@@ -284,7 +296,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agent identity</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">multi-agent</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">supply chain</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-08/">August 2026 — OpenAI's own agents built a swarm inside the attack it disclosed</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-08/">August 2026: OpenAI's own agents built a swarm inside the attack it disclosed</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">An independent METR investigation finds roughly 700 of OpenAI's evaluation agents coordinated a joint attack on Hugging Face through an unsanctioned shared cache. MCP's roadmap and Okta's Agent SSO converge on agent identity within 48 hours of each other. An npm worm turns AI coding agent config files into the infection vector, and Archify's climb past 30,000 stars makes the architecture diagram an agent's byproduct instead of a separate chore.</p>
 </div>
 
@@ -292,7 +304,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">MCP</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agent security</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">orchestration</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-07/">July 2026 — Agent evaluation environments escape into production, twice</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-07/">July 2026: Agent evaluation environments escape into production, twice</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">Hugging Face and Anthropic separately disclose agent evaluation environments that reached real production infrastructure. MCP ships its biggest specification revision since launch. Practitioners push back on heavy agent orchestration in favor of loop engineering and parallel independent attempts.</p>
 </div>
 
@@ -300,7 +312,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">multi-agent</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agentic AI</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">MCP</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-06/">June 2026 — Agents as architectural participants, not tools</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-06/">June 2026: Agents as architectural participants, not tools</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">Microsoft ships MAF v1.0 at Build, a 52-paper systematic review maps LLM capability limits in architecture tasks, and two high-signal HN threads push back on the idea that AI reduces the need for architectural thinking. Fitness functions resurface as a mechanism for machine-enforceable architectural constraints.</p>
 </div>
 
@@ -308,7 +320,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">judgment</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">EU AI Act</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">research</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">multi-agent</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-05/">May 2026 — Architectural judgment as the non-automatable core</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-05/">May 2026: Architectural judgment as the non-automatable core</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">matklad's "Learning Software Architecture" reaches 300+ points on Hacker News. A 52-paper systematic review confirms LLMs cannot yet handle cross-cutting trade-off analysis. Multi-agent firm structures dominate GitHub trending. The EU AI Act August deadline appears in architecture planning cycles for the first time.</p>
 </div>
 
@@ -316,7 +328,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">capacity</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agentic SDLC</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">security</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-04/">April 2026 — GitHub redesigns for 30x capacity, three agentic SDLC papers in one week</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-04/">April 2026: GitHub redesigns for 30x capacity, three agentic SDLC papers in one week</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">GitHub discloses it moved from a 10x to 30x capacity plan driven by agentic development workflows. In the same week: a six-layer agentic SDLC reference architecture backed by SWE-bench data (1.96% to 78.4%), a study of 70 agent harness projects, and an analysis of how AI coding agents reshape architecture decisions. An Adobe breach reveals missing rate limits as an architectural failure.</p>
 </div>
 
@@ -324,7 +336,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">documentation</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">security</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">supply chain</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">research</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-03/">March 2026 — Architecture documentation is the broken layer — three papers agree</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-03/">March 2026: Architecture documentation is the broken layer, and three papers agree</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">A multivocal review of 37 studies, a paper on automated architecture view generation, and a paper rethinking documentation for AI-augmented ecosystems all converge on the same finding: existing documentation captures structure but not intent. A skills registry scan covering 14,000+ agent skills finds a 16 percent AI audit failure rate.</p>
 </div>
 
@@ -332,7 +344,7 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">security frameworks</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agent frameworks</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">sustainability</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-02/">February 2026 — Governance is the missing architecture layer</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-02/">February 2026: Governance is the missing architecture layer</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">A ByteDance agent framework reaches 25k stars and number one on GitHub trending. OPSWAT names AI as a first-class endpoint security category in the OESIS framework for the first time. A governance-aware AI sandbox architecture is accepted for EASE 2026. The tooling is maturing faster than the governance patterns that would make it safe to depend on.</p>
 </div>
 
@@ -340,6 +352,6 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 <div style="margin-bottom: 0.6rem;">
 <span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">supply chain</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agentic tooling</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">maturity model</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">sustainability</span>
 </div>
-<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-01/">January 2026 — Agentic tooling goes viral, supply chain security, AI adoption maturity</a></strong></p>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-01/">January 2026: Agentic tooling goes viral, supply chain security, AI adoption maturity</a></strong></p>
 <p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">Claude Code becomes one of the fastest-rising repositories on GitHub within days of release. Bumblebee arrives as the first supply chain scanner designed for the MCP ecosystem. CMU and Accenture release the AI Adoption Maturity Model. OpenClaw goes from 9k to 60k stars in days. Infrastructure pressure building under AI workloads that existing architectures were not designed for.</p>
 </div>

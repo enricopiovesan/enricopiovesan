@@ -209,6 +209,14 @@ layout: base.njk
       <h1 class="section-h1">{{ title | replace(" — Enrico Piovesan", "") }}</h1>
       {% if lastUpdated %}<p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: {{ lastUpdated }}</p>{% endif %}
       {{ content | safe }}
+      {% if sectionGroup == "radar" and page.url != nav.url %}
+      {% for link in nav.links %}{% if link.href == page.url %}
+      <nav class="radar-pager" aria-label="More Radar issues">
+        {% if not loop.first %}{% set prevIssue = nav.links[loop.index0 - 1] %}<a href="{{ prevIssue.href }}" rel="prev">&larr; {{ prevIssue.label }}</a>{% else %}<span></span>{% endif %}
+        {% if not loop.last %}{% set nextIssue = nav.links[loop.index0 + 1] %}<a href="{{ nextIssue.href }}" rel="next">{{ nextIssue.label }} &rarr;</a>{% else %}<span></span>{% endif %}
+      </nav>
+      {% endif %}{% endfor %}
+      {% endif %}
     </div>
   </main>
 

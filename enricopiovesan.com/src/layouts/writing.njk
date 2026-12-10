@@ -88,7 +88,8 @@ layout: base.njk
       <div class="writing-entry">
         <h2 id="software-architecture-radar">Software Architecture Radar</h2>
         <p>Each month I pick ten architecture signals from GitHub, arXiv, Hacker News, release notes, and practitioner blogs, then write a short editor's note on what they point to together.</p>
-        <div class="writing-entry-links"><a href="/radar/">Browse all issues</a></div>
+        {% set latestRadar = sectionNavs.radar.links | last %}
+        <div class="writing-entry-links"><a href="{{ latestRadar.href }}">Latest issue: {{ latestRadar.label }}</a> <a href="/radar/">Browse all issues</a></div>
       </div>
 
       {% if profile_url %}

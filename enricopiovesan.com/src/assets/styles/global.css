@@ -1907,3 +1907,16 @@ a { color: inherit; text-decoration: none; }
   .nav-cards { padding: 0 1.5rem; }
   .profile-link { padding: 1.5rem; }
 }
+
+/* Previous / next links at the end of each Radar issue */
+.radar-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+}
+.radar-pager a { text-decoration: none; }
