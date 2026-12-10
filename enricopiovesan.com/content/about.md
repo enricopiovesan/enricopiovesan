@@ -63,4 +63,6 @@ I am a Platform Software Architect at Autodesk. [Full experience on LinkedIn](ht
 
 I moved from Italy to Canada about ten years ago and ended up in Golden, BC, which is a small town in the Purcell Mountains with exceptional snow. I am a certified CSIA ski instructor and a ski patroller. I have two daughters who think the word monolith is scary, and I have not corrected them. I still make real carbonara. No cream.
 
+See also: [what I am working on now](/now/), [my setup](/uses/), and [how to reach me](/contact/).
+
 I do not believe in work life balance. I believe in seasons. This is mine to give everything.

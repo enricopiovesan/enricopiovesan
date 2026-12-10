@@ -82,6 +82,7 @@ A monthly publication of 10 software architecture signals worth paying attention
 - [Projects](https://enricopiovesan.com/projects/)
 - [Writing](https://enricopiovesan.com/writing/)
 - [Speaking](https://enricopiovesan.com/speaking/)
+- [Contact](https://enricopiovesan.com/contact/): LinkedIn is the best way to reach me
 - [Architecture for AI agents](https://enricopiovesan.com/architecture-for-ai-agents/)
 - [Systems thinking](https://enricopiovesan.com/perspectives/systems-thinking/)
 - [C-DAD framework](https://enricopiovesan.com/c-dad/)

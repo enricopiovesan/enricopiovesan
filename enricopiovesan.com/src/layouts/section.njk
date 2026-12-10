@@ -67,6 +67,17 @@ layout: base.njk
   ]
 }
 </script>
+{% elif concept == "contact" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": "https://enricopiovesan.com/contact/#contact",
+  "url": "https://enricopiovesan.com/contact/",
+  "name": "Contact Enrico Piovesan",
+  "mainEntity": { "@id": "https://enricopiovesan.com/#person" }
+}
+</script>
 {% elif concept == "agents" %}
 <script type="application/ld+json">
 {
