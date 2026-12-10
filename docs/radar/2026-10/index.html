@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Software Architecture Radar: October 2026</title>
+  <meta name="description" content="October 2026 Radar. Ten signals, led by agents starting 40 percent of pull requests and the AI stack as a supply chain target. Editor&#39;s note included." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Software Architecture Radar: October 2026" />
+  <meta property="og:description" content="10 software architecture signals for October 2026. Agents start over 40 percent of GitHub pull requests, GitHub rebuilds Git storage for agent load, LiteLLM&#39;s release pipeline is compromised, and Agent Skills moves to a neutral foundation." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/radar/2026-10/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="Thu Dec 10 2026 00:00:00 GMT+0000 (Coordinated Universal Time)" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Software Architecture Radar: October 2026" />
+  <meta name="twitter:description" content="10 software architecture signals for October 2026. Agents start over 40 percent of GitHub pull requests, GitHub rebuilds Git storage for agent load, LiteLLM&#39;s release pipeline is compromised, and Agent Skills moves to a neutral foundation." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/radar/2026-10/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="2026-10" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/contact/">Contact</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/radar/2026-10/",
+      "headline": "Software Architecture Radar: October 2026",
+      "description": "October 2026 Radar. Ten signals, led by agents starting 40 percent of pull requests and the AI stack as a supply chain target. Editor&#39;s note included.",
+      "url": "https://enricopiovesan.com/radar/2026-10/",
+      "datePublished": "Thu Dec 10 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/radar/2026-10/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Radar", "item": "https://enricopiovesan.com/radar/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "October 2026", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Radar navigation">
+    
+    <a class="section-nav-label" href="/radar/">Radar</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/radar/2026-01/">January 2026</a></li>
+      
+      <li><a href="/radar/2026-02/">February 2026</a></li>
+      
+      <li><a href="/radar/2026-03/">March 2026</a></li>
+      
+      <li><a href="/radar/2026-04/">April 2026</a></li>
+      
+      <li><a href="/radar/2026-05/">May 2026</a></li>
+      
+      <li><a href="/radar/2026-06/">June 2026</a></li>
+      
+      <li><a href="/radar/2026-07/">July 2026</a></li>
+      
+      <li><a href="/radar/2026-08/">August 2026</a></li>
+      
+      <li><a href="/radar/2026-09/">September 2026</a></li>
+      
+      <li><a href="/radar/2026-10/" class="active" aria-current="page">October 2026</a></li>
+      
+      <li><a href="/radar/2026-11/">November 2026</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/radar/">Radar</a></li>
+            
+          
+            
+            <li><span aria-current="page">October 2026</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Software Architecture Radar: October 2026</h1>
+      
+      <p><em>Issue 010, October 2026. Published in December 2026 as part of a catch-up on issues that slipped.</em></p>
+<h2 id="editorial-note">Editorial note</h2>
+<p>The number of the month came from GitHub's Octoverse report on October 28. Agents started more than 40 percent of the pull requests opened on GitHub in September, up from 17 percent in March. That is not a forecast or a survey of intentions. It is the largest code host in the world saying that most of its growth in changes now comes from software, not people. Three weeks earlier GitHub had described why it was rewriting its Git storage: thousands of agents pushing to their own branches in one repository create a write load that the old design funneled to a single point. When a platform rebuilds its storage layer because of who its users are, the users have changed.</p>
+<p>The other half of October was about what that load attracts. LiteLLM, a gateway many teams put between their applications and every model they use, had its release pipeline compromised and shipped a credential stealer to PyPI for about two hours. Two weeks before that, a Tensorlake SDK release carried malware and valid build provenance at the same time. The AI stack is now critical infrastructure, and attackers are treating it that way. Microsoft's execution containers reaching general availability and Agent Skills moving to a neutral foundation are the defensive half of the same story: the industry is building containment and shared standards around agents because there are too many of them to manage one at a time.</p>
+<h2 id="the-10-signals">The 10 signals</h2>
+<p><strong>1. &quot;Agents don't need memory, they need documentation&quot; reaches the Hacker News front page (<a href="https://news.ycombinator.com/item?id=49945933">source</a>, October 3, 2026)</strong></p>
+<p>Kevin Liao's essay argued that most agent memory plugins are retrieval over old chat transcripts, and that a folder of plain markdown documents the agent reads before a task and updates after it works better. It reached the Hacker News front page with several hundred points. Critics in the thread pointed out the weak spot, an agent cannot easily tell a lasting principle from a one-off review comment, so automated updates tend to bloat. Twelve days later, Hindsight, the memory layer this radar covered last month, announced it had passed 50,000 GitHub stars.</p>
+<p><em>Why it matters for architects:</em> Both camps are right about different things, and the disagreement is useful. Memory captures what happened. Documentation captures what is true and intended. For coding agents working in a shared repository, project knowledge that lives in the repo, reviewed like code, is easier to audit and correct than memory scoped to one user. The practical move is to decide which knowledge belongs where. Facts about the system go in versioned documents. Preferences and session history can go in memory.</p>
+<hr>
+<p><strong>2. Microsoft Execution Containers reach general availability (<a href="https://blogs.windows.com/windows/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/">source</a>, October 7, 2026)</strong></p>
+<p>Microsoft made its execution containers for AI agents generally available. They can contain anything from model-generated output to tools, a harness, or a whole agent, under a policy file. The policy runs in three modes: Enforcement blocks anything outside policy, while Learning and Permissive record what the workload tried to reach so teams can tighten the policy based on real behavior. On Windows, a process container can produce an activity report of every resource an agent attempted to use.</p>
+<p><em>Why it matters for architects:</em> The Learning mode is the interesting design choice. Most teams cannot write a correct least-privilege policy for an agent up front, because nobody knows exactly what the agent will try to do. Observing first and enforcing second is how mature security tools handle unknown workloads, and seeing it built into an agent sandbox means containment is becoming routine infrastructure rather than a research project. Teams running agents with broad local access should ask whether they could produce an activity report like this today.</p>
+<hr>
+<p><strong>3. A Tensorlake SDK release ships malware with valid build provenance (<a href="https://www.endorlabs.com/learn/tensorlake-npm-package-compromised-by-shai-hulud-in-latest-software-supply-chain-attack">source</a>, October 8, 2026)</strong></p>
+<p>Malicious commits reached the main branch of Tensorlake's SDK repository on October 7. The project's own release workflow then published tensorlake 0.5.144 to npm, carrying a payload from the Shai-Hulud worm family that runs at install time. Because the release came through the legitimate pipeline, it carried valid build provenance. Tensorlake reverted the commits, hardened the workflow, and moved to a clean version the next day.</p>
+<p><em>Why it matters for architects:</em> Provenance answers where a build came from. It does not answer whether the source was clean. This incident is the cleanest demonstration yet of that gap, a package that passed the exact check many teams adopted as their main supply chain control. Provenance is still worth requiring, but it should sit next to protected branches, required reviews on release paths, and install-time script restrictions, not replace them. Security reviews that list provenance as a finished control should be reopened.</p>
+<hr>
+<p><strong>4. Harness buys Augment Code's agent assets to connect coding agents to its delivery platform (<a href="https://thenewstack.io/harness-augment-cosmos-acquisition/">source</a>, October 8, 2026)</strong></p>
+<p>Harness acquired Augment Code's Cosmos agent, its CLI, and its code context engine. Cosmos takes a requirement or bug report through to a pull request, with agents writing and testing code in isolated virtual machines. Harness plans to connect Augment's context engine to its own knowledge graph of software delivery, so downstream deployment agents can send problems back to the coding agent to fix. Harness has not yet said how permissions will work across the two systems.</p>
+<p><em>Why it matters for architects:</em> The direction is a closed loop from requirement to production, with agents on both the coding and the delivery side. The open question Harness itself has not answered is the important one. When a deployment agent can send work back to a coding agent that can open pull requests, the permission model across that loop decides how much damage one mistaken step can do. Any team wiring coding agents into CD pipelines should design that permission boundary first, not after the loop is working.</p>
+<hr>
+<p><strong>5. GitHub rewrites its Git storage for agent-scale write load (<a href="https://github.blog/engineering/architecture-and-optimization/building-git-infrastructure-for-agent-scale-development/">source</a>, October 2026)</strong></p>
+<p>GitHub described a new Git storage architecture built on two principles, minimizing coordination and separating storage from compute. Authoritative data moves to blob storage, lightweight workers cache it to serve reads, and maintenance work runs separately from the hosts serving live traffic. GitHub said pushes grew 4.9 times year over year, to 3.35 billion a month, and that thousands of agents working on their own branches in one repository create writes that the old design sent to a single point. The Register reported a 35 times write improvement in internal tests.</p>
+<p><em>Why it matters for architects:</em> This is a textbook case of a load assumption breaking. Git hosting was designed around humans, who push a few times a day. Agents push continuously and in parallel, and a design that was fine for years became a bottleneck in months. The same question applies to every internal system that agents now touch, build farms, artifact stores, ticketing systems, and databases with write-heavy audit trails. Which of them assume human-rate traffic, and what happens when that assumption is off by an order of magnitude?</p>
+<hr>
+<p><strong>6. LiteLLM's release pipeline is compromised and ships a credential stealer (<a href="https://www.bleepingcomputer.com/news/security/litellm-release-pipeline-hacked-to-distribute-info-stealer-malware/">source</a>, October 21, 2026)</strong></p>
+<p>Attackers compromised LiteLLM's release pipeline and published version 1.107.0 to PyPI and to Docker registries. The malicious PyPI wheels were live for about two hours and carried a credential stealer and code loader that ran at Python startup. LiteLLM is a widely used gateway that sits between applications and the model providers they call, which means it typically holds API keys for many providers at once.</p>
+<p><em>Why it matters for architects:</em> The model gateway is one of the most valuable targets in a modern stack, because it concentrates credentials for every provider in one process. That makes it worth treating like an identity provider or a secrets manager, not like an ordinary library. Pin exact versions, mirror packages through a registry you control with a delay before new releases are allowed, and keep provider keys scoped and rotatable. If your gateway was updated automatically during that two-hour window, assume the keys it held were exposed.</p>
+<hr>
+<p><strong>7. Anthropic donates Agent Skills to the Linux Foundation's Agentic AI Foundation (<a href="https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation">source</a>, October 22, 2026)</strong></p>
+<p>Anthropic gave the Agent Skills standard, including its name, GitHub organization, and specification site, to the Agentic AI Foundation, the same home as the Model Context Protocol. Anthropic said more than 70 agent platforms had integrated the format, including ChatGPT, Cursor, GitHub Copilot, and VS Code. The format did not change, and the foundation plans a technical steering committee drawn from several organizations.</p>
+<p><em>Why it matters for architects:</em> Neutral governance is what turns a popular format into a safe dependency. Teams that held back on packaging their internal practices as skills because they did not want to bet on one vendor's format now have less reason to wait. The architecture point is about portability. Knowledge written once as a skill can follow a team across agent tools, which makes it a better investment than prompts tuned for a single product.</p>
+<hr>
+<p><strong>8. Microsoft open-sources Agensh, coordinating 1,024 coding agents without a central orchestrator (<a href="https://www.marktechpost.com/2026/10/24/microsoft-agensh-multi-agent-harness-1024-agents/">source</a>, October 24, 2026)</strong></p>
+<p>Microsoft Research released Agensh, a harness that coordinates coding agents through shared state instead of a lead agent. Agents share a Git workspace, a team chat channel, and a shared context board, and they repeat a loop of gathering context, claiming subtasks, sharing findings, verifying, and merging. On the pandoc benchmark, scores rose from about 34 percent with one agent to about 55 percent with 1,024. The authors are open about the costs. Agents duplicate work, act on stale assumptions, and collide during merges.</p>
+<p><em>Why it matters for architects:</em> Two months ago this radar contrasted designed coordination with the accidental coordination OpenAI's agents built through a shared cache. Agensh is the designed version at scale, and its building blocks are the tools human teams already use, a repository, a chat channel, a board. Coordination did not disappear when the orchestrator was removed. It moved into shared state, which means the design of that shared state is now the architecture. The gains also flatten as agents are added, so more agents is a cost decision, not a free improvement.</p>
+<hr>
+<p><strong>9. GitHub's Octoverse: agents started more than 40 percent of September pull requests (<a href="https://visualstudiomagazine.com/articles/2026/10/29/github-octoverse-agents-started-more-than-40-percent-of-september-pull-requests.aspx">source</a>, October 28, 2026)</strong></p>
+<p>GitHub's 2026 Octoverse report said agents started more than 40 percent of pull requests in September, roughly 110 million, up from 17 percent in March. Commits over the year rose from 12.9 billion to 34.3 billion. About 90 percent of agent-started pull requests were merged within two weeks. GitHub launched Copilot Fusion at its Universe conference the same week, which picks which model handles each task. Critics noted that merge rate measures speed of acceptance, not code quality, and that GitHub sells the agents it is measuring.</p>
+<p><em>Why it matters for architects:</em> Even with those caveats, the scale of the shift is hard to argue with. If close to half of all changes start with an agent, the review process, branch strategy, ownership rules, and CI capacity of most organizations were designed for a world that no longer exists. A high merge rate paired with last month's evidence that review time is climbing suggests many of those pull requests are being accepted under pressure, not fully understood. Teams should know their own number, how many of their pull requests start with an agent, before deciding how review needs to change.</p>
+<hr>
+<p><strong>10. Training reliability into the agent instead of the scaffold (<a href="https://arxiv.org/abs/2610.03984">arXiv 2610.03984</a>, October 2, 2026)</strong></p>
+<p>&quot;Teaching Agents to Code Reliably&quot; argues that three behaviors that make repeated repair attempts succeed can be trained into the model's policy instead of being supplied by the harness around it. The authors report resolving 52.8 percent of SWE-bench Verified while using about half the agent steps of an eight-sample baseline.</p>
+<p><em>Why it matters for architects:</em> This pulls in the opposite direction from the harness engineering research this radar has followed since June, which treats the scaffold as where reliability lives. Both can be true, and the tension is worth tracking. If more reliability moves into models, harnesses get thinner and cheaper. If it does not, the harness remains the part teams have to own. For now, the safer architecture keeps verification outside the model either way, because a check that lives in the harness can be inspected, and a behavior trained into a policy cannot.</p>
+<hr>
+<h2 id="cross-platform-signals">Cross-platform signals</h2>
+<p>Two signals appeared independently across several source types this month.</p>
+<p><strong>Agent volume is now an infrastructure load problem.</strong> Octoverse measured it as 40 percent of pull requests. GitHub's engineering team rebuilt Git storage because of it. Microsoft Research showed 1,024 agents working in one repository. Release notes, research, and platform engineering all describe the same thing. Systems designed for human-rate change are meeting agent-rate change, and the systems are the ones giving way.</p>
+<p><strong>The AI stack became the supply chain target, and provenance alone did not stop it.</strong> LiteLLM and Tensorlake were both compromised through their own release paths. Microsoft's execution containers shipped the same month as a way to contain agents that may run compromised code. The common thread is that the tools sitting closest to models and agents hold the most credentials, and the controls many teams rely on were designed before those tools existed.</p>
+<hr>
+<p><a href="/radar/">Back to all issues</a></p>
+
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#editorial-note">Editorial note</a></li>
+      
+      <li><a href="#the-10-signals">The 10 signals</a></li>
+      
+      <li><a href="#cross-platform-signals">Cross-platform signals</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>
