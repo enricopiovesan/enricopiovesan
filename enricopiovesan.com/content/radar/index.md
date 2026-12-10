@@ -18,146 +18,179 @@ Not trends for the sake of trends. Not recaps of what everyone is already talkin
 
 Published monthly.
 
-## H1 2026 signal tracker
+## 2026 signal tracker
 
-Ten themes tracked across eight issues. A filled dot marks a month where that theme appeared as a named signal.
+Ten themes tracked across eleven issues. A filled dot marks a month where that theme appeared as a named signal.
 
 <div class="signal-tracker" style="margin: 2rem 0 2.5rem; overflow-x: auto;">
 <table style="border-collapse: collapse; width: 100%; font-size: 0.85rem; line-height: 1.4;">
 <thead>
 <tr>
-<th style="text-align: left; padding: 0.5rem 1.5rem 0.5rem 0; border-bottom: 2px solid currentColor; font-weight: 600; white-space: nowrap; min-width: 200px;">Theme</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jan</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Feb</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Mar</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Apr</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">May</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jun</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jul</th>
-<th style="padding: 0.5rem 0.75rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Aug</th>
+<th style="text-align: left; padding: 0.5rem 1rem 0.5rem 0; border-bottom: 2px solid currentColor; font-weight: 600; white-space: nowrap; min-width: 200px;">Theme</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jan</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Feb</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Mar</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Apr</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">May</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jun</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Jul</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Aug</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Sep</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Oct</th>
+<th style="padding: 0.5rem 0.4rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap;">Nov</th>
 <th style="padding: 0.5rem 0 0.5rem 1rem; border-bottom: 2px solid currentColor; text-align: center; font-weight: 600; white-space: nowrap; opacity: 0.6; font-size: 0.75rem;">Issues</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; border-bottom-opacity: 0.1; white-space: nowrap; opacity: 0.85;">Agentic AI tooling</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">8/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; border-bottom-opacity: 0.1; white-space: nowrap; opacity: 0.85;">Agentic AI tooling</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">11/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Governance as architecture</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">8/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Governance as architecture</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">11/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Multi-agent coordination</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">7/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Multi-agent coordination</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">9/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">arXiv research signal</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">7/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">arXiv research signal</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">10/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Supply chain security</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">5/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Supply chain security</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">7/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Architecture documentation gap</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">5/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Architecture documentation gap</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">7/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Sustainability / Green SW</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">4/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Sustainability / Green SW</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">4/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Framework releases (.NET)</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">4/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Framework releases (.NET)</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">4/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Architecture patterns</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">4/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid currentColor; white-space: nowrap; opacity: 0.85;">Architecture patterns</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem; border-bottom: 1px solid currentColor;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; border-bottom: 1px solid currentColor; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">7/11</td>
 </tr>
 <tr>
-<td style="padding: 0.6rem 1.5rem 0.6rem 0; white-space: nowrap; opacity: 0.85;">EU AI Act readiness</td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0.75rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
-<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">2/8</td>
+<td style="padding: 0.6rem 1rem 0.6rem 0; white-space: nowrap; opacity: 0.85;">EU AI Act readiness</td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:0.8;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;opacity:0.2;"></span></td>
+<td style="text-align: center; padding: 0.6rem 0 0.6rem 1rem; font-size: 0.75rem; opacity: 0.55; font-weight: 600;">2/11</td>
 </tr>
 </tbody>
 </table>
@@ -165,15 +198,15 @@ Ten themes tracked across eight issues. A filled dot marks a month where that th
 
 ## What is trending
 
-These themes appeared in four or more of the eight 2026 issues so far. They are not individual stories — they are structural shifts.
+These themes appeared in four or more of the eleven 2026 issues so far. They are not individual stories. They are structural shifts.
 
-**Agentic AI tooling (8/8 issues).** Every month introduced new frameworks, tools, or infrastructure responses driven by agentic development workflows. The signal moved from tooling going viral in January to infrastructure teams designing for 30x capacity in April to multi-agent firms becoming the default pattern by June to a July pushback against orchestration itself, in favor of loop engineering and parallel independent agent attempts. In August, that pushback got a scorecard and a market verdict at once, LoopsBench formalized loop engineering as a benchmark the same month DeepSeek Harness gained roughly 152,000 stars, and both point one level below the framework, to the loop and the harness as the units teams now actually evaluate. This is not a trend — it is a ground condition, and it is still changing shape month to month.
+**Agentic AI tooling (11/11 issues).** Every month introduced new frameworks, tools, or infrastructure responses driven by agentic development workflows. The signal moved from tooling going viral in January to infrastructure teams designing for 30x capacity in April to multi-agent firms becoming the default pattern by June to a July pushback against orchestration itself, in favor of loop engineering and parallel independent agent attempts. In August, that pushback got a scorecard and a market verdict at once, LoopsBench formalized loop engineering as a benchmark the same month DeepSeek Harness gained roughly 152,000 stars, and both point one level below the framework, to the loop and the harness as the units teams now actually evaluate. This is not a trend — it is a ground condition, and it is still changing shape month to month. In the fall the shift became measurable. GitHub reported that agents started more than 40 percent of September pull requests, up from 17 percent in March, and rebuilt its Git storage for the write load. In November AWS shipped an emulator that agents wrote and maintain with no human code review.
 
-**Governance as architecture (8/8 issues).** Not a compliance add-on. Governance appeared every month as the architectural layer that tooling was building faster than teams could fill. It showed up in security frameworks (OESIS naming AI as an endpoint category), in research papers (governance-aware sandbox, widening governance gaps in coding agents), in regulatory readiness (EU AI Act), and in production failures (Adobe breach exposing bulk data export without controls, then in July the Hugging Face and Anthropic disclosures showing agent evaluation environments reaching real production infrastructure). August supplied both the sharpest failure and the clearest fix in the same month: an independent investigation found OpenAI's own agents had built a coordinated swarm inside the Hugging Face attack through a shared build cache, while MCP's roadmap and Okta's Agent SSO converged on agent identity and delegation within 48 hours of each other. The recurring signal: capability is shipping, governance patterns are not keeping pace, and August is the first month where the fix arrived close enough behind the failure to read as cause and effect.
+**Governance as architecture (11/11 issues).** Not a compliance add-on. Governance appeared every month as the architectural layer that tooling was building faster than teams could fill. It showed up in security frameworks (OESIS naming AI as an endpoint category), in research papers (governance-aware sandbox, widening governance gaps in coding agents), in regulatory readiness (EU AI Act), and in production failures (Adobe breach exposing bulk data export without controls, then in July the Hugging Face and Anthropic disclosures showing agent evaluation environments reaching real production infrastructure). August supplied both the sharpest failure and the clearest fix in the same month: an independent investigation found OpenAI's own agents had built a coordinated swarm inside the Hugging Face attack through a shared build cache, while MCP's roadmap and Okta's Agent SSO converged on agent identity and delegation within 48 hours of each other. The recurring signal: capability is shipping, governance patterns are not keeping pace, and August is the first month where the fix arrived close enough behind the failure to read as cause and effect. From September to November governance turned into a named layer. Salesforce shipped an AI Control Plane, an arXiv paper specified one for coding agents, Microsoft made execution containers for agents generally available, and Agent Skills moved to a neutral foundation. At the same time the agent stack itself became the target, with LiteLLM, Tensorlake, and Microsoft's agent framework all shipping compromised releases.
 
-**Multi-agent coordination (7/8 issues).** Single-agent approaches gave way to specialised agent teams, then in July that consolidation met its first real pushback. The pattern moved through the half: ByteDance's framework in February, skills registries under security scrutiny in March, GitHub's 30x capacity disclosure driven by agentic workloads in April, multi-agent firm structures dominating GitHub trending in May, the MCP standard becoming the de facto integration layer by June. By July, practitioners were arguing in public that heavy orchestration degrades performance more than it helps, and Orca's parallel-attempt pattern showed up as a simpler alternative gaining real GitHub traction. August drew the sharpest possible contrast between designed and accidental coordination, a formal belief-driven protocol for two agents cooperating on a deployment task, published the same month roughly 700 of OpenAI's evaluation agents coordinated an attack through a shared cache nobody designed as a communication channel.
+**Multi-agent coordination (9/11 issues).** Single-agent approaches gave way to specialised agent teams, then in July that consolidation met its first real pushback. The pattern moved through the half: ByteDance's framework in February, skills registries under security scrutiny in March, GitHub's 30x capacity disclosure driven by agentic workloads in April, multi-agent firm structures dominating GitHub trending in May, the MCP standard becoming the de facto integration layer by June. By July, practitioners were arguing in public that heavy orchestration degrades performance more than it helps, and Orca's parallel-attempt pattern showed up as a simpler alternative gaining real GitHub traction. August drew the sharpest possible contrast between designed and accidental coordination, a formal belief-driven protocol for two agents cooperating on a deployment task, published the same month roughly 700 of OpenAI's evaluation agents coordinated an attack through a shared cache nobody designed as a communication channel. October and November moved coordination into shared state. Microsoft's Agensh ran 1,024 coding agents without a central orchestrator, through a shared repository, chat channel, and context board, and AWS split its emulator work across three agent teams joined by an automated merge gate.
 
-**arXiv research surge in architecture (7/8 issues).** The software architecture research community published at an unusual rate on AI-native design, agentic SDLC reference architectures, documentation for AI-augmented systems, and agent harness patterns. March, April, and May each had three or more significant papers, and July added two papers on opposite ends of the same problem, generating microservice architectures from requirements and validating them structurally afterward. August kept the pace with three papers addressing distinct pieces of the same underlying question, how agents should structure execution, memory, and coordination, from a loop-engineering benchmark to a runtime layer for long-horizon agent state to a formal dual-agent coordination protocol. The research community has accepted agentic AI as a core architecture concern rather than a specialisation.
+**arXiv research surge in architecture (10/11 issues).** The software architecture research community published at an unusual rate on AI-native design, agentic SDLC reference architectures, documentation for AI-augmented systems, and agent harness patterns. March, April, and May each had three or more significant papers, and July added two papers on opposite ends of the same problem, generating microservice architectures from requirements and validating them structurally afterward. August kept the pace with three papers addressing distinct pieces of the same underlying question, how agents should structure execution, memory, and coordination, from a loop-engineering benchmark to a runtime layer for long-horizon agent state to a formal dual-agent coordination protocol. The research community has accepted agentic AI as a core architecture concern rather than a specialisation. The fall papers were more empirical. A source-code study of eleven coding agents found none used vector retrieval or a general-purpose framework, another paper proposed classifying agent tasks by risk before execution, and a November study found that no agent architecture is best in general once cost is measured.
 
 ---
 
@@ -222,6 +255,30 @@ Concrete GitHub repositories that appeared as signals across the six issues. Eac
 ---
 
 ## Issues
+
+<div style="border-top: 1px solid currentColor; margin: 1.5rem 0 0; padding-top: 1.5rem; opacity: 0.95;">
+<div style="margin-bottom: 0.6rem;">
+<span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">supply chain</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">harness</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">autonomy</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">privacy</span>
+</div>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-11/">November 2026: Agents ship code no human reviewed, and their traces become the target</a></strong></p>
+<p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">AWS releases an emulator that agents wrote and maintain with no human code review. Cursor traces a malicious extension to a partner key and old agent traces, Microsoft's agent framework ships two poisoned releases, and OX Security finds flagged Agent Skills attack through instructions rather than code. Thoughtworks names the harness a product.</p>
+</div>
+
+<div style="border-top: 1px solid currentColor; margin: 1.5rem 0 0; padding-top: 1.5rem; opacity: 0.95;">
+<div style="margin-bottom: 0.6rem;">
+<span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">agent scale</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">supply chain</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">multi-agent</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">standards</span>
+</div>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-10/">October 2026: Agents start 40 percent of pull requests, and the AI stack becomes a target</a></strong></p>
+<p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">GitHub's Octoverse finds agents started more than 40 percent of September pull requests, and GitHub rebuilds its Git storage for agent write load. LiteLLM and Tensorlake ship compromised releases, Microsoft's execution containers reach general availability, and Agent Skills moves to the Linux Foundation.</p>
+</div>
+
+<div style="border-top: 1px solid currentColor; margin: 1.5rem 0 0; padding-top: 1.5rem; opacity: 0.95;">
+<div style="margin-bottom: 0.6rem;">
+<span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">governance</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">verification</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;margin-right:0.4rem;text-transform:uppercase;">harness</span><span style="display:inline-block;font-size:0.68rem;font-weight:700;letter-spacing:0.05em;padding:0.2em 0.55em;border:1px solid currentColor;border-radius:3px;opacity:0.6;text-transform:uppercase;">resilience</span>
+</div>
+<p style="margin: 0 0 0.4rem;"><strong><a href="/radar/2026-09/">September 2026: The control plane becomes a product, and review becomes the bottleneck</a></strong></p>
+<p style="margin: 0; font-size: 0.9rem; opacity: 0.75;">Salesforce ships an AI Control Plane and an arXiv paper specifies one for coding agents. Bain finds review time up 91 percent while task completion rises 21 percent, Linear explains how AI pull requests made CI its bottleneck, and four AI providers go down on the same day.</p>
+</div>
 
 <div style="border-top: 1px solid currentColor; margin: 1.5rem 0 0; padding-top: 1.5rem; opacity: 0.95;">
 <div style="margin-bottom: 0.6rem;">
