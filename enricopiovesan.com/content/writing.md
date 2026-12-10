@@ -1,6 +1,7 @@
 ---
 title: Software Architecture Writing on Medium
-description: Two weekly Medium series on software architecture and AI-native systems. One covering C-DAD and agentic patterns, one covering UMA, WebAssembly, and portable systems.
+seoTitle: "Writing | Software Architecture on Medium"
+description: "Two weekly Medium series on software architecture and AI agents, plus a monthly Radar. Start here for the best posts, then follow the series."
 layout: writing.njk
 sectionGroup: standalone
 breadcrumb:
@@ -8,10 +9,26 @@ breadcrumb:
 permalink: /writing/
 canonical: https://enricopiovesan.com/writing/
 ogTitle: Writing
-ogDescription: Weekly writing on software architecture, WASM, and AI-native systems. Two Medium publication series.
+ogDescription: Two weekly Medium series on software architecture and AI agents, plus a monthly Software Architecture Radar.
 intro:
-  - I started writing to think, not to publish. A post is usually me trying to work out whether an idea holds up when I write it down. Sometimes it does not and I learn something. Sometimes it does and it becomes the seed of a white paper. Some of the white papers eventually became a book. I am not sure that is a writing strategy. It is just what happened.
-  - I have been at this for a short time and I am still figuring it out. What I do know is that if you want to understand something deeply you have to force yourself to write about it and build it. The writing makes the thinking visible. The building makes the thinking honest. The published artifact is almost a bonus. The real value is in what you learned getting there.
+  - I started writing to think. A post is usually me working out whether an idea holds up on the page. Some do not, and I learn that. Some do, and they become a white paper. Some of the white papers became books.
+  - I have written weekly on Medium since May 2025. Writing makes the thinking visible, and building it keeps the thinking honest.
+start_here:
+  - title: "Why \"this code looks wrong\" is the most dangerous sentence in software"
+    url: https://medium.com/software-architecture-in-the-age-of-ai/why-this-code-looks-wrong-is-the-most-dangerous-sentence-in-software-988f700bed10
+    topic: System legibility, AI agents
+  - title: Your health check is lying to you
+    url: https://medium.com/the-rise-of-device-independent-architecture/your-health-check-is-lying-to-you-8367821e6c87
+    topic: Runtime contracts
+  - title: Your events arrived. But in what order?
+    url: https://medium.com/the-rise-of-device-independent-architecture/your-events-arrived-but-in-what-order-f5d1c6ff489a
+    topic: Runtime determinism
+  - title: The architecture review that actually works happens before the sprint starts
+    url: https://medium.com/software-architecture-in-the-age-of-ai/the-architecture-review-that-actually-works-happens-before-the-sprint-starts-11e0ecaae4b9
+    topic: Architecture review
+  - title: "The Book Is Out: What's Inside and Why It Exists"
+    url: https://medium.com/the-rise-of-device-independent-architecture/the-book-is-out-whats-inside-and-why-it-exists-3ecdcc813291
+    topic: UMA
 series:
   - name: Mastering Software Architecture for the AI Era
     cadence: Wednesdays
@@ -34,11 +51,13 @@ series:
       - title: "Read on Medium →"
         url: https://medium.com/the-rise-of-device-independent-architecture
 toc:
+  - id: start-here
+    label: Start here
   - id: mastering-software-architecture
     label: Software Architecture for AI Era
   - id: device-independent-architecture
     label: Device-Independent Architecture
-profile_url: https://blog.enricopiovesan.com
+profile_url: https://medium.com/@enricopiovesan
 note: The follower counts on these publications are small. The ideas are not. If something resonates, the best thing you can do is read it and share it with someone who would find it useful.
 ---
 

@@ -16,18 +16,23 @@ layout: base.njk
     },
     {
       "@type": "Question",
-      "name": "Why do environment assumptions compound over time?",
+      "name": "Why do environment assumptions pile up?",
       "acceptedAnswer": { "@type": "Answer", "text": "Most distributed architectures make environment assumptions too early. The database layer assumes a server. The UI layer assumes a browser. Each assumption creates a coupling that limits where logic can run and multiplies the cost of every change. Teams that built their architecture with runtime assumptions baked in are now paying for those assumptions with every new environment they need to support." }
     },
     {
       "@type": "Question",
-      "name": "How does UMA differ from standard microservices?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. UMA takes portability further: the capability itself is runtime-agnostic. Standard microservices solve the deployment problem. UMA solves the portability problem — one implementation, any deployment environment." }
+      "name": "How is UMA different from standard microservices?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. UMA takes portability further: the capability itself is runtime-agnostic. Standard microservices solve the deployment problem. UMA solves the portability problem: one implementation, any deployment environment." }
+    },
+    {
+      "@type": "Question",
+      "name": "When is UMA too much?",
+      "acceptedAnswer": { "@type": "Answer", "text": "If the logic runs in one place and will stay there, a normal service or a shared library is simpler. UMA pays off when the same rule has to run in several environments and the copies have started to drift." }
     },
     {
       "@type": "Question",
       "name": "Where did UMA come from?",
-      "acceptedAnswer": { "@type": "Answer", "text": "UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024, followed by a book with 13 chapters of runnable Rust and WASM code and a live reference application at universalmicroservices.com." }
+      "acceptedAnswer": { "@type": "Answer", "text": "UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024. The Apress book followed in August 2026, with a companion repository of runnable Rust and WASM code and a live reference application at universalmicroservices.com." }
     }
   ]
 }
@@ -51,14 +56,28 @@ layout: base.njk
     },
     {
       "@type": "Question",
-      "name": "Why can't AI agents navigate code without contracts?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Because code encodes behavior, not intent. The constraint that prevents a certain operation exists in the code as a conditional, but the reason it exists — regulatory requirement, domain invariant, safety boundary — is nowhere in the repository. Contracts make that information explicit and machine-readable for the first time." }
+      "name": "Why can an AI agent not navigate code without contracts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Because code encodes behavior, not intent. The constraint that prevents a certain operation exists in the code as a conditional, but the reason it exists (a regulatory requirement, a domain invariant, a safety boundary) is nowhere in the repository. Contracts make that information explicit and machine-readable for the first time." }
     },
     {
       "@type": "Question",
       "name": "Where did C-DAD come from?",
       "acceptedAnswer": { "@type": "Answer", "text": "C-DAD emerged from years of watching the same failure pattern: codebases built by smart people that became progressively less navigable as they grew. Not because the code was bad but because the intent was never declared. The C-DAD white paper was published in November 2025. The companion CLI tool audits codebases for agent-readiness and scaffolds the contracts needed to fix what it finds." }
     }
+  ]
+}
+</script>
+{% elif concept == "agents" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/architecture-for-ai-agents/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "What does legible to AI agents mean?", "acceptedAnswer": { "@type": "Answer", "text": "The system declares what it does, why, and under what limits, in a form an agent can read without asking a person." } },
+    { "@type": "Question", "name": "What is a paved path?", "acceptedAnswer": { "@type": "Answer", "text": "A default route through the platform that has the safe choices already made, so teams do not rebuild them." } },
+    { "@type": "Question", "name": "Is this the same as better documentation?", "acceptedAnswer": { "@type": "Answer", "text": "Documentation describes a system. A contract is checked by the pipeline, so it stays true as the code changes." } },
+    { "@type": "Question", "name": "Where do I start?", "acceptedAnswer": { "@type": "Answer", "text": "With the capability that breaks most often when someone new touches it." } }
   ]
 }
 </script>

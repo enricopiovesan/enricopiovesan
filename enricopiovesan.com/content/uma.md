@@ -1,6 +1,7 @@
 ---
 title: Universal Microservices Architecture (UMA)
-description: Universal Microservices Architecture is a portable, contract-driven execution model for distributed systems that separates business logic from runtime environment.
+seoTitle: "Universal Microservices Architecture (UMA) Explained"
+description: "UMA separates what a service does from where it runs. Logic is written once as a WebAssembly capability with a contract. Origin, model, and trade-offs."
 layout: section.njk
 sectionGroup: standalone
 breadcrumb:
@@ -8,37 +9,42 @@ breadcrumb:
 permalink: /uma/
 canonical: https://enricopiovesan.com/uma/
 ogTitle: Universal Microservices Architecture (UMA)
-ogDescription: A portable, contract-driven execution model for distributed systems. Write once, run where it makes sense.
+ogDescription: "UMA separates what a service does from where it runs. Logic is written once as a WebAssembly capability with a contract."
 ogImage: og-uma.png
 concept: UMA
-lastUpdated: "July 2026"
+lastUpdated: "December 2026"
 ---
 
-Every team I have worked with has the same invisible tax. The payment logic lives in the backend. A version of it lives in the browser. Another version runs at the edge. A fourth gets rewritten when the AI pipeline needs it. Nobody planned this. It just happened because the architecture made assumptions about the environment before it made decisions about the problem. Over time the copies drift. A bug gets fixed in one place and not the others. A business rule changes and three of the four versions get updated. The system becomes harder to reason about, harder to change, and harder to trust. The tax compounds. Universal Microservices Architecture is a response to that problem.
+Every team I have worked with pays the same hidden tax. The payment logic lives in the backend. A version of it lives in the browser. Another runs at the edge, and a fourth gets rewritten when the AI pipeline needs it. Nobody planned it. The architecture made assumptions about the environment before it made decisions about the problem. The copies drift, a bug gets fixed in one place and left in the others, and the system gets harder to reason about. Universal Microservices Architecture is my answer to that.
 
 ## What is Universal Microservices Architecture?
 
-A portable, contract-driven execution model for distributed systems. Each business capability is packaged as a self-describing service that declares its contracts, metadata, and execution requirements independently of any runtime. The same capability runs identically across browser, edge, cloud, and AI pipeline without duplicating the logic or losing behavioral coherence. The shortest summary is not "write once, run everywhere." It is: write once, run where it makes sense. The capability is defined once, tested once, versioned once. The runtime is a deployment decision, not an architectural one. WebAssembly makes this possible at the execution level. Contracts make it trustworthy at the system level.
+<abbr title="Universal Microservices Architecture">UMA</abbr> is a portable, contract-driven execution model for distributed systems. Each business capability is packaged as a self-describing service that declares its contract, its metadata, and its execution needs independently of any runtime. The same capability runs in the browser, at the edge, in the cloud, and in an AI pipeline, without a second copy of the logic.
 
-## Why do environment assumptions compound over time?
+My summary is "write once, run where it makes sense." Some logic belongs on the server, and UMA leaves that choice open. The capability is defined once, tested once, and versioned once. WebAssembly makes the execution portable. The contract makes the result something you can trust.
 
-Most distributed architectures make environment assumptions too early. The database layer assumes a server. The UI layer assumes a browser. The edge layer gets its own rewrite. Each assumption creates a coupling that limits where logic can run and multiplies the cost of every change. When AI pipelines arrive, they need to invoke the same business logic that the browser and backend use. Edge computing needs the same validation rules that the server enforces. The cost of environment-specific rewrites has gone up, not down. Teams that built their architecture with runtime assumptions baked in are now paying for those assumptions with every new environment they need to support.
+## Why do environment assumptions pile up?
 
-## How does UMA differ from standard microservices?
+Most architectures make environment assumptions early. The database layer assumes a server, the UI layer assumes a browser, and the edge gets its own rewrite. Every assumption limits where the logic can run and raises the cost of each change. AI pipelines now need the same pricing, validation, and eligibility rules that the backend already has. Teams that baked runtime assumptions in are paying for them with every new environment.
 
-Standard microservices architectures reduce coupling between services but do not address the coupling between logic and runtime. A microservice running in a container is still tied to a server environment. <abbr title="Universal Microservices Architecture">UMA</abbr> takes the portability further: the capability itself is runtime-agnostic. This is a different class of problem. Standard microservices solve the deployment problem (one service, one deployment unit). UMA solves the portability problem (one implementation, any deployment environment). Both matter. They are not the same thing, and solving one does not solve the other.
+## How is UMA different from standard microservices?
+
+Standard microservices reduce coupling between services. A service in a container is still tied to a server environment. UMA goes further and makes the capability itself runtime-agnostic. Microservices handle deployment, with one service per deployable unit. UMA handles portability, with one implementation for any environment. Both are useful, and they answer separate questions.
+
+## When is UMA too much?
+
+If the logic runs in one place and will stay there, a normal service or a shared library is simpler. UMA pays off when the same rule has to run in several environments and the copies have started to drift.
 
 ## Where did UMA come from?
 
-UMA evolved from Client-Side Microservices Architecture, a 2023 paper that applied service-oriented thinking to the browser. The question was simple: why should the browser always be a consumer of server logic rather than a legitimate execution environment in its own right? That question expanded into UMA, which asked the same thing of every runtime in the stack. The UMA white paper was published in August 2024. The book followed with 13 chapters of runnable Rust and WASM code, 100% business logic coverage enforced in CI, and a live reference application. The full model, concepts, and reference implementation live at universalmicroservices.com.
+It started with Client-Side Microservices Architecture, a 2023 paper that asked why the browser should only consume server logic when it can run logic too. The UMA white paper followed in August 2024 and asked the same question of every runtime. The Apress book came out in August 2026.
 
-[Traverse](https://traverse-framework.com) is the contract-driven WASM runtime built on UMA principles. It takes portability further, governing every capability call with a machine-readable contract and tracing every execution.
+## Build with it
 
-## The work
+[Traverse](/projects/#traverse) is the open source runtime built on UMA ideas. Every capability call is checked against a contract and leaves a trace. The latest release is v{{ traverse.version }}.
 
-- [universalmicroservices.com](https://www.universalmicroservices.com), the full model, reference app, and documentation
-- [Universal Microservices Architecture Book](https://www.amazon.com/dp/B0GTTTTQH4), the full implementation guide. Published on Amazon.
-- [UMA-code-examples](https://github.com/enricopiovesan/UMA-code-examples), 13 chapters of runnable Rust and WASM code
-- [UMA White Paper](/whitepapers/), the foundational paper. August 2024.
-- [<abbr title="Client-Side Microservices Architecture">CSMA</abbr> White Paper](/whitepapers/), where the thinking started. June 2023.
-- [Traverse](https://traverse-framework.com), the contract-driven WASM runtime built on UMA principles
+- [Universal Microservices Architecture](/books/), the Apress book (August 2026)
+- [UMA white paper](/whitepapers/uma/), August 2024
+- [CSMA white paper](/whitepapers/csma/), where the thinking started in June 2023
+- [UMA-code-examples](https://github.com/enricopiovesan/UMA-code-examples), the runnable Rust and WebAssembly code for the book
+- [universalmicroservices.com](https://www.universalmicroservices.com), the model and a live reference application

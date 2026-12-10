@@ -20,11 +20,18 @@ layout: base.njk
       "name": "Universal Microservices Architecture",
       "author": { "@id": "https://enricopiovesan.com/#person" },
       "publisher": { "@type": "Organization", "name": "Apress" },
-      "datePublished": "2026",
-      "description": "The complete guide to portable, runtime-agnostic service design with working examples and architecture diagrams.",
+      "alternativeHeadline": "Device-Independent Modeling for Distributed Systems Using WebAssembly",
+      "datePublished": "2026-08-14",
+      "isbn": "9798868827945",
+      "description": "A portable, contract-driven way to build services. Each business capability is packaged as a self-describing WebAssembly unit that runs the same way in every environment.",
       "inLanguage": "en",
       "genre": "Technology",
-      "url": "https://www.amazon.com/dp/B0GTTTTQH4"
+      "url": "https://enricopiovesan.com/books/",
+      "sameAs": [
+        "https://link.springer.com/book/10.1007/979-8-8688-2794-5",
+        "https://www.oreilly.com/library/view/universal-microservices-architecture/9798868827945/",
+        "https://www.amazon.com/dp/B0GTTTTQH4"
+      ]
     },
     {
       "@type": "Book",
@@ -32,7 +39,7 @@ layout: base.njk
       "name": "The Day After AI: Making Software Companies Legible to AI Agents",
       "author": { "@id": "https://enricopiovesan.com/#person" },
       "publisher": { "@type": "Organization", "name": "Apress" },
-      "description": "Forthcoming from Apress, contract signed and manuscript complete. Covers tribal knowledge as the bottleneck, contracts as the fix, the capabilities graph, and extraction over refactoring.",
+      "description": "Apress, listed for March 12, 2027. A guide to moving tribal knowledge into contracts, one capability at a time, so AI agents can work safely in a codebase.",
       "inLanguage": "en",
       "genre": "Technology",
       "url": "https://thedayafteraibook.com"
@@ -93,6 +100,7 @@ layout: base.njk
           </a>
           {% endif %}
           <div class="book-entry-text">
+            {% if book.published %}<p class="book-entry-audience">{{ book.published }}</p>{% endif %}
             {% if book.description is string %}
             <p>{{ book.description }}</p>
             {% else %}
@@ -104,7 +112,7 @@ layout: base.njk
             <p class="book-entry-audience">For: {{ book.audience }}</p>
             {% endif %}
             <div class="book-entry-links">
-              {% if book.url %}<a href="{{ book.url }}" target="_blank" rel="noopener">Amazon →</a>{% endif %}
+              {% for link in book.buy %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} →</a>{% endfor %}
               {% if book.website %}<a href="{{ book.website }}" target="_blank" rel="noopener">Website →</a>{% endif %}
               {% if book.companion_live %}<a href="{{ book.companion_live }}" target="_blank" rel="noopener">Reference app →</a>{% endif %}
               {% if book.companion_repo %}<a href="{{ book.companion_repo }}" target="_blank" rel="noopener">Companion repo →</a>{% endif %}

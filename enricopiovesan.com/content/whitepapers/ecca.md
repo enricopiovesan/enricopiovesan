@@ -1,6 +1,7 @@
 ---
 title: Event Contract Catalog Architecture (ECCA)
-description: ECCA is a blueprint for an event contract catalog that treats events as first-class architectural artifacts with declared contracts, ownership, and lifecycle.
+seoTitle: "ECCA White Paper: Event Contract Catalog Architecture"
+description: "A blueprint for an event contract catalog that treats events as architectural artifacts with a declared contract, an owner, and a lifecycle."
 layout: section.njk
 sectionGroup: whitepapers
 breadcrumb:
@@ -59,6 +60,11 @@ An event contract catalog makes event-driven systems navigable by AI agents in t
 ## Who it is for
 
 Architects and engineering leads building event-driven systems at scale who are hitting the governance ceiling: systems that work but that nobody can fully reason about anymore. If your organisation has ever had an incident caused by an event change that nobody flagged in advance, this paper is describing your problem.
+
+
+## How to cite
+
+Piovesan, E. (2025). Event Contract Catalog Architecture (ECCA). White paper. https://enricopiovesan.com/whitepapers/ecca/
 
 ---
 

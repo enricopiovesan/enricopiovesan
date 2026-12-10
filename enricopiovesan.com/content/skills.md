@@ -1,6 +1,7 @@
 ---
 title: Agent Skills — Enrico Piovesan
-description: A collection of agent skills for Claude Code, Codex, and Cursor, built around contract-first development, spec-governed workflows, and AI-assisted architecture practices.
+seoTitle: "Skills | Agent Skills by Enrico Piovesan"
+description: "Agent skills for Claude Code, Codex, and Cursor, built around contract-first development and spec-governed architecture work."
 layout: section.njk
 sectionGroup: work
 breadcrumb:
@@ -9,7 +10,7 @@ breadcrumb:
   - label: Skills
 permalink: /skills/
 canonical: https://enricopiovesan.com/skills/
-ogTitle: Agent Skills — Enrico Piovesan
+ogTitle: "Agent Skills by Enrico Piovesan"
 ogDescription: Agent skills for Claude Code, Codex, and Cursor. Contract-first, spec-governed, built from the same thinking as C-DAD and Traverse.
 ---
 

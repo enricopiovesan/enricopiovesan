@@ -1,10 +1,11 @@
 ---
 title: Beyond Context Engineering
-description: Context engineering is necessary but not sufficient. This page explains what context engineering solves, where it falls short, and why contract-driven AI development fills the gap.
+seoTitle: "Beyond Context Engineering | Enrico Piovesan"
+description: "What context engineering solves, where it stops, and how contract-driven AI development covers the part that better context cannot."
 layout: section.njk
 sectionGroup: perspectives
 breadcrumb:
-  - href: /thinking/
+  - href: /architecture-for-ai-agents/
     label: Thinking
   - href: /perspectives/
     label: Perspectives
@@ -57,4 +58,4 @@ This is the foundation of Contract-Driven AI Development.
 - [C-DAD, the full framework](/c-dad/)
 - [C-DAD White Paper](/whitepapers/c-dad/)
 - [The Day After AI](/books/), the book on restructuring software organizations for the age of AI agents
-- [Contract-Driven AI Development concept page](/concepts/contract-driven-ai-development/)
+- [Contract-Driven AI Development](/c-dad/)

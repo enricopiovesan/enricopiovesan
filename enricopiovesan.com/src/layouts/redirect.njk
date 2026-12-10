@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Moved to {{ redirectTo }}</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://enricopiovesan.com{{ redirectTo }}" />
+  <meta http-equiv="refresh" content="0; url={{ redirectTo }}" />
+  <script>location.replace({{ redirectTo | dump | safe }} + location.hash);</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ redirectTo }}">{{ redirectTo }}</a>.</p>
+</body>
+</html>

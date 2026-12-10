@@ -74,7 +74,7 @@ class EpNav extends HTMLElement {
     const base = (this.getAttribute('base') || '/').replace(/\/$/, '');
 
     const workSlugs = ['books', 'whitepapers', 'projects', 'skills', 'teaching'];
-    const thinkingSlugs = ['concepts', 'perspectives', 'knowledge-graph'];
+    const thinkingSlugs = ['architecture-for-ai-agents', 'systems-thinking', 'perspectives', 'knowledge-graph', 'uma', 'cdad'];
     const workActive = workSlugs.includes(active);
     const thinkingActive = thinkingSlugs.includes(active);
     const radarActive = active === 'radar' || /^\d{4}-\d{2}$/.test(active);
@@ -88,7 +88,8 @@ class EpNav extends HTMLElement {
     ];
 
     const thinkingLinks = [
-      { href: `${base}/concepts/`, label: 'Concepts', slug: 'concepts' },
+      { href: `${base}/architecture-for-ai-agents/`, label: 'Architecture for AI agents', slug: 'architecture-for-ai-agents' },
+      { href: `${base}/perspectives/systems-thinking/`, label: 'Systems thinking', slug: 'systems-thinking' },
       { href: `${base}/perspectives/`, label: 'Perspectives', slug: 'perspectives' },
       { href: `${base}/knowledge-graph/`, label: 'Knowledge Graph', slug: 'knowledge-graph' },
     ];
@@ -299,7 +300,7 @@ class EpNav extends HTMLElement {
 
             <li class="nav-dropdown-wrap">
               <div class="nav-dropdown">
-                <a href="${base}/thinking/" class="nav-dropdown-link${thinkingActive ? ' active' : ''}"${active === 'thinking' ? ' aria-current="page"' : ''}>Thinking</a>
+                <a href="${base}/architecture-for-ai-agents/" class="nav-dropdown-link${thinkingActive ? ' active' : ''}"${active === 'thinking' ? ' aria-current="page"' : ''}>Thinking</a>
                 <button class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false" aria-label="Thinking submenu">▾</button>
               </div>
               <ul class="nav-dropdown-menu" role="menu">

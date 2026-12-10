@@ -71,7 +71,11 @@ layout: base.njk
       {% endfor %}
 
       <div class="talk-entry" id="bio">
-        <h2 class="talk-entry-title">Speaker bio</h2>
+        <h2 class="talk-entry-title">Speaker bios</h2>
+        {% if bio_short %}
+        <p><strong>Short bio.</strong> {{ bio_short }}</p>
+        <p><strong>Long bio.</strong></p>
+        {% endif %}
         {% if bio is string %}
         <p>{{ bio }}</p>
         {% else %}

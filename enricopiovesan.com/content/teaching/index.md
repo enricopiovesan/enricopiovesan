@@ -1,5 +1,6 @@
 ---
 title: Teaching — Enrico Piovesan
+seoTitle: "Teaching | Applied AI at Work"
 description: Courses, workshops, and training programs on applied AI, software architecture, workflow design, and practical technology adoption.
 layout: section.njk
 sectionGroup: teaching
@@ -9,7 +10,7 @@ breadcrumb:
   - label: Teaching
 permalink: /teaching/
 canonical: https://enricopiovesan.com/teaching/
-ogTitle: Teaching — Enrico Piovesan
+ogTitle: "Teaching | Applied AI at Work"
 ogDescription: Professional training and workshops on applied AI, software architecture, and workflow design.
 ---
 

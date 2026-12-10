@@ -1,6 +1,6 @@
 ---
 title: Applied AI at Work
-description: An in-person, hands-on applied AI course that helps professionals and small business operators move from AI confusion to repeatable workflows for everyday work.
+description: "An in-person, hands-on course that helps professionals and small business owners turn AI confusion into repeatable workflows for everyday work."
 layout: section.njk
 sectionGroup: teaching
 breadcrumb:

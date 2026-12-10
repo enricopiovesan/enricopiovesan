@@ -50,7 +50,7 @@ layout: base.njk
     </nav>
 
     <div class="section-body">
-      <h1 class="section-h1">Projects</h1>
+      <h1 class="section-h1">Open source projects</h1>
       <p>{{ intro }}</p>
 
       <h2 class="section-body-section-label" id="architecture-projects">Architecture projects</h2>
@@ -61,9 +61,10 @@ layout: base.njk
             {% if project.type %}{{ project.type }}{% endif %}
             {% if project.stack %} · {{ project.stack }}{% endif %}
           </span>
-          <span class="project-entry-status">{{ project.status }}</span>
+          <span class="project-entry-status">{% if project.id == "traverse" %}v{{ traverse.version }}{% else %}{{ project.status }}{% endif %}</span>
         </div>
         <h2 class="project-entry-title">{{ project.title }}</h2>
+        {% if project.id == "traverse" %}<p>Latest release v{{ traverse.version }} ({{ traverse.dateLabel }}). {{ project.license }}.</p>{% endif %}
         {% if project.description %}<p>{{ project.description }}</p>{% endif %}
         <div class="project-entry-links">
           {% if project.github %}<a href="{{ project.github }}" target="_blank" rel="noopener">GitHub →</a>{% endif %}
