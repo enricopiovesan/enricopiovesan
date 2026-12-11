@@ -14,6 +14,8 @@ on:
 
 permissions:
   contents: write
+  # Read GitHub Pages build status before purging the Cloudflare cache.
+  pages: read
 
 # A scheduled run and a push run must not race each other to push docs/.
 concurrency:
@@ -46,9 +48,54 @@ jobs:
           ELEVENTY_PATH_PREFIX: /
 
       - name: Commit docs
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/
-          git diff --cached --quiet || git commit -m "build: update docs [skip ci]"
-          git push
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "build: update docs [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Cloudflare caches pages in front of GitHub Pages and can keep serving
+      # an old copy for hours. Wait until Pages has published this commit,
+      # then purge, so the next visitor gets the new build.
+      - name: Wait for GitHub Pages to publish
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          for i in $(seq 1 40); do
+            read -r status commit <<< "$(gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest" --jq '.status + " " + .commit')"
+            echo "Pages build: ${status} ${commit:0:7} (want ${SHA:0:7})"
+            if [ "$commit" = "$SHA" ] && [ "$status" = "built" ]; then exit 0; fi
+            if [ "$commit" = "$SHA" ] && [ "$status" = "errored" ]; then echo "::error::GitHub Pages build failed"; exit 1; fi
+            sleep 15
+          done
+          echo "::warning::Timed out waiting for GitHub Pages. Purging anyway."
+
+      - name: Purge Cloudflare cache
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ] || [ -z "$CF_ZONE_ID" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ZONE_ID not set. Skipping cache purge."
+            exit 0
+          fi
+          result=$(curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}')
+          if [ "$(echo "$result" | jq -r '.success')" != "true" ]; then
+            echo "::error::Cloudflare purge failed: $(echo "$result" | jq -c '.errors')"
+            exit 1
+          fi
+          echo "Cloudflare cache purged."
