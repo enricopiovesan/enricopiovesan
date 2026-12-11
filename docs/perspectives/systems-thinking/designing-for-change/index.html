@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Designing for Change in Software Architecture | AI Era</title>
+  <meta name="description" content="Why tools will keep changing, why narrow layer specialists matter less with AI, when deep expertise still wins, and how to design software that adapts." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Designing for Change: Adaptable Software and Engineers in the AI Era" />
+  <meta property="og:description" content="Why tools will keep changing, why narrow layer specialists matter less with AI, when deep expertise still wins, and how to design software that adapts." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Designing for Change: Adaptable Software and Engineers in the AI Era" />
+  <meta name="twitter:description" content="Why tools will keep changing, why narrow layer specialists matter less with AI, when deep expertise still wins, and how to design software that adapts." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="designing-for-change" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/contact/">Contact</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "Will AI reduce the need for specialist engineers?", "acceptedAnswer": { "@type": "Answer", "text": "It reduces the need for people defined by a single layer of the stack, because AI makes it easier to work across layers. Deep experts remain essential where very few people understand how something works." } },
+    { "@type": "Question", "name": "How do you design software that survives tool changes?", "acceptedAnswer": { "@type": "Answer", "text": "Put stable contracts at the boundaries, keep business logic independent of any single runtime or framework, contain each tool's assumptions, and treat AI models and agents as replaceable components." } },
+    { "@type": "Question", "name": "What makes an engineer adaptable?", "acceptedAnswer": { "@type": "Answer", "text": "Understanding why a system is built the way it is, not only how to use the current tools, and being willing to question whether those tools are still the right choice." } },
+    { "@type": "Question", "name": "What is evolutionary architecture?", "acceptedAnswer": { "@type": "Answer", "text": "Evolutionary architecture is an approach that expects change and designs for it, using clear boundaries and automated checks so a system can change safely over time." } }
+    
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/",
+      "headline": "Designing for Change: Adaptable Software and Engineers in the AI Era",
+      "description": "Why tools will keep changing, why narrow layer specialists matter less with AI, when deep expertise still wins, and how to design software that adapts.",
+      "url": "https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/",
+      "datePublished": "2026-12-11",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/designing-for-change/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://enricopiovesan.com/architecture-for-ai-agents/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "Systems thinking", "item": "https://enricopiovesan.com/perspectives/systems-thinking/" }
+          
+        ,{ "@type": "ListItem", "position": 4, "name": "Designing for change", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Systems thinking navigation">
+    
+    <a class="section-nav-label" href="/perspectives/systems-thinking/">Systems thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/platform-leverage/">Platforms give leverage</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/source-of-truth-data/">Source of truth data</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/tribal-knowledge/">Tribal knowledge to encoded knowledge</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/humans-and-agents/">Humans and agents together</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/design-systems/">Design systems</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/zoom-out/">Zoom out one level</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/optimize-for-the-whole/">Optimize for the whole</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/designing-for-change/" class="active" aria-current="page">Designing for change</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
+            
+          
+            
+            <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+            
+          
+            
+            <li><span aria-current="page">Designing for change</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Designing for Change: Adaptable Software and Engineers in the AI Era</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p><em>By <a href="/about/">Enrico Piovesan</a>, author of <a href="/books/universal-microservices-architecture/">Universal Microservices Architecture</a> and <a href="/books/">The Day After AI</a>. One of ten principles in the <a href="/perspectives/systems-thinking/">systems thinking series</a>.</em></p>
+<p>Think about the tools your team relied on two years ago. Now think about how many of them you would choose again today.</p>
+<p>If your answer is &quot;most of them,&quot; you are either very lucky or not looking closely. The frameworks, models, and agents that teams depend on are changing faster than at any point I can remember. Designing for that change is no longer a nice extra. It is part of the job.</p>
+<p>I think about it at two levels: the systems we build, and the people who build them.</p>
+<blockquote>
+<p><strong>In short:</strong> The tools you use today will not be the tools you use in two years. Design systems with stable contracts at the boundaries and logic that does not depend on one runtime. Value people who understand why a system works and can imagine its next version, not only experts in today's tool.</p>
+</blockquote>
+<h2 id="why-do-narrow-layer-specialists-matter-less-now">Why do narrow layer specialists matter less now?</h2>
+<p>For years, engineering teams were organized by layer. Back end engineers. Front end engineers. Infrastructure engineers. Each owned their slice of the stack, and crossing slices was slow because each one had its own tools and its own unwritten rules.</p>
+<p>AI lowers the cost of crossing. A strong back end engineer can now build a decent front end with help, or hook a service into the infrastructure without waiting on another team. Specialists can pick up a much broader set of tools than they could a few years ago.</p>
+<p>That means fewer roles need to be defined by a single layer. The engineers who adapt best are the ones who understand how the layers connect.</p>
+<h2 id="when-is-deep-expertise-still-worth-it">When is deep expertise still worth it?</h2>
+<p>Every system has parts that very few people truly understand. A storage engine. A pricing model. A security boundary. A performance-critical path. Deep expertise there is valuable and hard to replace, and no AI tool changes that.</p>
+<p>I would add one condition. The expert has to stay willing to ask whether the current tool is still the right one. Expertise that defends a tool long past its usefulness becomes a constraint on the whole system. Expertise that knows when to move on is one of the most valuable things a team can have.</p>
+<h2 id="how-do-you-design-software-that-adapts">How do you design software that adapts?</h2>
+<p>Systems that survive tool changes tend to share four traits.</p>
+<p><strong>Stable contracts at the boundaries.</strong> When each capability declares what it does in a contract, you can replace what is behind it without breaking anyone who depends on it.</p>
+<p><strong>Business logic that is independent of its runtime.</strong> If the rules that make your product work are welded to one framework or host, changing that framework means rewriting the rules. Keeping them portable is the problem <a href="/uma/">Universal Microservices Architecture</a> was written to solve.</p>
+<p><strong>Contained dependencies.</strong> One tool's assumptions should not leak through the whole codebase.</p>
+<p><strong>Replaceable models and agents.</strong> Put the AI tools you use behind an interface, so you can swap them as better ones arrive. They will.</p>
+<p>Some people call this evolutionary architecture. Whatever the name, the idea is the same: expect change, and make it safe.</p>
+<h2 id="what-does-it-mean-to-imagine-the-next-version-of-a-system">What does it mean to imagine the next version of a system?</h2>
+<p>The people I value most on an architecture team can look at a system and describe what it should become, not only what it is today. They see the current tools as one stage, and they make choices now that keep the next stage possible.</p>
+<p>That is a systems thinking skill. It means understanding why a system is shaped the way it is, which parts are essential, and which parts are accidents of whatever tools were around when it was built. Then it means changing the accidental parts without breaking the essential ones.</p>
+<h2 id="how-do-you-build-adaptable-teams">How do you build adaptable teams?</h2>
+<p>A few habits make a real difference.</p>
+<p>Hire for understanding. Look for people who can explain why a design works, not only how to use the framework it is built on. Let engineers rotate into parts of the stack they do not usually touch. Review your major tool choices once a year and be genuinely willing to change the answer. And write down intent. When the reason for a design is recorded, the next team can swap the tool without losing the reason.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="will-ai-reduce-the-need-for-specialist-engineers">Will AI reduce the need for specialist engineers?</h3>
+<p>It reduces the need for people defined by a single layer of the stack, because AI makes it easier to work across layers. Deep experts remain essential where very few people understand how something works.</p>
+<h3 id="how-do-you-design-software-that-survives-tool-changes">How do you design software that survives tool changes?</h3>
+<p>Put stable contracts at the boundaries, keep business logic independent of any single runtime or framework, contain each tool's assumptions, and treat AI models and agents as replaceable components.</p>
+<h3 id="what-makes-an-engineer-adaptable">What makes an engineer adaptable?</h3>
+<p>Understanding why a system is built the way it is, not only how to use the current tools, and being willing to question whether those tools are still the right choice.</p>
+<h3 id="what-is-evolutionary-architecture">What is evolutionary architecture?</h3>
+<p>Evolutionary architecture is an approach that expects change and designs for it, using clear boundaries and automated checks so a system can change safely over time.</p>
+<h2 id="related-principles">Related principles</h2>
+<ul>
+<li><strong><a href="/perspectives/systems-thinking/optimize-for-the-whole/">Optimize for the whole</a>.</strong> Why locally optimal team decisions add up to a slower company, how to look at your work from a wider view, and why this is about breadth, not seniority.</li>
+<li><strong><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a>.</strong> What a paved path is in platform engineering, why team-by-team tech stacks stop working once AI agents cross systems, and how to build one teams want.</li>
+</ul>
+<h2 id="go-deeper">Go deeper</h2>
+<p>My book <em><a href="/books/">The Day After AI: Making Software Companies Legible to AI Agents</a></em> (Apress, listed for March 12, 2027) covers how contracts at the boundaries let a company change its tools without losing what it knows. It is <a href="https://www.amazon.ca/dp/B0HHYJWKWK">available to pre-order on Amazon</a>.</p>
+<p>For the bigger picture, start with <a href="/perspectives/systems-thinking/">why systems thinking is the most important skill in the AI era</a>.</p>
+
+      
+      
+      <nav class="radar-pager" aria-label="More systems thinking principles">
+        <a href="/perspectives/systems-thinking/optimize-for-the-whole/" rel="prev">&larr; Optimize for the whole</a>
+        <span></span>
+      </nav>
+      
+      
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#why-do-narrow-layer-specialists-matter-less-now">Why do narrow layer specialists matter less now?</a></li>
+      
+      <li><a href="#when-is-deep-expertise-still-worth-it">When is deep expertise still worth it?</a></li>
+      
+      <li><a href="#how-do-you-design-software-that-adapts">How do you design software that adapts?</a></li>
+      
+      <li><a href="#what-does-it-mean-to-imagine-the-next-version-of-a-system">What does it mean to imagine the next version of a system?</a></li>
+      
+      <li><a href="#how-do-you-build-adaptable-teams">How do you build adaptable teams?</a></li>
+      
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      
+      <li><a href="#related-principles">Related principles</a></li>
+      
+      <li><a href="#go-deeper">Go deeper</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>

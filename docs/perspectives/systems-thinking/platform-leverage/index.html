@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Platform Thinking: Leverage for Teams in the AI Era</title>
+  <meta name="description" content="What platform thinking means, why platforms matter more when AI multiplies how much teams build, how to measure leverage, and why most platforms fail." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Platform Thinking: How Platforms Give Teams Leverage in the AI Era" />
+  <meta property="og:description" content="What platform thinking means, why platforms matter more when AI multiplies how much teams build, how to measure leverage, and why most platforms fail." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Platform Thinking: How Platforms Give Teams Leverage in the AI Era" />
+  <meta name="twitter:description" content="What platform thinking means, why platforms matter more when AI multiplies how much teams build, how to measure leverage, and why most platforms fail." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="platform-leverage" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/contact/">Contact</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is platform thinking?", "acceptedAnswer": { "@type": "Answer", "text": "Platform thinking means treating the shared building blocks of a company as a product. A platform team builds them once and makes them easy to use, so product teams do not rebuild them." } },
+    { "@type": "Question", "name": "How do you measure platform leverage?", "acceptedAnswer": { "@type": "Answer", "text": "Track time to first production deploy, how many teams adopt the platform by choice, how many duplicate building blocks still exist, and how many incidents trace back to homegrown infrastructure." } },
+    { "@type": "Question", "name": "When should something become a platform capability?", "acceptedAnswer": { "@type": "Answer", "text": "When at least three teams need it and are solving it separately. Building it earlier usually produces something shaped around one team's needs." } },
+    { "@type": "Question", "name": "Does AI reduce the need for platforms?", "acceptedAnswer": { "@type": "Answer", "text": "No. AI makes it cheap to generate the same building block many times, which hides duplication until it has to be secured, operated, or changed." } }
+    
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/",
+      "headline": "Platform Thinking: How Platforms Give Teams Leverage in the AI Era",
+      "description": "What platform thinking means, why platforms matter more when AI multiplies how much teams build, how to measure leverage, and why most platforms fail.",
+      "url": "https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/",
+      "datePublished": "2026-12-11",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/platform-leverage/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://enricopiovesan.com/architecture-for-ai-agents/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "Systems thinking", "item": "https://enricopiovesan.com/perspectives/systems-thinking/" }
+          
+        ,{ "@type": "ListItem", "position": 4, "name": "Platforms give leverage", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Systems thinking navigation">
+    
+    <a class="section-nav-label" href="/perspectives/systems-thinking/">Systems thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/platform-leverage/" class="active" aria-current="page">Platforms give leverage</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/source-of-truth-data/">Source of truth data</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/tribal-knowledge/">Tribal knowledge to encoded knowledge</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/humans-and-agents/">Humans and agents together</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/design-systems/">Design systems</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/zoom-out/">Zoom out one level</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/optimize-for-the-whole/">Optimize for the whole</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/designing-for-change/">Designing for change</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
+            
+          
+            
+            <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+            
+          
+            
+            <li><span aria-current="page">Platforms give leverage</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Platform Thinking: How Platforms Give Teams Leverage in the AI Era</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p><em>By <a href="/about/">Enrico Piovesan</a>, author of <a href="/books/universal-microservices-architecture/">Universal Microservices Architecture</a> and <a href="/books/">The Day After AI</a>. One of ten principles in the <a href="/perspectives/systems-thinking/">systems thinking series</a>.</em></p>
+<p>Here is a pattern I have watched more than once. A company gets excited about a new direction and spins up five small teams to explore it. Each team needs a service, a database, a way to deploy, and a way to log in. Each one builds those from scratch. Three months later the company has five prototypes and five slightly different foundations underneath them, and nobody wants to own any of the foundations.</p>
+<p>That is what a missing platform looks like. Platform thinking is the fix.</p>
+<blockquote>
+<p><strong>In short:</strong> A good platform lets a team start most of the way to its goal instead of rebuilding the basics. AI makes this more valuable, not less, because teams now launch more ideas at once. Without a platform, every idea pays the setup cost again, and agents make that cost easy to miss.</p>
+</blockquote>
+<h2 id="what-is-platform-thinking">What is platform thinking?</h2>
+<p>Platform thinking means treating the shared building blocks of your company as a product. Instead of every team building its own authentication, deployment, logging, and data access, one team builds them well and makes them easy for everyone else to use. Product teams then start from a running base and focus on what is new.</p>
+<h2 id="what-does-leverage-actually-mean">What does leverage actually mean?</h2>
+<p>Leverage is the work a team gets to skip.</p>
+<p>If the platform already gives you a secure way to call another service, you do not design one. If it gives you deployment with rollback, you do not build that either. Each of those is weeks saved. Each is also a mistake the team cannot make, because the platform already solved it.</p>
+<p>There is a quieter benefit too. When ten teams share a base, an engineer can move between them without relearning everything, and an incident in one system looks familiar to people from the others.</p>
+<h2 id="why-does-platform-thinking-matter-more-with-ai">Why does platform thinking matter more with AI?</h2>
+<p>Because AI raises the volume of everything.</p>
+<p>Agents write code quickly, and companies use that speed to try more ideas. More ideas means more new services, more experiments, and more prototypes that slowly turn into production systems without anyone deciding they should.</p>
+<p>Without a platform, each of those starts by generating its own base. Agents are very good at that, which is exactly the problem. The duplication is fast and cheap to create, so it does not feel like a cost. It becomes one later, when someone has to secure, patch, operate, or change all of those copies.</p>
+<p>With a platform, the same speed goes into the parts that are actually different. The main reason to invest is still velocity. The difference is that it becomes velocity that compounds, instead of velocity that turns into debt.</p>
+<h2 id="how-do-you-know-your-platform-is-working">How do you know your platform is working?</h2>
+<p>I watch four numbers. None of them is enough alone.</p>
+<p><strong>Time to first production deploy.</strong> How long a new team or service takes to go live.</p>
+<p><strong>Voluntary adoption.</strong> How many teams use a capability without being told to.</p>
+<p><strong>Duplication.</strong> How many separate versions of the same building block still exist.</p>
+<p><strong>Incident sources.</strong> How many incidents trace back to homegrown infrastructure rather than product logic.</p>
+<p>When the first number drops and the third one shrinks, the platform is doing its job. When adoption only happens under pressure, it is not.</p>
+<h2 id="what-makes-a-platform-worth-adopting">What makes a platform worth adopting?</h2>
+<p>A platform is always competing with the option of building it yourself. To win, it needs the same things any good product needs.</p>
+<p>Teams should be able to start without filing a ticket. The interfaces should be stable enough to rely on. The documentation and examples should be clear enough that a new engineer, or an agent, can follow them. There should be a way to go beyond the platform when a team has a real need. And there should be a feedback loop where teams report what is missing and actually see it change.</p>
+<h2 id="why-do-so-many-platforms-fail">Why do so many platforms fail?</h2>
+<p>The failure modes are predictable, which is the good news.</p>
+<p>Some platforms are built before anyone needs them, designed around an imagined future that never arrives. Some abstract too early. My rule is to wait until at least three teams need the same thing, because before that you do not really know the shape of the problem. Some turn into ticket queues, where every change needs a request and a wait. And some are mandated instead of earned, which hides the most useful signal you have: teams avoiding it.</p>
+<h2 id="why-is-a-platform-a-systems-problem">Why is a platform a systems problem?</h2>
+<p>Because a platform is really a set of feedback loops. Teams use it, hit limits, report them, and the platform changes. When those loops are fast, the platform gets better with use. When they are slow, teams route around it, and you end up maintaining the platform plus every workaround people built to avoid it.</p>
+<p>Designing those loops well is systems thinking. Ask what signal tells you a capability is failing its users, how fast that signal reaches someone who can fix it, and what the rest of the system does while you wait.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-platform-thinking">What is platform thinking?</h3>
+<p>Platform thinking means treating the shared building blocks of a company as a product. A platform team builds them once and makes them easy to use, so product teams do not rebuild them.</p>
+<h3 id="how-do-you-measure-platform-leverage">How do you measure platform leverage?</h3>
+<p>Track time to first production deploy, how many teams adopt the platform by choice, how many duplicate building blocks still exist, and how many incidents trace back to homegrown infrastructure.</p>
+<h3 id="when-should-something-become-a-platform-capability">When should something become a platform capability?</h3>
+<p>When at least three teams need it and are solving it separately. Building it earlier usually produces something shaped around one team's needs.</p>
+<h3 id="does-ai-reduce-the-need-for-platforms">Does AI reduce the need for platforms?</h3>
+<p>No. AI makes it cheap to generate the same building block many times, which hides duplication until it has to be secured, operated, or changed.</p>
+<h2 id="related-principles">Related principles</h2>
+<ul>
+<li><strong><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a>.</strong> What a paved path is in platform engineering, why team-by-team tech stacks stop working once AI agents cross systems, and how to build one teams want.</li>
+<li><strong><a href="/perspectives/systems-thinking/zoom-out/">Zoom out one level</a>.</strong> A simple systems thinking habit for engineers: four questions to ask before building a feature, so local work becomes shared capability without stalling.</li>
+</ul>
+<h2 id="go-deeper">Go deeper</h2>
+<p>My book <em><a href="/books/">The Day After AI: Making Software Companies Legible to AI Agents</a></em> (Apress, listed for March 12, 2027) covers how platforms and contracts let a company move faster without losing control of what it builds. It is <a href="https://www.amazon.ca/dp/B0HHYJWKWK">available to pre-order on Amazon</a>.</p>
+<p>For the bigger picture, start with <a href="/perspectives/systems-thinking/">why systems thinking is the most important skill in the AI era</a>.</p>
+
+      
+      
+      <nav class="radar-pager" aria-label="More systems thinking principles">
+        <a href="/perspectives/systems-thinking/paved-paths/" rel="prev">&larr; Paved paths over local stacks</a>
+        <a href="/perspectives/systems-thinking/guardrails/" rel="next">Guardrails in the path &rarr;</a>
+      </nav>
+      
+      
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-is-platform-thinking">What is platform thinking?</a></li>
+      
+      <li><a href="#what-does-leverage-actually-mean">What does leverage actually mean?</a></li>
+      
+      <li><a href="#why-does-platform-thinking-matter-more-with-ai">Why does platform thinking matter more with AI?</a></li>
+      
+      <li><a href="#how-do-you-know-your-platform-is-working">How do you know your platform is working?</a></li>
+      
+      <li><a href="#what-makes-a-platform-worth-adopting">What makes a platform worth adopting?</a></li>
+      
+      <li><a href="#why-do-so-many-platforms-fail">Why do so many platforms fail?</a></li>
+      
+      <li><a href="#why-is-a-platform-a-systems-problem">Why is a platform a systems problem?</a></li>
+      
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      
+      <li><a href="#related-principles">Related principles</a></li>
+      
+      <li><a href="#go-deeper">Go deeper</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>

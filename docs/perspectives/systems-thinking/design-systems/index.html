@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Design Systems in the AI Era | Systems Thinking for UX</title>
+  <meta name="description" content="How a design system lets people who are not designers ship coherent products, why AI-generated interfaces raise the stakes, and what should stay human." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Design Systems in the AI Era: Systems Thinking for User Experience" />
+  <meta property="og:description" content="How a design system lets people who are not designers ship coherent products, why AI-generated interfaces raise the stakes, and what should stay human." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/perspectives/systems-thinking/design-systems/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Design Systems in the AI Era: Systems Thinking for User Experience" />
+  <meta name="twitter:description" content="How a design system lets people who are not designers ship coherent products, why AI-generated interfaces raise the stakes, and what should stay human." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/perspectives/systems-thinking/design-systems/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="design-systems" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/contact/">Contact</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/perspectives/systems-thinking/design-systems/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is a design system?", "acceptedAnswer": { "@type": "Answer", "text": "A design system is a shared set of components, design tokens, patterns, and usage rules that define how a product looks and behaves. It lets many teams build interfaces that feel like one product." } },
+    { "@type": "Question", "name": "Why do design systems matter more with AI?", "acceptedAnswer": { "@type": "Answer", "text": "AI lets more people generate interfaces quickly. Each generated screen makes design choices, and without a design system the tool can follow, those choices come from the model instead of from your product." } },
+    { "@type": "Question", "name": "How do you make a design system usable by AI agents?", "acceptedAnswer": { "@type": "Answer", "text": "Express it as design tokens, components with clear contracts, usage rules written as plain statements, and templates for common pages, so an agent can read and follow it." } },
+    { "@type": "Question", "name": "Does a design system replace designers?", "acceptedAnswer": { "@type": "Answer", "text": "No. It handles the common cases so designers can focus on the hardest and most important problems, where deep design work matters most." } }
+    
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/design-systems/",
+      "headline": "Design Systems in the AI Era: Systems Thinking for User Experience",
+      "description": "How a design system lets people who are not designers ship coherent products, why AI-generated interfaces raise the stakes, and what should stay human.",
+      "url": "https://enricopiovesan.com/perspectives/systems-thinking/design-systems/",
+      "datePublished": "2026-12-11",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/design-systems/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://enricopiovesan.com/architecture-for-ai-agents/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "Systems thinking", "item": "https://enricopiovesan.com/perspectives/systems-thinking/" }
+          
+        ,{ "@type": "ListItem", "position": 4, "name": "Design systems", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Systems thinking navigation">
+    
+    <a class="section-nav-label" href="/perspectives/systems-thinking/">Systems thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/platform-leverage/">Platforms give leverage</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/source-of-truth-data/">Source of truth data</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/tribal-knowledge/">Tribal knowledge to encoded knowledge</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/humans-and-agents/">Humans and agents together</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/design-systems/" class="active" aria-current="page">Design systems</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/zoom-out/">Zoom out one level</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/optimize-for-the-whole/">Optimize for the whole</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/designing-for-change/">Designing for change</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
+            
+          
+            
+            <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+            
+          
+            
+            <li><span aria-current="page">Design systems</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Design Systems in the AI Era: Systems Thinking for User Experience</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p><em>By <a href="/about/">Enrico Piovesan</a>, author of <a href="/books/universal-microservices-architecture/">Universal Microservices Architecture</a> and <a href="/books/">The Day After AI</a>. One of ten principles in the <a href="/perspectives/systems-thinking/">systems thinking series</a>.</em></p>
+<p>Open a product that grew fast without a design system and you can almost feel the org chart. Settings looks like one team built it. Billing looks like another. One flow uses a pop-up for confirmation, the next one sends you to a new page, and a third does not confirm at all. The buttons are three slightly different shades of blue.</p>
+<p>Every one of those decisions made sense to the person who made it. Together, they make a product that feels harder to use and easier to distrust.</p>
+<blockquote>
+<p><strong>In short:</strong> A design system defines what great looks like for your product, so anyone can ship a coherent experience. AI lets more people generate interfaces faster than ever, and every generated screen makes design choices. Without a design system the agent can read, the product turns into a patchwork.</p>
+</blockquote>
+<h2 id="what-is-a-design-system">What is a design system?</h2>
+<p>A design system is a shared set of components, design tokens, patterns, and usage rules that define how your product looks and behaves. It captures your brand and your quality bar in a form people can reuse. With it, someone who is not a designer by training can still ship a screen that feels like it belongs.</p>
+<p>It is the same idea as a <a href="/perspectives/systems-thinking/paved-paths/">paved path</a>, applied to the user experience instead of infrastructure.</p>
+<h2 id="why-does-ai-raise-the-stakes">Why does AI raise the stakes?</h2>
+<p>AI tools can now produce interfaces in minutes. A product manager describes a screen and gets working code. An engineer asks an agent for a settings page and has one before lunch. That is a real gift. It also means more interface is being built, by more people, than ever before.</p>
+<p>Here is the catch. Every generated screen makes dozens of design choices: spacing, wording, layout, what happens on error. Without a design system the tool can follow, those choices come from whatever the model learned in training. Not from your product. Not from your brand. The patchwork problem grows with every screen, and it grows quickly.</p>
+<h2 id="what-makes-a-design-system-work-for-agents">What makes a design system work for agents?</h2>
+<p>The parts of a design system that help people also help agents, as long as they are written in a form agents can use.</p>
+<p><strong>Design tokens</strong> for color, spacing, and type, so every value comes from one place. <strong>Components with clear contracts</strong> that say what each one is for, what states it supports, and when not to use it. <strong>Usage rules</strong> written as plain statements, not only as pretty examples in a gallery. And <strong>templates</strong> for your most common pages and flows, so a new screen starts from a layout you already trust.</p>
+<p>When those exist, an agent can build an interface that fits your product, not just one that technically works.</p>
+<h2 id="what-should-stay-human">What should stay human?</h2>
+<p>A design system handles the common cases. It should not replace deep design work, and it cannot.</p>
+<p>Your most important problems still need designers who understand the people using the product. A new core flow. A difficult onboarding step. A configuration screen with forty options. Tools make that work faster. They should not squeeze out the design mindset that keeps asking what the person is trying to do and how to make it simple.</p>
+<p>Good design often means making complexity invisible. The system underneath may be complicated. The person using it should never have to know.</p>
+<h2 id="why-is-this-a-systems-thinking-problem">Why is this a systems thinking problem?</h2>
+<p>Because a product is a system of interactions. Change one component and every screen that uses it changes too. Introduce a new pattern in one flow and users carry that expectation into the next.</p>
+<p>Seeing those connections is the same skill as seeing the connections between services. The design system is simply the contract that keeps them consistent.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-a-design-system">What is a design system?</h3>
+<p>A design system is a shared set of components, design tokens, patterns, and usage rules that define how a product looks and behaves. It lets many teams build interfaces that feel like one product.</p>
+<h3 id="why-do-design-systems-matter-more-with-ai">Why do design systems matter more with AI?</h3>
+<p>AI lets more people generate interfaces quickly. Each generated screen makes design choices, and without a design system the tool can follow, those choices come from the model instead of from your product.</p>
+<h3 id="how-do-you-make-a-design-system-usable-by-ai-agents">How do you make a design system usable by AI agents?</h3>
+<p>Express it as design tokens, components with clear contracts, usage rules written as plain statements, and templates for common pages, so an agent can read and follow it.</p>
+<h3 id="does-a-design-system-replace-designers">Does a design system replace designers?</h3>
+<p>No. It handles the common cases so designers can focus on the hardest and most important problems, where deep design work matters most.</p>
+<h2 id="related-principles">Related principles</h2>
+<ul>
+<li><strong><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a>.</strong> Why asking every builder to learn the rules fails at AI scale, how to build engineering guardrails into the path, and what guardrails AI agents need.</li>
+<li><strong><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a>.</strong> What a paved path is in platform engineering, why team-by-team tech stacks stop working once AI agents cross systems, and how to build one teams want.</li>
+</ul>
+<h2 id="go-deeper">Go deeper</h2>
+<p>My book <em><a href="/books/">The Day After AI: Making Software Companies Legible to AI Agents</a></em> (Apress, listed for March 12, 2027) covers how shared definitions, including design language, keep a fast-moving company coherent. It is <a href="https://www.amazon.ca/dp/B0HHYJWKWK">available to pre-order on Amazon</a>.</p>
+<p>For the bigger picture, start with <a href="/perspectives/systems-thinking/">why systems thinking is the most important skill in the AI era</a>.</p>
+
+      
+      
+      <nav class="radar-pager" aria-label="More systems thinking principles">
+        <a href="/perspectives/systems-thinking/humans-and-agents/" rel="prev">&larr; Humans and agents together</a>
+        <a href="/perspectives/systems-thinking/zoom-out/" rel="next">Zoom out one level &rarr;</a>
+      </nav>
+      
+      
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-is-a-design-system">What is a design system?</a></li>
+      
+      <li><a href="#why-does-ai-raise-the-stakes">Why does AI raise the stakes?</a></li>
+      
+      <li><a href="#what-makes-a-design-system-work-for-agents">What makes a design system work for agents?</a></li>
+      
+      <li><a href="#what-should-stay-human">What should stay human?</a></li>
+      
+      <li><a href="#why-is-this-a-systems-thinking-problem">Why is this a systems thinking problem?</a></li>
+      
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      
+      <li><a href="#related-principles">Related principles</a></li>
+      
+      <li><a href="#go-deeper">Go deeper</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>

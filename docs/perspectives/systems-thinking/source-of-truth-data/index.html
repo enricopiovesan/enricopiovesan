@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Source of Truth Data for AI Agents | Systems Thinking</title>
+  <meta name="description" content="Five things every important dataset should declare before an AI agent or analyst uses it, and how to make your source of truth data machine-readable." />
+  
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Source of Truth Data: What AI Agents Need to Know Before They Query" />
+  <meta property="og:description" content="Five things every important dataset should declare before an AI agent or analyst uses it, and how to make your source of truth data machine-readable." />
+  <meta property="og:image" content="https://enricopiovesan.com/public/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/" />
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:author" content="https://enricopiovesan.com/about/" />
+  <meta property="og:site_name" content="Enrico Piovesan" />
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@enricopiovesan" />
+  <meta name="twitter:creator" content="@enricopiovesan" />
+  <meta name="twitter:title" content="Source of Truth Data: What AI Agents Need to Know Before They Query" />
+  <meta name="twitter:description" content="Five things every important dataset should declare before an AI agent or analyst uses it, and how to make your source of truth data machine-readable." />
+  <meta name="twitter:image" content="https://enricopiovesan.com/public/og-default.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/img/ep-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/src/assets/img/ep-favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/src/assets/img/ep-favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/src/assets/img/ep-favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/src/assets/img/ep-favicon-180.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/" />
+
+  <!-- Theme: apply before paint to avoid flash -->
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+
+  <!-- Google Analytics: deferred until after page interactive to avoid main-thread blocking -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71P091V6MQ');
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-71P091V6MQ';
+      s.async = true;
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <!-- Font preloads: tell browser to fetch before CSS is parsed -->
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Critical styles inlined to eliminate render-blocking requests -->
+  <style>
+@font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/lato-300.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:300;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-300.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-300.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-sans-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-sans-500.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-400.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-400.ttf') format('truetype')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/src/assets/fonts/ibm-plex-mono-500.woff2') format('woff2'),url('/src/assets/fonts/ibm-plex-mono-500.ttf') format('truetype')}
+:root{--bg:#001f3f;--fg:#f6f7ed;--link:#dbe64c;--accent:#dbe64c;--border:rgba(246,247,237,0.2);--mid:#74c365;--header-bg:#001f3f;--header-fg:#f6f7ed;--footer-bg:#dbe64c;--footer-fg:#001f3f;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--space-xs:0.5rem;--space-sm:1rem;--space-md:2rem;--space-lg:3rem;--space-xl:6rem}
+[data-theme="light"]{--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f7ed;--fg:#001f3f;--link:#00804c;--accent:#dbe64c;--border:rgba(0,31,63,0.2);--mid:#00804c;--header-bg:#f6f7ed;--header-fg:#001f3f;--footer-bg:#dbe64c;--footer-fg:#001f3f}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video,svg{display:block;max-width:100%}input,button,textarea,select{font:inherit}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}
+ep-nav{display:block;min-height:64px}ep-footer{display:block}
+  </style>
+
+  <link rel="preload" href="/src/assets/styles/global.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/src/assets/styles/global.css"></noscript>
+
+  <!-- Person schema (every page) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://enricopiovesan.com/#person",
+    "name": "Enrico Piovesan",
+    "url": "https://enricopiovesan.com",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://enricopiovesan.com/src/assets/img/enrico-piovesan.jpg",
+      "width": 800,
+      "height": 800
+    },
+    "jobTitle": "Platform Software Architect",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Autodesk"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Golden",
+      "addressRegion": "BC",
+      "addressCountry": "CA"
+    },
+    "description": "Platform Software Architect at Autodesk and author of Universal Microservices Architecture. I design the platforms and contracts that let people and AI agents build in the same codebase.",
+    "sameAs": [
+      "https://github.com/enricopiovesan",
+      "https://linkedin.com/in/enricopiovesan",
+      "https://medium.com/@enricopiovesan",
+      "https://blog.enricopiovesan.com",
+      "https://x.com/enricopiovesan",
+      "https://www.universalmicroservices.com",
+      "https://traverse-framework.com",
+      "https://thedayafteraibook.com"
+    ],
+    "knowsAbout": [
+      "Systems Thinking",
+      "Software Architecture",
+      "AI Agents",
+      "WebAssembly",
+      "Contract-Driven AI Development",
+      "Universal Microservices Architecture",
+      "Distributed Systems",
+      "Agentic Systems",
+      "Platform Engineering"
+    ]
+  }
+  </script>
+
+  <!-- Schema -->
+  
+
+</head>
+<body>
+  <ep-nav active="source-of-truth-data" base="/"></ep-nav>
+  <noscript>
+    <nav aria-label="Main navigation" style="padding:1rem 2rem;font-size:0.85rem;">
+      <a href="/">Enrico Piovesan</a> ·
+      <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> ·
+      <a href="/work/">Work</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> ·
+      <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/systems-thinking/">Systems thinking</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a> ·
+      <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> ·
+      <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/contact/">Contact</a>
+    </nav>
+  </noscript>
+
+  <main id="main-content">
+    
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/#faq",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is source of truth data?", "acceptedAnswer": { "@type": "Answer", "text": "Source of truth data is the dataset an organization has agreed is authoritative for a specific fact, such as revenue or customer status. Other copies may exist, but when they disagree, the source of truth wins." } },
+    { "@type": "Question", "name": "Why do AI agents need explicit source of truth data?", "acceptedAnswer": { "@type": "Answer", "text": "An agent asked a question will find a table that looks right and use it. If several tables hold similar numbers, it cannot tell which one the company trusts unless that is written down where it can read it." } },
+    { "@type": "Question", "name": "What is a data contract?", "acceptedAnswer": { "@type": "Answer", "text": "A data contract is a written, checkable agreement about a dataset: its schema, meaning, owner, freshness, and usage rules. The pipeline can verify it, so it stays accurate as the data changes." } },
+    { "@type": "Question", "name": "Where should a company start?", "acceptedAnswer": { "@type": "Answer", "text": "With the handful of numbers leadership reviews every week. Define each one, name its source of truth and owner, and record the known traps." } }
+    
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/",
+      "headline": "Source of Truth Data: What AI Agents Need to Know Before They Query",
+      "description": "Five things every important dataset should declare before an AI agent or analyst uses it, and how to make your source of truth data machine-readable.",
+      "url": "https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/",
+      "datePublished": "2026-12-11",
+      "author": { "@id": "https://enricopiovesan.com/#person" },
+      "publisher": { "@id": "https://enricopiovesan.com/#person" },
+      "inLanguage": "en",
+      "proficiencyLevel": "Expert",
+      "isPartOf": { "@id": "https://enricopiovesan.com/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://enricopiovesan.com/perspectives/systems-thinking/source-of-truth-data/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://enricopiovesan.com/" }
+        
+          
+        ,{ "@type": "ListItem", "position": 2, "name": "Thinking", "item": "https://enricopiovesan.com/architecture-for-ai-agents/" }
+          
+        ,{ "@type": "ListItem", "position": 3, "name": "Systems thinking", "item": "https://enricopiovesan.com/perspectives/systems-thinking/" }
+          
+        ,{ "@type": "ListItem", "position": 4, "name": "Source of truth data", "item": "https://enricopiovesan.com" }
+          
+        
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+
+<div class="section-shell">
+
+  <aside class="section-nav-aside" aria-label="Systems thinking navigation">
+    
+    <a class="section-nav-label" href="/perspectives/systems-thinking/">Systems thinking</a>
+    
+    
+    <ul class="section-nav-links">
+      
+      <li><a href="/perspectives/systems-thinking/paved-paths/">Paved paths over local stacks</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/platform-leverage/">Platforms give leverage</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/source-of-truth-data/" class="active" aria-current="page">Source of truth data</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/tribal-knowledge/">Tribal knowledge to encoded knowledge</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/humans-and-agents/">Humans and agents together</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/design-systems/">Design systems</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/zoom-out/">Zoom out one level</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/optimize-for-the-whole/">Optimize for the whole</a></li>
+      
+      <li><a href="/perspectives/systems-thinking/designing-for-change/">Designing for change</a></li>
+      
+    </ul>
+    
+  </aside>
+
+  <main class="section-main">
+    <nav class="section-breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        
+          
+            
+            <li><a href="/architecture-for-ai-agents/">Thinking</a></li>
+            
+          
+            
+            <li><a href="/perspectives/systems-thinking/">Systems thinking</a></li>
+            
+          
+            
+            <li><span aria-current="page">Source of truth data</span></li>
+            
+          
+        
+      </ol>
+    </nav>
+
+    <div class="section-body">
+      <h1 class="section-h1">Source of Truth Data: What AI Agents Need to Know Before They Query</h1>
+      <p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: December 2026</p>
+      <p><em>By <a href="/about/">Enrico Piovesan</a>, author of <a href="/books/universal-microservices-architecture/">Universal Microservices Architecture</a> and <a href="/books/">The Day After AI</a>. One of ten principles in the <a href="/perspectives/systems-thinking/">systems thinking series</a>.</em></p>
+<p>Ask an analyst at a large company where to find revenue and you will usually get a story, not an answer.</p>
+<p>&quot;There are three tables. Use the second one. The first is updated nightly, the second is hourly. The second one includes refunds, the first does not. The third is deprecated, but finance still uses it for one report, so do not delete it.&quot;</p>
+<p>The analyst knows all this because someone told them, probably over coffee. An AI agent asked the same question gets no coffee and no story. It finds the table that looks right and uses it. Its answer sounds exactly as confident as the correct one.</p>
+<blockquote>
+<p><strong>In short:</strong> Agents do not know which of your three revenue tables is the real one. For data that drives decisions, declare five things: which dataset is the source of truth, how to interpret it, how to access it, what you may and may not do with it, and which parts need extra care.</p>
+</blockquote>
+<h2 id="what-is-source-of-truth-data">What is source of truth data?</h2>
+<p>Source of truth data is the dataset your organization has agreed is authoritative for a specific fact. There may be copies, caches, and derived tables, but when two of them disagree, the source of truth wins. The key detail is that this is decided per fact, not per system. One system can be the authority for orders and completely wrong about customers.</p>
+<h2 id="why-is-this-suddenly-urgent">Why is this suddenly urgent?</h2>
+<p>People who work with data learn its traps slowly. They remember the quarter when the numbers did not match and why. Agents do not carry that memory from one task to the next, and they cannot lean over and ask the person who knows. They work with what is declared.</p>
+<p>As more analysis runs through agents, every unwritten rule about data turns into a quiet error. Nothing crashes. A wrong number just shows up in a report that someone trusts and forwards.</p>
+<h2 id="what-should-every-important-dataset-declare">What should every important dataset declare?</h2>
+<p>For any data that people or agents will use to make decisions, the platform should state five things in the open.</p>
+<p><strong>1. Which data is the source of truth.</strong> When two datasets disagree, which one wins. Write it down fact by fact.</p>
+<p><strong>2. How to interpret it.</strong> What each field means in business terms. What counts as an active customer. Whether amounts include tax. Which time zone the dates are in. In my experience most data mistakes are interpretation mistakes, not technical ones.</p>
+<p><strong>3. How to access it.</strong> The supported interface, how fresh the data is, and how expensive a query is. An agent that runs a full table scan every minute is a design problem the platform should prevent.</p>
+<p><strong>4. What to do and not do with it.</strong> Allowed uses. Whether it can be joined with other data, leave a region, or be used to train a model.</p>
+<p><strong>5. Which data needs extra care.</strong> Personal, financial, health, and regulated data need stricter access and handling rules. Those rules should travel with the data, not live in a separate policy document nobody opens.</p>
+<h2 id="how-do-you-make-this-machine-readable">How do you make this machine-readable?</h2>
+<p>A wiki page helps a curious person. An agent needs the same information in a form it can read and a pipeline can check. Four tools do this well together.</p>
+<p><strong>Data contracts</strong> describe schema, meaning, owner, and freshness, and fail the pipeline when a producer breaks them. <strong>A data catalog</strong> records ownership, sensitivity, and the source of truth for each important fact. <strong>A semantic layer</strong> defines business metrics once, so every query computes revenue the same way. And <strong>access policies attached to the data</strong> apply the same rules no matter who or what is asking.</p>
+<p>The common thread is simple. The knowledge lives next to the data, not in someone's head.</p>
+<h2 id="where-does-systems-thinking-come-in">Where does systems thinking come in?</h2>
+<p>Data is where the hidden connections in a system become visible. A field produced by one team feeds five others. A small change in how one service records a status can move a number in a board report three steps downstream.</p>
+<p>Seeing that chain before you change something is systems thinking in its most practical form. Before touching a dataset, ask who reads it, what they assume about it, and what will tell you if one of those assumptions breaks. Lineage tools help. The habit helps more.</p>
+<h2 id="where-should-you-start">Where should you start?</h2>
+<p>Not with everything. Pick the five numbers your leadership looks at every week. For each one, write down the definition, the source of truth, the owner, and the known traps. Put it where people and agents can find it, and have the pipeline check whatever it can.</p>
+<p>That small list will cover a surprising share of the decisions that matter, and it gives you a pattern to repeat.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-source-of-truth-data">What is source of truth data?</h3>
+<p>Source of truth data is the dataset an organization has agreed is authoritative for a specific fact, such as revenue or customer status. Other copies may exist, but when they disagree, the source of truth wins.</p>
+<h3 id="why-do-ai-agents-need-explicit-source-of-truth-data">Why do AI agents need explicit source of truth data?</h3>
+<p>An agent asked a question will find a table that looks right and use it. If several tables hold similar numbers, it cannot tell which one the company trusts unless that is written down where it can read it.</p>
+<h3 id="what-is-a-data-contract">What is a data contract?</h3>
+<p>A data contract is a written, checkable agreement about a dataset: its schema, meaning, owner, freshness, and usage rules. The pipeline can verify it, so it stays accurate as the data changes.</p>
+<h3 id="where-should-a-company-start">Where should a company start?</h3>
+<p>With the handful of numbers leadership reviews every week. Define each one, name its source of truth and owner, and record the known traps.</p>
+<h2 id="related-principles">Related principles</h2>
+<ul>
+<li><strong><a href="/perspectives/systems-thinking/tribal-knowledge/">Tribal knowledge to encoded knowledge</a>.</strong> What tribal knowledge is, why a large company cannot rely on the one person who knows, why AI agents make it urgent, and how to encode it step by step.</li>
+<li><strong><a href="/perspectives/systems-thinking/guardrails/">Guardrails in the path</a>.</strong> Why asking every builder to learn the rules fails at AI scale, how to build engineering guardrails into the path, and what guardrails AI agents need.</li>
+</ul>
+<h2 id="go-deeper">Go deeper</h2>
+<p>My book <em><a href="/books/">The Day After AI: Making Software Companies Legible to AI Agents</a></em> (Apress, listed for March 12, 2027) covers how to make what a company knows readable by agents instead of locked in people's heads. It is <a href="https://www.amazon.ca/dp/B0HHYJWKWK">available to pre-order on Amazon</a>.</p>
+<p>For the bigger picture, start with <a href="/perspectives/systems-thinking/">why systems thinking is the most important skill in the AI era</a>.</p>
+
+      
+      
+      <nav class="radar-pager" aria-label="More systems thinking principles">
+        <a href="/perspectives/systems-thinking/guardrails/" rel="prev">&larr; Guardrails in the path</a>
+        <a href="/perspectives/systems-thinking/tribal-knowledge/" rel="next">Tribal knowledge to encoded knowledge &rarr;</a>
+      </nav>
+      
+      
+    </div>
+  </main>
+
+  <aside class="section-toc-aside" aria-label="On this page">
+    
+    <span class="section-toc-label">On this page</span>
+    <ul class="section-toc-links">
+      
+      <li><a href="#what-is-source-of-truth-data">What is source of truth data?</a></li>
+      
+      <li><a href="#why-is-this-suddenly-urgent">Why is this suddenly urgent?</a></li>
+      
+      <li><a href="#what-should-every-important-dataset-declare">What should every important dataset declare?</a></li>
+      
+      <li><a href="#how-do-you-make-this-machine-readable">How do you make this machine-readable?</a></li>
+      
+      <li><a href="#where-does-systems-thinking-come-in">Where does systems thinking come in?</a></li>
+      
+      <li><a href="#where-should-you-start">Where should you start?</a></li>
+      
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      
+      <li><a href="#related-principles">Related principles</a></li>
+      
+      <li><a href="#go-deeper">Go deeper</a></li>
+      
+    </ul>
+    
+  </aside>
+
+</div>
+
+  </main>
+
+  <ep-footer base="/"></ep-footer>
+  <noscript>
+    <footer style="padding:1.5rem 2rem;font-size:0.8rem;">
+      <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/uses/">Uses</a> · <a href="/now/">Now</a> · <a href="/books/">Books</a> · <a href="/whitepapers/">White Papers</a> · <a href="/projects/">Projects</a> · <a href="/teaching/">Teaching</a> · <a href="/speaking/">Speaking</a> · <a href="/writing/">Writing</a> · <a href="/uma/">UMA</a> · <a href="/c-dad/">C-DAD</a> · <a href="/architecture-for-ai-agents/">Architecture for AI agents</a> · <a href="/perspectives/">Perspectives</a> · <a href="/knowledge-graph/">Knowledge Graph</a>
+    </footer>
+  </noscript>
+  <!-- Web Components: loaded after page is interactive to stay off the critical render path -->
+  <script>
+    function _loadWC() {
+      ['/src/components/ep-nav.js', '/src/components/ep-footer.js'].forEach(function(src) {
+        var s = document.createElement('script'); s.type = 'module'; s.src = src; document.head.appendChild(s);
+      });
+    }
+    if (document.readyState === 'complete') { _loadWC(); }
+    else { window.addEventListener('load', _loadWC); }
+  </script>
+</body>
+</html>
