@@ -1,0 +1,6 @@
+{
+  "name": "enricopiovesan-planes",
+  "private": true,
+  "type": "module",
+  "description": "ADS-B relay for the enricopiovesan.com homepage hero, deployed as a Vercel Function"
+}
