@@ -80,8 +80,9 @@ jobs:
           done
           echo "::warning::Timed out waiting for GitHub Pages. Purging anyway."
 
+      # Manual runs always purge, so "Run workflow" doubles as a cache clear.
       - name: Purge Cloudflare cache
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID }}
