@@ -57,18 +57,18 @@ Yes. I learned it by watching the same failure show up in different companies, o
 
 ## The ten principles
 
-Systems thinking is easier to practice when it has names. These ten principles are the ones I use most when a company starts adding AI agents to its teams. Each has its own page.
+Systems thinking is easier to practice when it has names. These are the ten principles I come back to most when a company starts adding AI agents to its teams. Each one has its own page, with examples and the questions people ask most.
 
-1. **[Paved paths over local stacks](/perspectives/systems-thinking/paved-paths/).** Why local stacks break once AI agents work across systems, what belongs on a paved path, and what platform thinking asks of software architects.
-2. **[Platforms give leverage](/perspectives/systems-thinking/platform-leverage/).** What leverage a platform gives teams, why it matters more when AI multiplies output, how to measure it, and the mistakes that make platforms fail.
-3. **[Guardrails in the path](/perspectives/systems-thinking/guardrails/).** Why asking every builder to find the rules does not scale, how to build guardrails into paved paths, and what that means for AI agents and security.
-4. **[Source of truth data](/perspectives/systems-thinking/source-of-truth-data/).** Five things every dataset should declare before an AI agent or analyst uses it, and how to make source of truth data explicit and machine-readable.
-5. **[Tribal knowledge to encoded knowledge](/perspectives/systems-thinking/tribal-knowledge/).** Why a large organization cannot depend on the one person who knows, why AI agents make it urgent, and how to encode knowledge one capability at a time.
-6. **[Humans and agents together](/perspectives/systems-thinking/humans-and-agents/).** How to divide work between people and AI agents, balance velocity against risk, and give agents the context they need to work well across a system.
-7. **[Design systems](/perspectives/systems-thinking/design-systems/).** How design systems and templates let people who are not designers ship coherent products, why AI raises the stakes, and what should stay human.
-8. **[Zoom out one level](/perspectives/systems-thinking/zoom-out/).** Four questions to ask before building a feature, how they turn local work into shared capabilities, and how to avoid getting stuck in analysis.
-9. **[Optimize for the whole](/perspectives/systems-thinking/optimize-for-the-whole/).** Why the sum of local optimizations is not a good system, how to look at work from a wider view, and why this is about breadth, not seniority.
-10. **[Designing for change](/perspectives/systems-thinking/designing-for-change/).** Why tools and systems will keep changing, why narrow layer specialization weakens with AI, when deep expertise still matters, and how to design for change.
+1. **[Paved paths over local stacks](/perspectives/systems-thinking/paved-paths/).** A paved path is the default route through your platform, with identity, deployment, observability, and data access already solved.
+2. **[Platforms give leverage](/perspectives/systems-thinking/platform-leverage/).** A good platform lets a team start most of the way to its goal instead of rebuilding the basics.
+3. **[Guardrails in the path](/perspectives/systems-thinking/guardrails/).** When more people and agents build more kinds of software, you cannot expect each one to discover the rules.
+4. **[Source of truth data](/perspectives/systems-thinking/source-of-truth-data/).** Agents do not know which of your three revenue tables is the real one.
+5. **[Tribal knowledge to encoded knowledge](/perspectives/systems-thinking/tribal-knowledge/).** Tribal knowledge is everything people know about a system that is not written down.
+6. **[Humans and agents together](/perspectives/systems-thinking/humans-and-agents/).** People choose the problems and judge the results.
+7. **[Design systems](/perspectives/systems-thinking/design-systems/).** A design system defines what great looks like for your product, so anyone can ship a coherent experience.
+8. **[Zoom out one level](/perspectives/systems-thinking/zoom-out/).** Before building, take one beat and zoom out one level.
+9. **[Optimize for the whole](/perspectives/systems-thinking/optimize-for-the-whole/).** A company made of locally optimal teams is rarely a well-designed company.
+10. **[Designing for change](/perspectives/systems-thinking/designing-for-change/).** The tools you use today will not be the tools you use in two years.
 
 ## Where this shows up in my work
 

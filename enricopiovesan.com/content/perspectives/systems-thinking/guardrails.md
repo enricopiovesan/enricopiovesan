@@ -1,7 +1,7 @@
 ---
-title: "Guardrails in the Path: Making the Right Thing the Default"
-seoTitle: "Guardrails by Default for AI and People | Systems Thinking"
-description: "Why asking every builder to find the rules does not scale, how to build guardrails into paved paths, and what that means for AI agents and security."
+title: "Guardrails for AI Agents and People: Make the Right Thing the Default"
+seoTitle: "Engineering Guardrails for AI Agents | Systems Thinking"
+description: "Why asking every builder to learn the rules fails at AI scale, how to build engineering guardrails into the path, and what guardrails AI agents need."
 layout: section.njk
 sectionGroup: systems-thinking
 breadcrumb:
@@ -12,95 +12,109 @@ breadcrumb:
   - label: "Guardrails in the path"
 permalink: /perspectives/systems-thinking/guardrails/
 canonical: https://enricopiovesan.com/perspectives/systems-thinking/guardrails/
-ogTitle: "Guardrails in the Path: Making the Right Thing the Default"
-ogDescription: "Why asking every builder to find the rules does not scale, how to build guardrails into paved paths, and what that means for AI agents and security."
+ogTitle: "Guardrails for AI Agents and People: Make the Right Thing the Default"
+ogDescription: "Why asking every builder to learn the rules fails at AI scale, how to build engineering guardrails into the path, and what guardrails AI agents need."
 datePublished: "2026-12-11"
 lastUpdated: "December 2026"
 faq:
-  - q: "What is a guardrail in software engineering?"
-    a: "A guardrail is a constraint built into the tools and paths people use, so the safe choice happens by default. Examples are templates with access control already wired in, short-lived credentials, and policy checks that run in the pipeline."
+  - q: "What are engineering guardrails?"
+    a: "Engineering guardrails are constraints built into the tools and paths people use, so the safe choice happens by default. Examples include service templates with access control already wired in, short-lived credentials, and policy checks in the pipeline."
   - q: "What is the difference between a guardrail and a gate?"
-    a: "A gate stops work at the end and asks for approval. A guardrail shapes the route so most work never reaches the problem. Gates find mistakes late, and guardrails prevent many of them."
+    a: "A gate stops work at the end and asks for approval. A guardrail shapes the route so most problems never happen. Gates catch mistakes late, while guardrails prevent many of them."
+  - q: "What guardrails do AI agents need?"
+    a: "Agents need their own scoped identity, contained execution, rules written in machine-readable form, and automated checks on what they produce, because they generate more changes than people can review closely."
   - q: "Do guardrails slow teams down?"
-    a: "Badly designed ones do. Good guardrails give fast feedback, say exactly how to fix the problem, and offer a clear way to request an exception."
+    a: "Poorly designed ones do. Good guardrails give feedback early, explain how to fix the problem, and offer a quick way to ask for an exception."
 ---
 
-*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/universal-microservices-architecture/) and [The Day After AI](/books/) (Apress). Part of [Systems thinking in the AI era](/perspectives/systems-thinking/).*
+*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/universal-microservices-architecture/) and [The Day After AI](/books/). One of ten principles in the [systems thinking series](/perspectives/systems-thinking/).*
 
-AI changes who builds software. People who were never trained as engineers now produce working code. Engineers now work in parts of the stack they never touched. Agents produce changes in every part of the system. More people are doing more kinds of work than they were prepared for.
+A product manager builds an internal tool over a weekend with an AI assistant. It works. People start using it. Then someone notices that it reads customer data with the product manager's personal credentials, stores it in a spreadsheet, and has no logging at all.
 
-That raises real questions. Who has access to what. Whether the change is secure. Whether the code, the design, and the user experience meet the standard the organization expects. These are not new questions, but the number of people and agents who need the answers has grown fast.
+Nobody did anything malicious. The product manager simply did not know the rules, because nobody had ever needed them to.
 
-## Why does asking each builder to find the rules fail?
+This is the new normal. AI lets people do work they were never trained for, and it lets engineers wander into parts of the stack they never touched. That is a good thing. It also means the old way of keeping software safe, by teaching everyone the rules and checking their work, no longer holds up.
 
-The traditional answer is documentation and review. Write down the standards, train people, and catch problems in review. That works when the number of builders is small and they stay in their lane.
+> **In short:** When more people and agents build more kinds of software, you cannot expect each one to discover the rules. Build the rules into the templates, credentials, and pipelines they already use, so the safe choice happens by default and the risky one takes deliberate effort.
 
-It does not scale to a world where anyone can build anything. Every builder would need to find out what good looks like, where the limits are, and which rules apply to the part of the system they are touching. Most will not, because they do not know what they do not know. Agents will not either, unless the rules are in the material they read.
+## What are engineering guardrails?
 
-Review does not scale either. If the volume of changes doubles, review becomes the bottleneck, and reviewers start to skim.
+Engineering guardrails are rules built into the tools and paths people already use, so that doing the right thing requires no extra effort. A new service that starts with authentication wired in has a guardrail. A credential that expires after an hour has a guardrail. A pipeline that blocks a known-bad package has a guardrail. The person building does not need to remember the rule, because the path already follows it.
 
-## What does a guardrail in the path look like?
+## Why does "just learn the rules" stop working?
 
-A guardrail moves the rule out of a document and into the route people take. Some examples:
+For years, the answer was documentation plus review. Write down the standards, train people, and catch mistakes before release.
 
-- **Templates with the right defaults.** A new service starts with authentication, logging, and secret handling already wired in.
-- **Scoped, short-lived credentials** for people and agents, so access expires instead of piling up.
-- **Policy as code** that runs in the pipeline and fails with a clear message.
-- **Dependency rules** that block packages with known problems before they are installed.
-- **Contracts** that state what a capability must and must not do, checked on every change.
-- **Design tokens and components** that make the approved look and behavior the easiest one to use.
+That works when a small number of trained people build inside their own area. It falls apart when anyone can build anything. Each builder would need to find out what good looks like, where the limits are, and which rules apply to the system in front of them. Most will not, because they do not know what they do not know. Agents will not either, unless the rules live somewhere they can read.
 
-In each case, doing the right thing takes no extra effort. Doing the wrong thing takes deliberate work.
+Review does not scale either. Double the number of changes and reviewers start to skim. They have to.
 
-## How are guardrails different from gates?
+## What does a guardrail look like in practice?
 
-A gate is a check at the end: a security review, an approval step, a sign-off. Gates catch problems late, when fixing them is expensive, and they put the burden on a small number of reviewers.
+The idea is to move each rule out of a document and into the route people take:
 
-A guardrail shapes the route so most problems never happen. You still need some gates for the highest risk changes. But a system that relies mostly on gates will slow down as volume grows, and a system that relies mostly on guardrails will not.
+- **Service templates** that start with access control, logging, and secret handling already in place.
+- **Short-lived, scoped credentials** for people and agents, so access expires instead of piling up.
+- **Policy as code** in the pipeline, with failure messages that say exactly what to fix.
+- **Dependency rules** that stop known-bad packages before install.
+- **Contracts** that state what a capability must and must not do, checked on every change. This is the core of [Contract-Driven AI Development](/c-dad/).
+- **Design tokens and components** that make the approved look the easiest one to use.
+
+In every case, the right thing is free and the wrong thing takes deliberate effort.
+
+## Guardrails or gates?
+
+A gate is a checkpoint at the end: a security review, an approval, a sign-off. Gates catch problems late, when they are expensive to fix, and they pile all the burden onto a few reviewers.
+
+A guardrail changes the route so most problems never happen. You will always need a few gates for the highest-risk changes. But a system that depends mostly on gates slows down as volume grows. A system that depends mostly on guardrails does not.
 
 ## Are guardrails about speed?
 
-I think of guardrails as a separate concern from speed. A paved path makes teams faster. The guardrails built into it exist to manage risk. The two work together, but they answer different questions. Speed asks how quickly a team can deliver. Guardrails ask what the worst outcome is if something goes wrong, and how to make that outcome smaller.
+Not really, and I think it helps to keep the two ideas apart. A paved path is about speed. The guardrails built into it are about risk. They work together, but they answer different questions.
 
-Keeping them separate helps when you make trade-offs. A guardrail that slows a team should be judged by the risk it reduces, not by the time it costs.
+Speed asks how fast a team can deliver. Guardrails ask what the worst outcome looks like if something goes wrong, and how to make it smaller. When a guardrail costs a team some time, judge it by the risk it removes, not by the hours it adds.
 
 ## What guardrails do AI agents need?
 
-Agents need the same guardrails as people, plus a few that matter more for them:
+Everything people need, plus a few things that matter more for agents.
 
-- **Their own identity**, separate from the person who started them, with access limited to the task.
-- **Contained execution**, so an agent that goes wrong cannot reach systems outside its task.
-- **Machine-readable rules.** A rule in a wiki page is invisible to an agent. A rule in a contract or a policy file is not.
-- **Automated checks on output**, because agents produce more changes than people can review closely.
+An agent should have **its own identity**, separate from the person who started it, with access limited to the task in front of it. It should run in **contained execution**, so a mistake cannot reach systems outside its job. The rules it must follow should be **machine-readable**, because a rule in a wiki page is invisible to an agent. And its output needs **automated checks**, because agents produce far more changes than anyone can review line by line.
 
-The [Software Architecture Radar](/radar/) has tracked agent identity and permissions as a recurring theme since July 2026, as more organizations learned this the hard way.
+The [Software Architecture Radar](/radar/) has tracked agent identity and permissions as a recurring theme since July 2026, mostly because companies kept learning this the hard way.
 
-## How do you keep guardrails from becoming friction?
+## How do you stop guardrails from becoming friction?
 
-A guardrail that blocks work without explaining itself will be bypassed. Three things help:
+A guardrail that blocks work without explaining itself will be bypassed within a week. Three things prevent that.
 
-- **Fast feedback.** The check runs early, not after a long build.
-- **Actionable messages.** The failure says what is wrong and how to fix it.
-- **A clear exception process.** When a team has a real reason to go beyond the rule, it can ask, and the answer comes quickly.
+Run the check early, not after a twenty-minute build. Make the failure message say what is wrong and how to fix it, in plain words. And give teams a fast, clear way to ask for an exception when they have a good reason.
 
-When guardrails are designed this way, most builders stop noticing them. That is the goal.
+Get those right and most people stop noticing the guardrails at all. They just find that the easy way and the safe way are the same way.
 
 ## Frequently asked questions
 
-### What is a guardrail in software engineering?
+### What are engineering guardrails?
 
-A guardrail is a constraint built into the tools and paths people use, so the safe choice happens by default. Examples are templates with access control already wired in, short-lived credentials, and policy checks that run in the pipeline.
+Engineering guardrails are constraints built into the tools and paths people use, so the safe choice happens by default. Examples include service templates with access control already wired in, short-lived credentials, and policy checks in the pipeline.
 
 ### What is the difference between a guardrail and a gate?
 
-A gate stops work at the end and asks for approval. A guardrail shapes the route so most work never reaches the problem. Gates find mistakes late, and guardrails prevent many of them.
+A gate stops work at the end and asks for approval. A guardrail shapes the route so most problems never happen. Gates catch mistakes late, while guardrails prevent many of them.
+
+### What guardrails do AI agents need?
+
+Agents need their own scoped identity, contained execution, rules written in machine-readable form, and automated checks on what they produce, because they generate more changes than people can review closely.
 
 ### Do guardrails slow teams down?
 
-Badly designed ones do. Good guardrails give fast feedback, say exactly how to fix the problem, and offer a clear way to request an exception.
+Poorly designed ones do. Good guardrails give feedback early, explain how to fix the problem, and offer a quick way to ask for an exception.
+
+## Related principles
+
+- **[Paved paths over local stacks](/perspectives/systems-thinking/paved-paths/).** What a paved path is in platform engineering, why team-by-team tech stacks stop working once AI agents cross systems, and how to build one teams want.
+- **[Humans and agents together](/perspectives/systems-thinking/humans-and-agents/).** How to divide work between people and AI agents, balance speed against risk, and give agents the context they need when many contribute to one codebase.
 
 ## Go deeper
 
-- [Systems thinking is the most important skill in the AI era](/perspectives/systems-thinking/), the essay that ties the ten principles together
-- *[The Day After AI: Making Software Companies Legible to AI Agents](/books/)* (Apress, listed for March 12, 2027) covers how contracts turn the rules of a system into checks that people and agents meet by default. [Pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK).
-- [Contract-Driven AI Development](/c-dad/), where contracts become checks in the pipeline
+My book *[The Day After AI: Making Software Companies Legible to AI Agents](/books/)* (Apress, listed for March 12, 2027) covers how contracts turn the rules of a system into checks that people and agents meet by default. It is [available to pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK).
+
+For the bigger picture, start with [why systems thinking is the most important skill in the AI era](/perspectives/systems-thinking/).

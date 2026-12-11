@@ -1,7 +1,7 @@
 ---
-title: "Designing Systems for Humans and Agents Working Together"
+title: "Humans and AI Agents Working Together: How to Design the System"
 seoTitle: "Humans and AI Agents Working Together | Systems Thinking"
-description: "How to divide work between people and AI agents, balance velocity against risk, and give agents the context they need to work well across a system."
+description: "How to divide work between people and AI agents, balance speed against risk, and give agents the context they need when many contribute to one codebase."
 layout: section.njk
 sectionGroup: systems-thinking
 breadcrumb:
@@ -12,89 +12,96 @@ breadcrumb:
   - label: "Humans and agents together"
 permalink: /perspectives/systems-thinking/humans-and-agents/
 canonical: https://enricopiovesan.com/perspectives/systems-thinking/humans-and-agents/
-ogTitle: "Designing Systems for Humans and Agents Working Together"
-ogDescription: "How to divide work between people and AI agents, balance velocity against risk, and give agents the context they need to work well across a system."
+ogTitle: "Humans and AI Agents Working Together: How to Design the System"
+ogDescription: "How to divide work between people and AI agents, balance speed against risk, and give agents the context they need when many contribute to one codebase."
 datePublished: "2026-12-11"
 lastUpdated: "December 2026"
 faq:
-  - q: "What should humans do when AI agents write the code?"
-    a: "People choose which problems are worth solving, decide where the boundaries go, and judge whether the result is good enough. Both people and agents do the building."
-  - q: "How do you manage the risk of many agents contributing?"
-    a: "Limit what each agent can reach, make changes small and reversible, record what each agent did and why, and concentrate human review on the changes with the largest possible impact."
+  - q: "What should humans do when AI agents write code?"
+    a: "People decide which problems are worth solving, set the boundaries, and judge whether the result is good enough and has real impact. People and agents both do the building."
+  - q: "How do you manage the risk of many AI agents contributing?"
+    a: "Limit what each agent can reach, keep changes small and reversible, record what each agent did and why, and focus human review on changes with the biggest possible impact."
   - q: "What context do AI agents need to work well?"
-    a: "Agents work better with explicit contracts, a clear design language, worked examples, and stated constraints. The more of the system's rules they can read, the less they have to guess."
+    a: "Agents do better with explicit contracts, a clear design language, worked examples, and stated constraints. The more of the system's rules they can read, the less they guess."
+  - q: "Will AI agents replace software engineers?"
+    a: "I do not think so. They change what engineers spend time on. Judgment about direction, boundaries, and quality becomes a larger share of the job."
 ---
 
-*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/universal-microservices-architecture/) and [The Day After AI](/books/) (Apress). Part of [Systems thinking in the AI era](/perspectives/systems-thinking/).*
+*By [Enrico Piovesan](/about/), author of [Universal Microservices Architecture](/books/universal-microservices-architecture/) and [The Day After AI](/books/). One of ten principles in the [systems thinking series](/perspectives/systems-thinking/).*
 
-The question I hear most from engineering leaders is how much of the work agents should do. I think it is the wrong question. The better question is how to design a system where many agents and many people work on the same codebase, and the organization can still understand what happened and why.
+The question I hear most from engineering leaders right now is some version of "how much should we let the agents do?"
 
-Picture a future where so many agents contribute that no single person can read every change. That future is close for some teams. In it, you need to be able to reason about all of that work as a whole, not one change at a time.
+I understand why people ask it. I also think it is the wrong question. The more useful one is this: how do you design a system where many agents and many people work in the same codebase, and the company can still understand what happened and why?
+
+That second question gets more pressing every month. Some teams are already at the point where so many agents contribute that no single person reads every change. The work still has to add up to something coherent.
+
+> **In short:** People choose the problems and judge the results. People and agents both do the building. When many agents contribute at once, you need to reason about their work as a whole, which takes traceability, small blast radius, and context the agents can read.
 
 ## Who does what?
 
-I find a simple division useful.
+I find a simple split useful, and it has held up well so far.
 
-**People guide.** They choose which problems are worth solving, set the boundaries, and decide what good looks like. They judge whether the result has the impact it was meant to have, and whether its quality meets the bar.
+**People guide.** They choose which problems are worth solving. They set boundaries and decide what good looks like. At the end, they judge two things: did this have the impact we wanted, and is the quality where it needs to be?
 
-**People and agents build.** Both write code, tests, documentation, and analysis. The split between them will keep changing as tools improve, and it should be decided per task, not fixed by role.
+**People and agents build.** Both write code, tests, documentation, and analysis. The exact split will keep moving as tools improve, so decide it task by task instead of fixing it by job title.
 
-The part that stays with people is judgment about direction and quality. That is the part that depends on seeing the whole system.
+What stays with people is judgment about direction and quality. Not coincidentally, that is the part that depends on seeing the whole system.
 
-## What changes when many agents contribute?
+## What gets harder when many agents contribute?
 
-Three things become harder.
+Three things.
 
-**Traceability.** When a behavior changes, you need to know which change caused it, who or what made it, and what it was trying to do. Agents need to leave that trail as clearly as people do.
+**Traceability.** When something changes, you need to know which change caused it, who or what made it, and what it was trying to do. Agents need to leave as clear a trail as a careful engineer does.
 
-**Consistency.** Many agents working in parallel will each make locally reasonable choices. Without shared rules, those choices drift apart.
+**Consistency.** Ten agents working in parallel will each make sensible local choices. Without shared rules, those choices drift apart, and the codebase slowly becomes ten codebases.
 
-**Review.** The volume of changes grows faster than the number of reviewers. Reviewing everything closely stops being possible.
+**Review.** The number of changes grows much faster than the number of reviewers. Reading everything closely stops being an option.
 
-Each of these is a systems problem. They are solved by the structure around the agents, not by better agents.
+None of these are solved by smarter agents. They are solved by the structure you put around them.
 
-## How do you balance velocity and risk?
+## How do you balance speed and risk?
 
-Agents create velocity and risk at the same time. The architecture should let people move quickly without exposing the company to an outsized downside. In practice that means:
+Agents bring speed and risk in the same package. The goal of the architecture is to let people move quickly without exposing the company to a large downside. In practice that looks like four habits.
 
-- **Small blast radius.** Each agent can reach only what its task needs.
-- **Reversible changes.** Prefer changes that can be rolled back quickly, such as feature flags and incremental releases.
-- **Risk-based review.** Concentrate human attention on changes that touch money, security, personal data, or shared capabilities. Let automated checks handle the rest.
-- **Clear ownership.** Every capability has an owner who decides what may change.
+Keep the **blast radius small**, so each agent can reach only what its task needs. Prefer **reversible changes**, like feature flags and gradual rollouts, so mistakes are cheap to undo. Use **risk-based review**, where people look closely at changes that touch money, security, personal data, or shared capabilities, and automated checks handle the rest. And keep **ownership clear**, so every capability has someone who decides what may change. The [guardrails](/perspectives/systems-thinking/guardrails/) you build into the path do a lot of this work for you.
 
 ## What context do agents need?
 
-Agents work better when the system tells them what it expects. The most useful context I have seen is:
+Agents work better when the system tells them what it expects. The most useful context I have seen comes in four forms: **contracts** that state what each capability takes, returns, and must keep true, **a design language** so interfaces stay coherent, **worked examples** of the right way to do common tasks, and **stated constraints**, especially the ones that today live only in senior engineers' heads.
 
-- **Contracts** for each capability, stating what goes in, what must come out, and what must stay true.
-- **A design language**, so interfaces and user experiences stay coherent.
-- **Worked examples** of the right way to do common tasks.
-- **Stated constraints**, including the ones that only senior people know today.
-
-Giving agents this context makes their work faster and more accurate. It also helps the people who join the team next, which is a useful test. If the context would help a new engineer, it will probably help an agent.
+There is a nice side effect here. Almost all of that context also helps the next person who joins your team. I use that as a test. If it would help a new engineer in their first week, it will probably help an agent too.
 
 ## How do you see what agents are doing?
 
-Treat agent activity like any other part of the system you operate. Record which agent made which change, with what instructions and what access. Watch for patterns, such as the same kind of mistake appearing across many changes, that point to a missing rule. Feed those patterns back into the contracts and guardrails.
+Treat agent activity like any other part of the system you run. Record which agent made which change, with what instructions and what access. Then look for patterns. If the same kind of mistake shows up across many changes, it usually points to a rule nobody wrote down.
 
-That loop, from observed mistakes to encoded rules, is how a system with many agents gets better over time instead of drifting.
+Write that rule into the contracts and guardrails, and the mistake stops. That loop, from observed mistake to encoded rule, is how a codebase with many agents gets better over time instead of slowly drifting apart.
 
 ## Frequently asked questions
 
-### What should humans do when AI agents write the code?
+### What should humans do when AI agents write code?
 
-People choose which problems are worth solving, decide where the boundaries go, and judge whether the result is good enough. Both people and agents do the building.
+People decide which problems are worth solving, set the boundaries, and judge whether the result is good enough and has real impact. People and agents both do the building.
 
-### How do you manage the risk of many agents contributing?
+### How do you manage the risk of many AI agents contributing?
 
-Limit what each agent can reach, make changes small and reversible, record what each agent did and why, and concentrate human review on the changes with the largest possible impact.
+Limit what each agent can reach, keep changes small and reversible, record what each agent did and why, and focus human review on changes with the biggest possible impact.
 
 ### What context do AI agents need to work well?
 
-Agents work better with explicit contracts, a clear design language, worked examples, and stated constraints. The more of the system's rules they can read, the less they have to guess.
+Agents do better with explicit contracts, a clear design language, worked examples, and stated constraints. The more of the system's rules they can read, the less they guess.
+
+### Will AI agents replace software engineers?
+
+I do not think so. They change what engineers spend time on. Judgment about direction, boundaries, and quality becomes a larger share of the job.
+
+## Related principles
+
+- **[Guardrails in the path](/perspectives/systems-thinking/guardrails/).** Why asking every builder to learn the rules fails at AI scale, how to build engineering guardrails into the path, and what guardrails AI agents need.
+- **[Tribal knowledge to encoded knowledge](/perspectives/systems-thinking/tribal-knowledge/).** What tribal knowledge is, why a large company cannot rely on the one person who knows, why AI agents make it urgent, and how to encode it step by step.
 
 ## Go deeper
 
-- [Systems thinking is the most important skill in the AI era](/perspectives/systems-thinking/), the essay that ties the ten principles together
-- *[The Day After AI: Making Software Companies Legible to AI Agents](/books/)* (Apress, listed for March 12, 2027) covers what a company has to change so agents can work alongside its people safely. [Pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK).
-- [Architecture for AI agents](/architecture-for-ai-agents/), the hub for how agents change software architecture
+My book *[The Day After AI: Making Software Companies Legible to AI Agents](/books/)* (Apress, listed for March 12, 2027) covers what a company has to change so agents can work alongside its people safely. It is [available to pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK).
+
+For the bigger picture, start with [why systems thinking is the most important skill in the AI era](/perspectives/systems-thinking/).
