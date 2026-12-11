@@ -27,7 +27,7 @@ Start with the hub, [Architecture for AI agents](/architecture-for-ai-agents/), 
 
 *Published December 2026*
 
-When AI writes the code, the scarce skill is seeing the whole system: where the boundaries sit, what each part promises the others, and what breaks when one of them changes. This essay explains why agents raise the value of that skill, and the habits that build it.
+When AI writes the code, the scarce skill is seeing the whole system: where the boundaries sit, what each part promises the others, and what breaks when one of them changes. This essay explains why agents raise the value of that skill, and the habits that build it. It links to [ten principles](/perspectives/systems-thinking/#the-ten-principles), each with its own page, from [paved paths](/perspectives/systems-thinking/paved-paths/) to [designing for change](/perspectives/systems-thinking/designing-for-change/).
 
 ## [Beyond Context Engineering](/perspectives/context-engineering/)
 

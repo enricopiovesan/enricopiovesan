@@ -40,6 +40,22 @@
       { "href": "/concepts/agentic-systems/", "label": "Agentic Systems Architecture" }
     ]
   },
+  "systems-thinking": {
+    "label": "Systems thinking",
+    "url": "/perspectives/systems-thinking/",
+    "links": [
+      { "href": "/perspectives/systems-thinking/paved-paths/", "label": "Paved paths over local stacks" },
+      { "href": "/perspectives/systems-thinking/platform-leverage/", "label": "Platforms give leverage" },
+      { "href": "/perspectives/systems-thinking/guardrails/", "label": "Guardrails in the path" },
+      { "href": "/perspectives/systems-thinking/source-of-truth-data/", "label": "Source of truth data" },
+      { "href": "/perspectives/systems-thinking/tribal-knowledge/", "label": "Tribal knowledge to encoded knowledge" },
+      { "href": "/perspectives/systems-thinking/humans-and-agents/", "label": "Humans and agents together" },
+      { "href": "/perspectives/systems-thinking/design-systems/", "label": "Design systems" },
+      { "href": "/perspectives/systems-thinking/zoom-out/", "label": "Zoom out one level" },
+      { "href": "/perspectives/systems-thinking/optimize-for-the-whole/", "label": "Optimize for the whole" },
+      { "href": "/perspectives/systems-thinking/designing-for-change/", "label": "Designing for change" }
+    ]
+  },
   "perspectives": {
     "label": "Perspectives",
     "url": "/perspectives/",

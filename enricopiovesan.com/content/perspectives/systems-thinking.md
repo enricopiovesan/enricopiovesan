@@ -3,7 +3,7 @@ title: Systems Thinking Is the Most Important Skill in the AI Era
 seoTitle: "Systems Thinking in the AI Era | Enrico Piovesan"
 description: "When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes."
 layout: section.njk
-sectionGroup: thinking
+sectionGroup: systems-thinking
 breadcrumb:
   - href: /architecture-for-ai-agents/
     label: Thinking
@@ -54,6 +54,21 @@ Yes. I learned it by watching the same failure show up in different companies, o
 - Before approving a change, ask what else depends on the thing it touches.
 - Write down the reason behind a constraint on the day you add it.
 - When you read an incident report, look for the connection that failed.
+
+## The ten principles
+
+Systems thinking is easier to practice when it has names. These are the ten principles I come back to most when a company starts adding AI agents to its teams. Each one has its own page, with examples and the questions people ask most.
+
+1. **[Paved paths over local stacks](/perspectives/systems-thinking/paved-paths/).** A paved path is the default route through your platform, with identity, deployment, observability, and data access already solved.
+2. **[Platforms give leverage](/perspectives/systems-thinking/platform-leverage/).** A good platform lets a team start most of the way to its goal instead of rebuilding the basics.
+3. **[Guardrails in the path](/perspectives/systems-thinking/guardrails/).** When more people and agents build more kinds of software, you cannot expect each one to discover the rules.
+4. **[Source of truth data](/perspectives/systems-thinking/source-of-truth-data/).** Agents do not know which of your three revenue tables is the real one.
+5. **[Tribal knowledge to encoded knowledge](/perspectives/systems-thinking/tribal-knowledge/).** Tribal knowledge is everything people know about a system that is not written down.
+6. **[Humans and agents together](/perspectives/systems-thinking/humans-and-agents/).** People choose the problems and judge the results.
+7. **[Design systems](/perspectives/systems-thinking/design-systems/).** A design system defines what great looks like for your product, so anyone can ship a coherent experience.
+8. **[Zoom out one level](/perspectives/systems-thinking/zoom-out/).** Before building, take one beat and zoom out one level.
+9. **[Optimize for the whole](/perspectives/systems-thinking/optimize-for-the-whole/).** A company made of locally optimal teams is rarely a well-designed company.
+10. **[Designing for change](/perspectives/systems-thinking/designing-for-change/).** The tools you use today will not be the tools you use in two years.
 
 ## Where this shows up in my work
 
