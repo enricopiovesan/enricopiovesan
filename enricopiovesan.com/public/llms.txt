@@ -32,7 +32,7 @@ A portable, contract-driven execution model for distributed systems. Each busine
 ## Books
 
 - [Universal Microservices Architecture](https://www.amazon.com/dp/B0GTTTTQH4): Apress, August 2026. Subtitle: Device-Independent Modeling for Distributed Systems Using WebAssembly. Companion repo at [UMA-code-examples](https://github.com/enricopiovesan/UMA-code-examples)
-- [The Day After AI: Making Software Companies Legible to AI Agents](https://enricopiovesan.com/books/): Apress, listed for March 12, 2027. Full book site at [thedayafteraibook.com](https://thedayafteraibook.com). Companion tool at [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit)
+- [The Day After AI: Making Software Companies Legible to AI Agents](https://enricopiovesan.com/books/): Apress, listed for March 12, 2027. Pre-order: https://www.amazon.ca/dp/B0HHYJWKWK. Full book site at [thedayafteraibook.com](https://thedayafteraibook.com). Companion tool at [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit)
 
 ## White Papers
 

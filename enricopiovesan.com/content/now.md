@@ -19,7 +19,7 @@ Updated December 10, 2026, in Golden, BC.
 
 **Universal Microservices Architecture.** The Apress book came out in August 2026. I am still answering questions about it and adding to the [companion repository](https://github.com/enricopiovesan/UMA-code-examples). More on the [book page](/books/).
 
-**The Day After AI.** My second Apress book is listed for March 12, 2027. The book site is [thedayafteraibook.com](https://thedayafteraibook.com), and the companion CLI, [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit), is built and still in progress.
+**The Day After AI.** My second Apress book is listed for March 12, 2027, and it is now [available to pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK). The book site is [thedayafteraibook.com](https://thedayafteraibook.com), and the companion CLI, [the-day-after-toolkit](https://github.com/enricopiovesan/the-day-after-toolkit), is built and still in progress.
 
 **Traverse.** Version {{ traverse.version }} shipped on {{ traverse.dateLabel }}. The open source runtime is at [traverse-framework.com](https://traverse-framework.com).
 
