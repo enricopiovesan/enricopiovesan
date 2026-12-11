@@ -133,6 +133,19 @@ layout: base.njk
 }
 </script>
 {% endif %}
+{% if faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://enricopiovesan.com{{ page.url }}#faq",
+  "mainEntity": [
+    {% for item in faq %}{ "@type": "Question", "name": {{ item.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} } }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endif %}
 {% if datePublished %}
 <script type="application/ld+json">
 {
@@ -209,9 +222,9 @@ layout: base.njk
       <h1 class="section-h1">{{ title | replace(" — Enrico Piovesan", "") }}</h1>
       {% if lastUpdated %}<p style="font-family:var(--mono);font-size:0.68rem;color:var(--mid);margin-bottom:2rem;">Last updated: {{ lastUpdated }}</p>{% endif %}
       {{ content | safe }}
-      {% if sectionGroup == "radar" and page.url != nav.url %}
+      {% if (sectionGroup == "radar" or sectionGroup == "systems-thinking") and page.url != nav.url %}
       {% for link in nav.links %}{% if link.href == page.url %}
-      <nav class="radar-pager" aria-label="More Radar issues">
+      <nav class="radar-pager" aria-label="{% if sectionGroup == "radar" %}More Radar issues{% else %}More systems thinking principles{% endif %}">
         {% if not loop.first %}{% set prevIssue = nav.links[loop.index0 - 1] %}<a href="{{ prevIssue.href }}" rel="prev">&larr; {{ prevIssue.label }}</a>{% else %}<span></span>{% endif %}
         {% if not loop.last %}{% set nextIssue = nav.links[loop.index0 + 1] %}<a href="{{ nextIssue.href }}" rel="next">{{ nextIssue.label }} &rarr;</a>{% else %}<span></span>{% endif %}
       </nav>

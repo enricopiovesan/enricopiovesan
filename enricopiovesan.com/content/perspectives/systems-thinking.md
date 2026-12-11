@@ -3,7 +3,7 @@ title: Systems Thinking Is the Most Important Skill in the AI Era
 seoTitle: "Systems Thinking in the AI Era | Enrico Piovesan"
 description: "When AI writes the code, the scarce skill is seeing the whole system: its boundaries, its contracts, and what breaks when one part changes."
 layout: section.njk
-sectionGroup: thinking
+sectionGroup: systems-thinking
 breadcrumb:
   - href: /architecture-for-ai-agents/
     label: Thinking
@@ -54,6 +54,21 @@ Yes. I learned it by watching the same failure show up in different companies, o
 - Before approving a change, ask what else depends on the thing it touches.
 - Write down the reason behind a constraint on the day you add it.
 - When you read an incident report, look for the connection that failed.
+
+## The ten principles
+
+Systems thinking is easier to practice when it has names. These ten principles are the ones I use most when a company starts adding AI agents to its teams. Each has its own page.
+
+1. **[Paved paths over local stacks](/perspectives/systems-thinking/paved-paths/).** Why local stacks break once AI agents work across systems, what belongs on a paved path, and what platform thinking asks of software architects.
+2. **[Platforms give leverage](/perspectives/systems-thinking/platform-leverage/).** What leverage a platform gives teams, why it matters more when AI multiplies output, how to measure it, and the mistakes that make platforms fail.
+3. **[Guardrails in the path](/perspectives/systems-thinking/guardrails/).** Why asking every builder to find the rules does not scale, how to build guardrails into paved paths, and what that means for AI agents and security.
+4. **[Source of truth data](/perspectives/systems-thinking/source-of-truth-data/).** Five things every dataset should declare before an AI agent or analyst uses it, and how to make source of truth data explicit and machine-readable.
+5. **[Tribal knowledge to encoded knowledge](/perspectives/systems-thinking/tribal-knowledge/).** Why a large organization cannot depend on the one person who knows, why AI agents make it urgent, and how to encode knowledge one capability at a time.
+6. **[Humans and agents together](/perspectives/systems-thinking/humans-and-agents/).** How to divide work between people and AI agents, balance velocity against risk, and give agents the context they need to work well across a system.
+7. **[Design systems](/perspectives/systems-thinking/design-systems/).** How design systems and templates let people who are not designers ship coherent products, why AI raises the stakes, and what should stay human.
+8. **[Zoom out one level](/perspectives/systems-thinking/zoom-out/).** Four questions to ask before building a feature, how they turn local work into shared capabilities, and how to avoid getting stuck in analysis.
+9. **[Optimize for the whole](/perspectives/systems-thinking/optimize-for-the-whole/).** Why the sum of local optimizations is not a good system, how to look at work from a wider view, and why this is about breadth, not seniority.
+10. **[Designing for change](/perspectives/systems-thinking/designing-for-change/).** Why tools and systems will keep changing, why narrow layer specialization weakens with AI, when deep expertise still matters, and how to design for change.
 
 ## Where this shows up in my work
 
