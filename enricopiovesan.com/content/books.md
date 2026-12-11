@@ -45,6 +45,9 @@ books:
     status: forthcoming
     published: Apress, listed for March 12, 2027
     cover: /src/assets/img/cover-day-after.svg
+    buy:
+      - label: Pre-order on Amazon
+        url: https://www.amazon.ca/dp/B0HHYJWKWK
     website: https://thedayafteraibook.com
     companion_repo: https://github.com/enricopiovesan/the-day-after-toolkit
     whitepaper: /whitepapers/c-dad/

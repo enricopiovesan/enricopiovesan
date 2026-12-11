@@ -56,4 +56,4 @@ I have worked on the idea since 2023. The white paper was published in November 
 - [C-DAD white paper](/whitepapers/c-dad/), November 2025
 - [What makes software AI-native?](/perspectives/ai-native-architecture/)
 - [Beyond context engineering](/perspectives/context-engineering/)
-- [The Day After AI](/books/), Apress, listed for March 2027. The book site is [thedayafteraibook.com](https://thedayafteraibook.com).
+- [The Day After AI](/books/), Apress, listed for March 2027. [Pre-order on Amazon](https://www.amazon.ca/dp/B0HHYJWKWK). The book site is [thedayafteraibook.com](https://thedayafteraibook.com).
